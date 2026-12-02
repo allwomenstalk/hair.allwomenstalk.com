@@ -3,12 +3,14 @@ title: "The Elinor Haircut: Curtain Bangs and Lived-In Waves"
 description: "What the Elinor haircut looks like, how to discuss curtain bangs with your stylist, and a heatless way to get loose waves."
 url: "https://hair.allwomenstalk.com/elinor-haircut/"
 category: "hair"
-last_updated: "2026-11-10"
+last_updated: "2026-12-02"
 ---
 
 # The Elinor Haircut: Curtain Bangs and Lived\-In Waves
 
 The “Elinor haircut” pairs soft, lash-skimming curtain bangs with long, loose, lived-in waves. It takes its name from Elinor Dashwood, played by Daisy Edgar-Jones in the new _Sense and Sensibility_, which [Focus Features lists for an October 16 theatrical release](https://www.focusfeatures.com/sense-and-sensibility). Think romantic texture with a modern, wearable cut, rather than a literal Regency hairstyle.
+
+If you prefer a fringe that falls forward, consider [eyebrow-grazing French girl bangs](https://hair.allwomenstalk.com/french-girl-bangs/).
 
 ## What makes it the Elinor look?
 
