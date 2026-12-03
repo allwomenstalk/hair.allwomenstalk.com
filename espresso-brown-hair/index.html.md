@@ -3,7 +3,7 @@ title: "Espresso Brown Hair: What to Ask For and How to Keep It Glossy"
 description: "Espresso brown is a deep brunette with a little golden warmth, rather than an inky black or a deliberately gray finish. The appeal is the combination: dark"
 url: "https://hair.allwomenstalk.com/espresso-brown-hair/"
 category: "hair"
-last_updated: "2026-11-10"
+last_updated: "2026-12-03"
 ---
 
 # Espresso Brown Hair: What to Ask For and How to Keep It Glossy
@@ -53,6 +53,8 @@ You do not need to pick the deepest option to make a change. If you like your cu
 Look at the roots, the mid-lengths and the ends in your chosen photograph. Are they one shade, or can you see lighter pieces? Is the shine coming from a strong light source? Is the model's hair straight, waved or tightly curled? Those details can change the overall impression without being part of the dye color itself.
 
 Save a small set of references that agree with each other. A folder containing black hair, copper hair and bright caramel highlights may leave the colorist guessing which feature you actually want.
+
+If you want brown with a softer shift in tone, try [cashmere brunette](https://hair.allwomenstalk.com/cashmere-hair/), which brings fine beige or caramel highlights into the lengths.
 
 ## Who might like the shade?
 
