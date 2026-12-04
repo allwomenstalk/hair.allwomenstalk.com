@@ -12,7 +12,7 @@ A standard haircut lists at a median of $35 in Booksy’s U.S. data. Add a blow-
 
 There’s a $34 difference hiding in two perfectly ordinary salon menu entries. In a price guide updated November 30, booking platform Booksy puts the median U.S. price of a standard women’s haircut at $35. A haircut booked with a blow-dry comes in at $69. If you’re squeezing a visit in before a holiday party, the first question to ask is what you want your hair to look like when you walk out the door. [Booksy’s U.S. salon price guide](https://blog.booksy.com/us/hair/how-much-do-hair-salon-services-cost-in-the-us-average-price-list/)
 
-Someone whose layers need reshaping may be perfectly happy to dry their hair at home. Someone running straight from the salon to dinner may care far more about the finish than losing half an inch. If it’s the party style you want and your cut is still holding its shape, look at a third menu entry. A standalone blowout has a median listed price of $45.
+Someone whose layers need reshaping may be perfectly happy to dry their hair at home. Someone running straight from the salon to dinner may care far more about the finish than losing half an inch. If it��s the party style you want and your cut is still holding its shape, look at a third menu entry. A standalone blowout has a median listed price of $45.
 
 ## What the numbers can tell you
 
