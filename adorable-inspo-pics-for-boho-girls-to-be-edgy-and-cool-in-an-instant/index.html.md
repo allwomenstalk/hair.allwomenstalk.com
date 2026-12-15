@@ -1,12 +1,12 @@
 ---
-title: "154 Adorable Inspo Pics for Boho Girls to Be Edgy and Cool in an Instant ⏱ ..."
+title: "154 Adorable Inspo Pics for Boho Girls to Be Edgy and Cool in an Instant ..."
 description: "#1; #2; #3; #4; #5"
 url: "https://hair.allwomenstalk.com/adorable-inspo-pics-for-boho-girls-to-be-edgy-and-cool-in-an-instant/"
 category: "hair"
 last_updated: "2026-12-15"
 ---
 
-# 154 Adorable Inspo Pics for Boho Girls to Be Edgy and Cool in an Instant ⏱ ...
+# 154 Adorable Inspo Pics for Boho Girls to Be Edgy and Cool in an Instant ...
 
 One of my favorite people to follow on IG is @Carajourdan. This girl is so gorgeous and I LOVE seeing all of her OOTDs and fashion posts. I love her boho-cool girl vibe and her dreamy travel posts. Sigh! Needless to say, I'm utterly obsessed with her IG and blog. I think you'll love her too so we picked some of our favorite photos of hers to show you!
 

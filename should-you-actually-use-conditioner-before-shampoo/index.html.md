@@ -1,12 +1,12 @@
 ---
-title: "What Comes First, Shampoo or Conditioner? 🤔🚿 ..."
+title: "What Comes First, Shampoo or Conditioner? ..."
 description: "The Conditioner Acts as Primer for the Shampoo; Conditioner before Shampoo is Perfect for Girls with Thin Hair"
 url: "https://hair.allwomenstalk.com/should-you-actually-use-conditioner-before-shampoo/"
 category: "hair"
 last_updated: "2026-12-15"
 ---
 
-# What Comes First, Shampoo or Conditioner? 🤔🚿 ...
+# What Comes First, Shampoo or Conditioner? ...
 
 The short answer is: yes! This is a new trend and it sounds weird, but there’s science behind it. I have never in my life done conditioner before shampoo so I was intrigued when I heard about this. Apparently it’s a thing. And it’s a thing that has merits so you should definitely give it a try before you decide if it’s for you or not. To help you decide, I went to the experts and learned everything I could about shampoo before conditioner. Here’s all the facts.
 

@@ -1,12 +1,12 @@
 ---
-title: "17 Awesome Hair Inspos for Girls Wanting to Rock 🤘 the Double Bun ..."
+title: "17 Awesome Hair Inspos for Girls Wanting to Rock the Double Bun ..."
 description: "Those Purple Buns; Those Pastel Buns Though; Casual Chic; Criss-cross Part; Just a Little Glitter"
 url: "https://hair.allwomenstalk.com/awesome-looks-for-girls-who-want-to-try-a-double-bun/"
 category: "hair"
 last_updated: "2026-12-15"
 ---
 
-# 17 Awesome Hair Inspos for Girls Wanting to Rock 🤘 the Double Bun ...
+# 17 Awesome Hair Inspos for Girls Wanting to Rock the Double Bun ...
 
 I love the double buns trend! It is not only chic, but it's so, so cute. I was wondering myself how to take my double buns to the next level. So, where did I go? Instagram! Take a look below how you can take your awesome double buns to the next level.
 

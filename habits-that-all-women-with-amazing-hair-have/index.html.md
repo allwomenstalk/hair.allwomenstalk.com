@@ -1,5 +1,5 @@
 ---
-title: "10 Wonderful 🤗 Habits of Women with Ahh-mazing Hair ..."
+title: "10 Wonderful Habits of Women with Ahh-mazing Hair ..."
 description: "They Have a Great Relationship with Their Hairdresser; They Get Regular Trims; They Don’t Skimp on Hair Products; They Don’t Wash Their Hair Daily"
 url: "https://hair.allwomenstalk.com/habits-that-all-women-with-amazing-hair-have/"
 category: "hair"

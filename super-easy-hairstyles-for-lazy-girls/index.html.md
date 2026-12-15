@@ -1,5 +1,5 @@
 ---
-title: "Super-Easy ⏱ Hairstyles for Lazy Girls ..."
+title: "Super-Easy Hairstyles for Lazy Girls ..."
 description: "Lazy French Twist; Lazy Curls; Lazy Bun; Lazy Natural Hair; Lazy Ponytail"
 url: "https://hair.allwomenstalk.com/super-easy-hairstyles-for-lazy-girls/"
 category: "hair"

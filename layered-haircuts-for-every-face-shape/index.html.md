@@ -1,12 +1,12 @@
 ---
-title: "8 Perfect Layered 🤘 Haircuts for Every Face Shape ..."
+title: "8 Perfect Layered Haircuts for Every Face Shape ..."
 description: "Heart; Square; Oval; Diamond; Oblong"
 url: "https://hair.allwomenstalk.com/layered-haircuts-for-every-face-shape/"
 category: "hair"
 last_updated: "2026-12-15"
 ---
 
-# 8 Perfect Layered 🤘 Haircuts for Every Face Shape ...
+# 8 Perfect Layered Haircuts for Every Face Shape ...
 
 Let’s get something straight before we begin: every face shape is beautiful and there's a layered haircut for every face shape!
 

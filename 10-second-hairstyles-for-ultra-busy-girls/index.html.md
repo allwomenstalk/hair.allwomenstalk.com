@@ -1,5 +1,5 @@
 ---
-title: "10 10-Second ⏱ Hairstyles for Busy Girls on the Go 🚗 ..."
+title: "10 10-Second Hairstyles for Busy Girls on the Go ..."
 description: "Messy Bun; Mega Volume Double Pony; The Twist and Pin; Half up Half down; Easy and Elegant Updo"
 url: "https://hair.allwomenstalk.com/10-second-hairstyles-for-ultra-busy-girls/"
 category: "hair"

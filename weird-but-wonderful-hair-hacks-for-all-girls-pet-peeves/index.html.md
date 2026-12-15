@@ -1,12 +1,12 @@
 ---
-title: "20 Weird 🤔 but Wonderful 🤗 Hair Hacks for All Girls' Pet Peeves ..."
+title: "20 Weird but Wonderful Hair Hacks for All Girls' Pet Peeves ..."
 description: "YOUR HAIR is SUPER FRIZZY after STYLING IT; YOUR FLY-AWAYS HAVE a MIND of THEIR OWN; YOUR HAIR is WAY TOO RECEPTIVE to HUMIDITY"
 url: "https://hair.allwomenstalk.com/weird-but-wonderful-hair-hacks-for-all-girls-pet-peeves/"
 category: "hair"
 last_updated: "2026-12-15"
 ---
 
-# 20 Weird 🤔 but Wonderful 🤗 Hair Hacks for All Girls' Pet Peeves ...
+# 20 Weird but Wonderful Hair Hacks for All Girls' Pet Peeves ...
 
 Annoying hair is something we all deal with, right? When it happens, and it will eventually, you need the right products to fix the problem and have a great hair day. The things on this list might seem a little weird at first, but I promise that they will work wonders on your strands. No matter what your particular hair woe happens to be, there's something here to set it right. Thank you to [bustle.com](https://www.bustle.com/p/20-weird-but-genius-things-that-solve-your-most-annoying-hair-concerns-38808) for these great recommendations. We love you for it!
 

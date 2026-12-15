@@ -1,12 +1,12 @@
 ---
-title: "80s Hairstyles It's Time to Bring Back 🤘 ..."
+title: "80s Hairstyles It's Time to Bring Back ..."
 description: "The Side High Tail; The Whale Spout; Half up; The Wrap up; Feathered"
 url: "https://hair.allwomenstalk.com/80s-hairstyles-its-time-to-bring-back/"
 category: "hair"
 last_updated: "2026-12-15"
 ---
 
-# 80s Hairstyles It's Time to Bring Back 🤘 ...
+# 80s Hairstyles It's Time to Bring Back ...
 
 80s fashion wasn't as bad as everyone thinks. In fact, they had some pretty awesome ideas, from [weave ponytail hairstyles](https://www.juliahair.com/weave-ponytail.html) to Rachel Green’s layered cut. That's why we should bring back these hairstyles that _Allure_ has kindly reminded us existed:
 

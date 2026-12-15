@@ -1,5 +1,5 @@
 ---
-title: "7 Hair Hacks for 5-Minute Styles ⏱ ..."
+title: "7 Hair Hacks for 5-Minute Styles ..."
 description: "2-Minute Curls; Add a Rubber Band; Apply Dry Shampoo at Night; Braid Bun; Simple up-do"
 url: "https://hair.allwomenstalk.com/hair-hacks-for-5-minute-styles/"
 category: "hair"

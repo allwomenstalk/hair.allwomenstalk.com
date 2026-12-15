@@ -1,12 +1,12 @@
 ---
-title: "9️⃣ Ingredients in Your Shampoo That Could Be Destroying Your Precious Hair ..."
+title: "Ingredients in Your Shampoo That Could Be Destroying Your Precious Hair ..."
 description: "Sodium Lauryl Sulfate (SLS); Diethanolamine (DEA) and Triethanolamine (TEA); Formaldehyde; Parabens; Methylisothiazolinone and Methylchloroisothiazolinone"
 url: "https://hair.allwomenstalk.com/bad-hair-these-shampoo-ingredients-are-the-reason/"
 category: "hair"
 last_updated: "2026-12-15"
 ---
 
-# 9️⃣ Ingredients in Your Shampoo That Could Be Destroying Your Precious Hair ...
+# Ingredients in Your Shampoo That Could Be Destroying Your Precious Hair ...
 
 Does your crowning glory look more like the booby prize? Constantly having a bad hair day can leave your spirits feeling just as limp as your locks. But the problem could have a simple explanation: it's the ingredients in your shampoo. Some of the most common ingredients are not hair-friendly. So if every days is Bad Hair Day, try avoiding these common culprits …
 

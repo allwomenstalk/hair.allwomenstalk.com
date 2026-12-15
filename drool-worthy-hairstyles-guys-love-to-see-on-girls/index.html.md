@@ -1,5 +1,5 @@
 ---
-title: "Drool-worthy 🤤 Hairstyles Guys Love to See on Girls ..."
+title: "Drool-worthy Hairstyles Guys Love to See on Girls ..."
 description: "Messy Bun; Crown Braid; Lion Hair; Casual Beach Waves; French Braid"
 url: "https://hair.allwomenstalk.com/drool-worthy-hairstyles-guys-love-to-see-on-girls/"
 category: "hair"

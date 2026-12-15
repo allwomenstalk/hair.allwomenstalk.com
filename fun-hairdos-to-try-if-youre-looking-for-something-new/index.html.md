@@ -1,12 +1,12 @@
 ---
-title: "Fun 🤗 Hairdos to Try if You're Looking for Something New ..."
+title: "Fun Hairdos to Try if You're Looking for Something New ..."
 description: "Classic 50's; Easy Peasy Messy Bun; Unicorn Inspired Coachella Hairdo; Get Braided for Prom; Mermaid Hair Waves"
 url: "https://hair.allwomenstalk.com/fun-hairdos-to-try-if-youre-looking-for-something-new/"
 category: "hair"
 last_updated: "2026-12-15"
 ---
 
-# Fun 🤗 Hairdos to Try if You're Looking for Something New ...
+# Fun Hairdos to Try if You're Looking for Something New ...
 
 Wearing the same hairdo every day can get boring. Here are some alternatives to the basic hairdos you are used to. Before you decide to throw your hair up into a ponytail, watch these tutorials and let them inspire you to try something new and fun!
 

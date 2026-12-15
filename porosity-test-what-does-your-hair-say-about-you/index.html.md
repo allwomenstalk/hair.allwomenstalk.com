@@ -1,12 +1,12 @@
 ---
-title: "Porosity Test : What Does Your Hair 🤔 Say about You ?"
+title: "Porosity Test : What Does Your Hair Say about You ?"
 description: "Fill a Small Bowl or Sink with Water; Take a Single Strand of Your Hair; Wait a Few Minutes; What Has Happened to the Strand?"
 url: "https://hair.allwomenstalk.com/porosity-test-what-does-your-hair-say-about-you/"
 category: "hair"
 last_updated: "2026-12-15"
 ---
 
-# Porosity Test : What Does Your Hair 🤔 Say about You ?
+# Porosity Test : What Does Your Hair Say about You ?
 
 'Porosity' refers to the hair's ability to absorb and retain moisture. There are 3 main categories, so which one are you? Take this quick and easy test to determine your answer!
 

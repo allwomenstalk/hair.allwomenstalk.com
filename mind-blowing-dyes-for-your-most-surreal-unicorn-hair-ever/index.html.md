@@ -1,5 +1,5 @@
 ---
-title: "9 Mind-Blowing Dyes for Your Most Surreal Unicorn Hair 🦄 Ever ..."
+title: "9 Mind-Blowing Dyes for Your Most Surreal Unicorn Hair Ever ..."
 description: "Neon Peach Unicorn Hair Dye, $18; Bunny Unicorn Hair Dye, $18; Pony Unicorn Hair Dye, $18; Strawberry Jam Unicorn Hair Dye, $18"
 url: "https://hair.allwomenstalk.com/mind-blowing-dyes-for-your-most-surreal-unicorn-hair-ever/"
 category: "hair"
