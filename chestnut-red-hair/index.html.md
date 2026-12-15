@@ -3,7 +3,7 @@ title: "Chestnut Red Hair: What It Is and What to Ask For"
 description: "Chestnut red hair is a deep brown-red: enough warmth to read as red, with a brunette richness that keeps it from looking bright orange."
 url: "https://hair.allwomenstalk.com/chestnut-red-hair/"
 category: "hair"
-last_updated: "2026-11-12"
+last_updated: "2026-12-15"
 ---
 
 # Chestnut Red Hair: What It Is and What to Ask For
