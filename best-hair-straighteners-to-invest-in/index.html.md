@@ -26,6 +26,10 @@ We looked at the straighteners stylists and beauty editors recommend most and pi
 
 ### 1. ghd Platinum+ Styler: best overall
 
+![Product photo of ghd Platinum+ Styler in Black](https://img.allw.mn/uploads/ghd-platinum-plus-styler-black-1797424109470_800x800.jpg)
+
+[Shop ghd Platinum+ Styler in Black](https://www.ulta.com/p/platinum-styler-1-flat-iron-xlsImpprod15071259?sku=2539159)
+
 The ghd Platinum+ is the straightener to buy if you want great results with almost no effort. It has no temperature dial. Instead it heats to 365°F, which ghd says is the best temperature for styling, and its sensors check the heat 250 times a second so it stays steady as you work. That makes it a safe choice if you tend to turn other irons up too high.
 
 The 1-inch plates are smooth and glossy, and the rounded edges let you curl as well as straighten. It switches itself off after 30 minutes, works on any voltage for travel and comes with a 3-year warranty. It lists at $319, and it was on sale for $238.99 on ghd's US site when we checked.
@@ -35,6 +39,10 @@ The 1-inch plates are smooth and glossy, and the rounded edges let you curl as w
 
 ### 2. BaBylissPRO Nano Titanium 1¼": best for thick or coarse hair
 
+![Product photo of BaBylissPRO Nano Titanium 1¼-inch straightening iron](https://img.allw.mn/uploads/babylisspro-nano-titanium-1-25-inch-flat-iron-1797424109073_500x500.jpg)
+
+[Shop BaBylissPRO Nano Titanium 1¼-inch straightening iron](https://www.ulta.com/p/nano-titanium-ionic-straightening-iron-xlsImpprod3540301?sku=2211737)
+
 This is a salon classic for a reason. Titanium plates heat quickly and stay hot, reaching up to 450°F, so thick, coarse or very curly hair straightens in fewer passes. The wider 1¼-inch plates cover more hair at once, which helps if you have a lot of it. It works on dual voltage and has a 4-year warranty. It costs $179.99 at Ulta.
 
 **Good for:** thick, coarse or tightly curled hair.
@@ -42,12 +50,20 @@ This is a salon classic for a reason. Titanium plates heat quickly and stay hot,
 
 ### 3. InfinitiPro by Conair 1" Rainbow Titanium: best affordable straightener
 
+![Product photo of InfinitiPro by Conair 1-inch Rainbow Titanium flat iron](https://img.allw.mn/uploads/infinitipro-by-conair-rainbow-titanium-flat-iron-1797424109173_840x840.jpg)
+
+[Shop InfinitiPro by Conair 1-inch Rainbow Titanium flat iron](https://www.walmart.com/ip/896983171)
+
 If you want a reliable flat iron without spending much, this is the one. It has floating titanium plates that press evenly on your hair, an ion generator to cut frizz and 6 heat settings up to 450°F. It heats up in about 30 seconds, shuts off by itself and has a 5-year warranty. It usually costs $49.99, and it was on clearance for $29.99 at Kohl's when we checked.
 
 **Good for:** students, beginners and anyone who wants a good backup iron.
 **Keep in mind:** the plates are a little less smooth than on salon irons, so go slowly on long hair.
 
 ### 4. Dyson Airstrait: best for straightening damp hair
+
+![Product photo of Dyson Airstrait straightener in Nickel and Copper](https://img.allw.mn/uploads/dyson-airstrait-straightener-nickel-copper-1797424109427_840x840.jpg)
+
+[Shop Dyson Airstrait straightener in Nickel and Copper](https://www.bestbuy.com/product/dyson-airstrait-straightener-nickel-copper/J3ZCSYCWRY)
 
 The Airstrait works differently from every other iron on this list. It has no hot plates. Instead it blows air down through two arms, so you can dry and straighten your hair at the same time, starting from damp. It has a wet-to-dry mode and a dry mode, three airflow speeds and a lock that holds the arms open for drying your roots. It costs $499.
 
