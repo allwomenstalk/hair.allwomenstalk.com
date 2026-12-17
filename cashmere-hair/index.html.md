@@ -3,7 +3,7 @@ title: "Cashmere Hair: What It Is and What to Ask Your Colorist"
 description: "Cashmere brunette blends fine beige, champagne or caramel highlights into a soft brown base. See who it suits, what to ask for and how to style it."
 url: "https://hair.allwomenstalk.com/cashmere-hair/"
 category: "hair"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Cashmere Hair: What It Is and What to Ask Your Colorist
