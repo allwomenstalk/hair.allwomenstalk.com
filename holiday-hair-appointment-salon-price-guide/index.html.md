@@ -3,7 +3,7 @@ title: "What Should a Holiday Hair Appointment Cost? Start With What You’re Bo
 description: "A standard haircut lists at a median of $35 in Booksy’s U.S. data. Add a blow-dry and the median is $69."
 url: "https://hair.allwomenstalk.com/holiday-hair-appointment-salon-price-guide/"
 category: "hair"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # What Should a Holiday Hair Appointment Cost? Start With What You’re Booking

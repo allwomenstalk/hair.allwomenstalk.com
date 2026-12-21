@@ -3,7 +3,7 @@ title: "Ella Langley’s Shoulder-Grazing Haircut Keeps Her Signature Curtain Ba
 description: "Stylist Ashley Wahler took off the length and left the detail that makes the singer’s hair instantly recognizable."
 url: "https://hair.allwomenstalk.com/ella-langley-shoulder-length-haircut-curtain-bangs/"
 category: "hair"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Ella Langley’s Shoulder\-Grazing Haircut Keeps Her Signature Curtain Bangs

@@ -3,7 +3,7 @@ title: "18 of Today's Charming Hair Inspo That Will Make Your Day ..."
 description: "@cloandflo; @kirstenzellers; @luxyhair; @yourbraids; @kayleymelissa"
 url: "https://hair.allwomenstalk.com/of-todays-charming-hair-inspo-that-will-make-your-day/"
 category: "hair"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 18 of Today's Charming Hair Inspo That Will Make Your Day ...
