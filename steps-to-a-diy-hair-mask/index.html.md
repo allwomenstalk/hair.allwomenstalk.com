@@ -1,12 +1,12 @@
 ---
-title: "8 Steps to a DIY Hair Mask ..."
-description: "Eggs; Avo; Honey; Olive Oil; Blend"
+title: "8 Steps to a DIY Hair Mask"
+description: "I recently dyed my hair, and if you’re in the same boat, you will absolutely understand that strange, crisp dry feeling that comes directly after using…"
 url: "https://hair.allwomenstalk.com/steps-to-a-diy-hair-mask/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 8 Steps to a DIY Hair Mask ...
+# 8 Steps to a DIY Hair Mask
 
 I recently dyed my hair, and if you’re in the same boat, you will absolutely understand that strange, crisp dry feeling that comes directly after using artificial colour. In order to restore some moisture and regain my hair’s original movement, body and softness, I’ve set about searching for a good, hydrating treatment product. So far, none has proved more effective that this one that I threw together in my kitchen so I thought I’d share the recipe with you. Here it is: 8 steps to a DIY hair mask.
 
@@ -48,18 +48,18 @@ Top Photo Credit: [data.whicdn.com](http://data.whicdn.com/images/8148890/tumblr
 
 ## Related Posts
 
+- [what causes extreme dandruff](https://hair.allwomenstalk.com/things-that-cause-dandruff/)
+- [envious curls](https://hair.allwomenstalk.com/7-reasons-i-envy-curly-hair/)
+- [sign of healthy hair](https://hair.allwomenstalk.com/7-signs-of-healthy-hair/)
 - [10 things to know about coloring your hair](https://hair.allwomenstalk.com/things-you-should-know-about-dyeing-your-hair/)
-- [how to make my hair stay in place](https://hair.allwomenstalk.com/ways-to-make-your-hair-stay-fresh-longer/)
-- [how to style long hair](https://hair.allwomenstalk.com/universal-tips-on-how-to-style-long-hair/)
 - [ceramic hair straightener good or bad](https://hair.allwomenstalk.com/tips-to-care-for-your-ceramic-straightener/)
 - [how to choose the best haircut](https://hair.allwomenstalk.com/essential-tips-on-how-to-choose-the-best-haircut/)
-- [Top 8 Hair Care Mistakes to Avoid ...](https://hair.allwomenstalk.com/top-8-hair-care-mistakes-to-avoid/)
-- [sign of healthy hair](https://hair.allwomenstalk.com/7-signs-of-healthy-hair/)
+- [how to style long hair](https://hair.allwomenstalk.com/universal-tips-on-how-to-style-long-hair/)
+- [how to make my hair stay in place](https://hair.allwomenstalk.com/ways-to-make-your-hair-stay-fresh-longer/)
 - [highlighting hair at home](https://hair.allwomenstalk.com/hair-highlighting-tips-you-should-know/)
-- [envious curls](https://hair.allwomenstalk.com/7-reasons-i-envy-curly-hair/)
-- [what causes extreme dandruff](https://hair.allwomenstalk.com/things-that-cause-dandruff/)
-- [8 Ingredients for a Homemade Cleanser ...](https://skincare.allwomenstalk.com/ingredients-for-a-homemade-cleanser/)
-- [8 Ways to Deal with Dry Hair ...](https://hair.allwomenstalk.com/8-ways-to-deal-with-dry-hair/)
+- [Top 8 Hair Care Mistakes to Avoid](https://hair.allwomenstalk.com/top-8-hair-care-mistakes-to-avoid/)
+- [8 Ingredients for a Homemade Cleanser](https://skincare.allwomenstalk.com/ingredients-for-a-homemade-cleanser/)
+- [8 Ways to Deal with Dry Hair](https://hair.allwomenstalk.com/8-ways-to-deal-with-dry-hair/)
 
 ## Site Information
 

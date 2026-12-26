@@ -1,12 +1,12 @@
 ---
-title: "10 Inspirational Natural Hair Divas ..."
-description: "Tamera Mowry; Solange Knowles; Andy Allo; Janelle Monae; Nikia Phoenix"
+title: "10 Inspirational Natural Hair Divas"
+description: "These natural hair divas have inspired me over the years to rock my natural curls, even on days when I feel like an alien and want to give up."
 url: "https://hair.allwomenstalk.com/inspirational-natural-hair-divas/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2021-03-04"
 ---
 
-# 10 Inspirational Natural Hair Divas ...
+# 10 Inspirational Natural Hair Divas
 
 These natural hair divas have inspired me over the years to rock my natural curls, even on days when I feel like an alien and want to give up. If you have natural curly hair that tends to frizz, then you understand how frustrating this hair journey can me. But it also can be incredibly rewarding, because there is nothing quite as empowering as walking in the fullness of who you are, hair included. Who is your favorite natural hair diva on this list?
 
@@ -74,18 +74,18 @@ There are days when I get overwhelmed with my natural curls, so I keep inspirati
 
 ## Related Posts
 
-- [long bob hairstyles for square face](https://hair.allwomenstalk.com/hairstyles-to-show-off-your-square-face-beautifully/)
-- [braids wet hair](https://hair.allwomenstalk.com/styles-for-wet-hair/)
-- [is wearing hair cuffs cultural appropriation](https://hair.allwomenstalk.com/gorgeous-hair-styles-for-lazy-girls-like-me/)
-- [extreme pompadour](https://hair.allwomenstalk.com/fierce-cuts-for-a-bold-natural-you/)
-- [haircuts good for heart shaped faces](https://hair.allwomenstalk.com/sweet-hairstyles-for-your-heart-shaped-face/)
-- [middle part pulled back](https://hair.allwomenstalk.com/hairspo-photos-for-the-office/)
 - [sequin dress hairstyles](https://hair.allwomenstalk.com/sexy-hairstyles-to-try-out-for-your-next-date-night/)
-- [shoulder length hair shaped around face](https://hair.allwomenstalk.com/flattering-hairstyles-for-round-faces/)
 - [pearl hairstyles](https://hair.allwomenstalk.com/adorable-little-girl-hairstyles-your-daughter-will-love/)
+- [extreme pompadour](https://hair.allwomenstalk.com/fierce-cuts-for-a-bold-natural-you/)
+- [shoulder length hair shaped around face](https://hair.allwomenstalk.com/flattering-hairstyles-for-round-faces/)
+- [braids wet hair](https://hair.allwomenstalk.com/styles-for-wet-hair/)
+- [haircuts good for heart shaped faces](https://hair.allwomenstalk.com/sweet-hairstyles-for-your-heart-shaped-face/)
 - [long pony hairstyles](https://hair.allwomenstalk.com/puffy-ponytails-to-pep-up-your-style/)
-- [10 Hottest Celebrity Hairstyles ...](https://hair.allwomenstalk.com/hottest-celebrity-hairstyles/)
-- [20 Fabulous Celebrity Hair Cuts ...](https://hair.allwomenstalk.com/fabulous-celebrity-hair-cuts/)
+- [long bob hairstyles for square face](https://hair.allwomenstalk.com/hairstyles-to-show-off-your-square-face-beautifully/)
+- [is wearing hair cuffs cultural appropriation](https://hair.allwomenstalk.com/gorgeous-hair-styles-for-lazy-girls-like-me/)
+- [middle part pulled back](https://hair.allwomenstalk.com/hairspo-photos-for-the-office/)
+- [10 Hottest Celebrity Hairstyles](https://hair.allwomenstalk.com/hottest-celebrity-hairstyles/)
+- [20 Fabulous Celebrity Hair Cuts](https://hair.allwomenstalk.com/fabulous-celebrity-hair-cuts/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Nontoxic Shampoos That Are Great for Your Hair and the Environment ..."
-description: "Soap for Goodness Sake; Miessence; Ava Anderson; Carina Organics; Chagrin Valley Soap and Salve"
+title: "7 Nontoxic Shampoos That Are Great for Your Hair and the Environment"
+description: "There are a surprising number of toxic ingredients in shampoo, which is why using a nontoxic shampoo is a good idea."
 url: "https://hair.allwomenstalk.com/nontoxic-shampoos-that-are-great-for-your-hair-and-the-environment/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Nontoxic Shampoos That Are Great for Your Hair and the Environment ...
+# 7 Nontoxic Shampoos That Are Great for Your Hair and the Environment
 
 There are a surprising number of toxic ingredients in shampoo, which is why using a nontoxic shampoo is a good idea. Most shampoos contain harmful endocrine disruptors that can cause thyroid problems, reproductive problems, and growth problems. Also, many shampoos contain ingredients that are harmful to the environment like sulfates, which have a negative impact on aquatic environments. Because of these health and environmental problems that can occur from ingredients in shampoo, switching to a nontoxic shampoo is a great alternative. Fortunately, there are many great choices.
 
@@ -56,18 +56,18 @@ If you are looking for a nontoxic shampoo, any of these would be a great option.
 
 ## Related Posts
 
-- [john frieda frizz ease glossing mist](https://hair.allwomenstalk.com/shine-sprays-to-give-your-hair-enviable-sheen/)
-- [organic hair care lines](https://hair.allwomenstalk.com/organic-hair-care-brands-to-try-now/)
-- [air dry conditioner](https://hair.allwomenstalk.com/radical-reasons-to-use-dry-conditioner/)
-- [butter milk for hair](https://food.allwomenstalk.com/foods-to-put-on-your-hair-to-make-it-shiny-and-radiant/)
 - [white girl perms](https://hair.allwomenstalk.com/great-online-resources-for-curly-haired-women/)
-- [naturally curly hair tools](https://hair.allwomenstalk.com/helpful-tools-for-naturally-curly-hair/)
+- [air dry conditioner](https://hair.allwomenstalk.com/radical-reasons-to-use-dry-conditioner/)
 - [worst ingredients in hair products](https://hair.allwomenstalk.com/worst-ingredients-for-your-hair/)
-- [aveda dry remedy mask](https://hair.allwomenstalk.com/deep-moisturising-treatments-for-gorgeous-hair/)
-- [best leave in conditioner for soft hair](https://hair.allwomenstalk.com/best-leave-in-conditioners-for-soft-hair/)
 - [percy and reed dry shampoo](https://hair.allwomenstalk.com/best-dry-conditioners-for-when-you-need-a-lift-me-up/)
-- [7 Shampoos for Color-Treated Hair ...](https://allwomenstalk.com/7-shampoos-for-color-treated-hair/)
-- [7 Awesome Hair Products to Try ...](https://allwomenstalk.com/7-awesome-hair-products-to-try/)
+- [naturally curly hair tools](https://hair.allwomenstalk.com/helpful-tools-for-naturally-curly-hair/)
+- [organic hair care lines](https://hair.allwomenstalk.com/organic-hair-care-brands-to-try-now/)
+- [john frieda frizz ease glossing mist](https://hair.allwomenstalk.com/shine-sprays-to-give-your-hair-enviable-sheen/)
+- [butter milk for hair](https://food.allwomenstalk.com/foods-to-put-on-your-hair-to-make-it-shiny-and-radiant/)
+- [best leave in conditioner for soft hair](https://hair.allwomenstalk.com/best-leave-in-conditioners-for-soft-hair/)
+- [aveda dry remedy mask](https://hair.allwomenstalk.com/deep-moisturising-treatments-for-gorgeous-hair/)
+- [7 Shampoos for Color-Treated Hair](https://allwomenstalk.com/7-shampoos-for-color-treated-hair/)
+- [7 Awesome Hair Products to Try](https://allwomenstalk.com/7-awesome-hair-products-to-try/)
 
 ## Site Information
 

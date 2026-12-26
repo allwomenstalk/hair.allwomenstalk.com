@@ -1,12 +1,12 @@
 ---
-title: "11 Crazy Hair Colors You Wish You Had ..."
-description: "Bright Red; Purple Hair; Royal Blue; Grey/Silver Hair; Rainbow Hair"
+title: "11 Crazy Hair Colors You Wish You Had"
+description: "I've always wanted an eye popping and attention grabbing unique hair color."
 url: "https://hair.allwomenstalk.com/crazy-hair-colors-you-wish-you-had/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 11 Crazy Hair Colors You Wish You Had ...
+# 11 Crazy Hair Colors You Wish You Had
 
 I've always wanted an eye popping and attention grabbing unique hair color. Unfortunately I now work in a corporate environment that frowns upon that sort of look. Thus, I am going to take you on a journey through 11 of the craziest hair colors you wish you had so you can be envious with me! If you are lucky enough to actually have these colors done to your own hair, just know that they require a lot of bleaching and upkeep to keep the colors looking amazing. So make sure you're ready to make the sacrifice to the health of your hair and commitment before attempting to copy these colors.
 
@@ -58,18 +58,18 @@ When picking your color, keep in mind that some colors don’t last as long as o
 
 ## Related Posts
 
-- [hairstyles for restaurant workers](https://hair.allwomenstalk.com/easy-hairstyles-you-can-do-on-the-go/)
-- [famous hairstyles](https://hair.allwomenstalk.com/iconic-hairstyles-that-everyone-should-have/)
-- [bold hair colours](https://hair.allwomenstalk.com/daring-hair-color-ideas/)
-- [long hair tutorials](https://hair.allwomenstalk.com/great-hair-tutorials-for-gorgeous-long-wavy-hair/)
 - [are sideburns cool](https://hair.allwomenstalk.com/best-sideburns-to-date/)
 - [short hair girl riding](https://hair.allwomenstalk.com/great-hairstyles-for-riding-a-bike/)
+- [hairstyles for restaurant workers](https://hair.allwomenstalk.com/easy-hairstyles-you-can-do-on-the-go/)
 - [fashion week hair](https://hair.allwomenstalk.com/cool-fall-fashion-week-hair-styles/)
 - [hairstyles for really short hair](https://hair.allwomenstalk.com/quickie-hairstyles-for-short-to-medium-hair/)
 - [riche stylo eye timeless spark](https://hair.allwomenstalk.com/hottest-celebrity-hair-color-changes-this-season/)
+- [long hair tutorials](https://hair.allwomenstalk.com/great-hair-tutorials-for-gorgeous-long-wavy-hair/)
 - [wedding headpiece for short hair](https://diy.allwomenstalk.com/gorgeous-diy-bridal-hair-pieces/)
-- [8 Gorgeous Hair Colors to Think about ...](https://hair.allwomenstalk.com/gorgeous-hair-colors-to-think-about/)
-- [10 Tips on How to Pick the Right Hair Color ...](https://allwomenstalk.com/10-tips-on-how-to-pick-the-right-hair-color/)
+- [famous hairstyles](https://hair.allwomenstalk.com/iconic-hairstyles-that-everyone-should-have/)
+- [bold hair colours](https://hair.allwomenstalk.com/daring-hair-color-ideas/)
+- [8 Gorgeous Hair Colors to Think about](https://hair.allwomenstalk.com/gorgeous-hair-colors-to-think-about/)
+- [10 Tips on How to Pick the Right Hair Color](https://allwomenstalk.com/10-tips-on-how-to-pick-the-right-hair-color/)
 
 ## Site Information
 

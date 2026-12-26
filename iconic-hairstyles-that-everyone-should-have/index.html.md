@@ -1,12 +1,12 @@
 ---
-title: "10 Iconic Hairstyles That Everyone Should Have ..."
-description: "Pixie Crop; Beehives; Waved Bob; Choppy Layers; Red"
+title: "10 Iconic Hairstyles That Everyone Should Have"
+description: "What is your favorite hairstyle ever? Was it long?"
 url: "https://hair.allwomenstalk.com/iconic-hairstyles-that-everyone-should-have/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Iconic Hairstyles That Everyone Should Have ...
+# 10 Iconic Hairstyles That Everyone Should Have
 
 What is your favorite hairstyle ever? Was it long? Short? A great colour you loved, or inspired by your favorite actress or celebrity? Hairstyles are very personal things. They can make or break your look, give you a whole new style and help you move on from past events. Considering cutting your hair? Here are 10 iconic hairstyles that every woman should try at least once – and who we loved them on.
 
@@ -72,22 +72,20 @@ Different to Courtney Love’s crazy styles, Meg Ryan’s bedhead look was casua
 
 So, who have I missed? There are thousands of great iconic hairstyles across the ages – Katy Perry, Elizabeth Taylor, Rihanna, Sinead O’Conner and Cara Delevigne come to mind straight away. Which of these looks would you love to wear, and which would you avoid? I’d love to know what to try next!
 
-Top Image Source: [pinterest.com](https://www.pinterest.com/pin/32299322299011221/)
-
 ## Related Posts
 
-- [fab hair and nails](https://hair.allwomenstalk.com/new-years-hair-resolutions-to-make/)
-- [how to wear hair charms](https://hair.allwomenstalk.com/tutorials-to-help-you-learn-how-to-wear-hair-jewelry/)
-- [kool aid dye dark hair](https://hair.allwomenstalk.com/temporary-ways-to-color-your-hair/)
-- [hairstyle for flower crown](https://wedding.allwomenstalk.com/gorgeous-bridal-floral-crown-hairstyles/)
+- [bold hair colours](https://hair.allwomenstalk.com/daring-hair-color-ideas/)
 - [holidays hairstyles](https://hair.allwomenstalk.com/hot-holiday-hairstyles/)
-- [different ways to style your hair](https://hair.allwomenstalk.com/quick-and-easy-ways-to-style-your-hair/)
+- [fab hair and nails](https://hair.allwomenstalk.com/new-years-hair-resolutions-to-make/)
+- [hairstyle for flower crown](https://wedding.allwomenstalk.com/gorgeous-bridal-floral-crown-hairstyles/)
 - [low bun hairstyles](https://hair.allwomenstalk.com/low-bun-hairstyles-to-wear-this-fall/)
 - [cocktail hairstyles for long hair](https://hair.allwomenstalk.com/ideas-for-last-minute-party-hairstyles-for-long-hair/)
-- [bold hair colours](https://hair.allwomenstalk.com/daring-hair-color-ideas/)
+- [different ways to style your hair](https://hair.allwomenstalk.com/quick-and-easy-ways-to-style-your-hair/)
+- [kool aid dye dark hair](https://hair.allwomenstalk.com/temporary-ways-to-color-your-hair/)
+- [how to wear hair charms](https://hair.allwomenstalk.com/tutorials-to-help-you-learn-how-to-wear-hair-jewelry/)
 - [how ombre hair at home](https://hair.allwomenstalk.com/reasons-to-get-ombre-hair/)
-- [9 Wedding Hairdos That Look Spectacular ...](https://wedding.allwomenstalk.com/9-wedding-hairdos-that-look-spectacular/)
-- [7 Classic Hairstyles to Try ...](https://hair.allwomenstalk.com/7-classic-hairstyles-to-try/)
+- [9 Wedding Hairdos That Look Spectacular](https://wedding.allwomenstalk.com/9-wedding-hairdos-that-look-spectacular/)
+- [7 Classic Hairstyles to Try](https://hair.allwomenstalk.com/7-classic-hairstyles-to-try/)
 
 ## Site Information
 

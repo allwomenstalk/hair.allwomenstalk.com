@@ -1,12 +1,12 @@
 ---
-title: "9 Spring 2013 Hair Trends to Try ..."
-description: "Slick Chignons; Retro Hairdos; Wet Look; Super Straight; Simple Braids"
+title: "9 Spring 2013 Hair Trends to Try"
+description: "Spring 2013 hair trends are pretty fuss-free this season."
 url: "https://hair.allwomenstalk.com/spring-hair-trends-to-try/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Spring 2013 Hair Trends to Try ...
+# 9 Spring 2013 Hair Trends to Try
 
 Spring 2013 hair trends are pretty fuss-free this season. Many designers chose to send their models down the Spring 2013 runways with minimalist hairdos that could easily be achieved by those playing along at home. Whether it’s a nineties grunge take on dead straight hair or something more ladylike in the form of a low chignon, the key is to keep it simple this spring. Take a look at some of the hottest spring 2013 hair trends, below.
 
@@ -50,18 +50,18 @@ These are just some spring hair trends that you could easily try out at home. Si
 
 ## Related Posts
 
-- [8 Hottest Summer Streetstyle Trends ...](https://streetstyle.allwomenstalk.com/hottest-summer-streetstyle-trends/)
-- [8 Best Streetstyle Accessories for Spring ...](https://streetstyle.allwomenstalk.com/best-streetstyle-accessories-for-spring/)
-- [7 Ways to Implement Spring'13 Trends ...](https://fashion.allwomenstalk.com/ways-to-implement-spring13-trends/)
-- [7 Key Spring Looks for 2013 ...](https://beauty.allwomenstalk.com/key-spring-looks-for/)
-- [13 Trends to Stop Wearing Now ...](https://fashion.allwomenstalk.com/trends-to-stop-wearing-now/)
-- [7 Spring Makeup Lines to Look Forward to ...](https://makeup.allwomenstalk.com/spring-makeup-lines-to-look-forward-to/)
-- [8 Spring Colors to Be on the Lookout for ...](https://fashion.allwomenstalk.com/spring-colors-to-be-on-the-lookout-for/)
-- [8 Trends from the AW13 Shows ...](https://fashion.allwomenstalk.com/trends-from-the-aw13-shows/)
-- [13 New Food Trends for 2013 ...](https://eatial.com/new-food-trends-for/)
-- [7 Trends I Find a Bit over the Top ...](https://fashion.allwomenstalk.com/trends-i-find-a-bit-over-the-top/)
-- [9 Wedding Hairdos That Look Spectacular ...](https://wedding.allwomenstalk.com/9-wedding-hairdos-that-look-spectacular/)
-- [7 Classic Hairstyles to Try ...](https://hair.allwomenstalk.com/7-classic-hairstyles-to-try/)
+- [7 Ways to Implement Spring'13 Trends](https://fashion.allwomenstalk.com/ways-to-implement-spring13-trends/)
+- [7 Key Spring Looks for 2013](https://beauty.allwomenstalk.com/key-spring-looks-for/)
+- [13 New Food Trends for 2013](https://eatial.com/new-food-trends-for/)
+- [8 Spring Colors to Be on the Lookout for](https://fashion.allwomenstalk.com/spring-colors-to-be-on-the-lookout-for/)
+- [7 Spring Makeup Lines to Look Forward to](https://makeup.allwomenstalk.com/spring-makeup-lines-to-look-forward-to/)
+- [8 Trends from the AW13 Shows](https://fashion.allwomenstalk.com/trends-from-the-aw13-shows/)
+- [13 Trends to Stop Wearing Now](https://fashion.allwomenstalk.com/trends-to-stop-wearing-now/)
+- [8 Best Streetstyle Accessories for Spring](https://streetstyle.allwomenstalk.com/best-streetstyle-accessories-for-spring/)
+- [8 Hottest Summer Streetstyle Trends](https://streetstyle.allwomenstalk.com/hottest-summer-streetstyle-trends/)
+- [7 Trends I Find a Bit over the Top](https://fashion.allwomenstalk.com/trends-i-find-a-bit-over-the-top/)
+- [9 Wedding Hairdos That Look Spectacular](https://wedding.allwomenstalk.com/9-wedding-hairdos-that-look-spectacular/)
+- [7 Classic Hairstyles to Try](https://hair.allwomenstalk.com/7-classic-hairstyles-to-try/)
 
 ## Site Information
 

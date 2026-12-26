@@ -1,12 +1,12 @@
 ---
-title: "11 Things You Need to Know before You Get a Perm ..."
-description: "Perms Are Back on Trend; Undamaged Hair is the Best Base; It’s a Long-Term Investment; It’s Not as Good to Go as They’d Have You Believe; Lighten up!"
+title: "11 Things You Need to Know before You Get a Perm"
+description: "Things you need to know about perms are the topic of today’s post and the reason I’m doing a post on curly perms is the fact that there are way too many…"
 url: "https://hair.allwomenstalk.com/things-you-need-to-know-about-perms/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 11 Things You Need to Know before You Get a Perm ...
+# 11 Things You Need to Know before You Get a Perm
 
 **Things you need to know about perms** are the topic of today’s post and the reason I’m doing a post on curly perms is the fact that there are way too many important things to know about them and great **tips for a perfect perm** that deserve to be shared. Take a peek at these interesting **things you need to know about perms** before you decide to give this treatment a go.
 
@@ -78,18 +78,18 @@ This article written in collaboration with editor, Eliza Martinez
 
 ## Related Posts
 
-- [why is my haircut so bad](https://hair.allwomenstalk.com/tips-on-how-to-survive-a-bad-haircut/)
-- [best beauticians near me](https://beauty.allwomenstalk.com/tips-for-how-to-choose-a-beauty-salon/)
-- [we care for your hair](https://hair.allwomenstalk.com/reasons-to-take-better-care-of-your-hair-right-now/)
-- [what to do when you have dry hair](https://hair.allwomenstalk.com/fantastic-tips-on-how-to-fix-dry-hair/)
 - [i do my own hair](https://hair.allwomenstalk.com/situations-in-which-you-should-do-your-own-hair/)
-- [tips for silky hair](https://hair.allwomenstalk.com/tips-for-silky-hair/)
+- [what to do when you have dry hair](https://hair.allwomenstalk.com/fantastic-tips-on-how-to-fix-dry-hair/)
+- [best beauticians near me](https://beauty.allwomenstalk.com/tips-for-how-to-choose-a-beauty-salon/)
 - [how to prevent hair tangles](https://hair.allwomenstalk.com/tips-on-how-to-avoid-tangled-hair/)
+- [we care for your hair](https://hair.allwomenstalk.com/reasons-to-take-better-care-of-your-hair-right-now/)
+- [why does hair get static in winter](https://hair.allwomenstalk.com/tips-to-reduce-hair-static-in-winter/)
 - [no-poo](https://hair.allwomenstalk.com/helpful-tips-for-going-no-poo/)
 - [long hair very](https://hair.allwomenstalk.com/cons-of-having-long-hair/)
-- [why does hair get static in winter](https://hair.allwomenstalk.com/tips-to-reduce-hair-static-in-winter/)
-- [7 Things You Need to Know before a Brazilian Wax ....](https://skincare.allwomenstalk.com/7-things-you-need-to-know-before-a-brazilian-wax/)
-- [7 Things You Should Know before Getting Hair Exten...](https://hair.allwomenstalk.com/7-things-you-should-know-before-getting-hair-extensions/)
+- [tips for silky hair](https://hair.allwomenstalk.com/tips-for-silky-hair/)
+- [why is my haircut so bad](https://hair.allwomenstalk.com/tips-on-how-to-survive-a-bad-haircut/)
+- [7 Things You Need to Know before a Brazilian Wax](https://skincare.allwomenstalk.com/7-things-you-need-to-know-before-a-brazilian-wax/)
+- [7 Things You Should Know before Getting Hair Extensions](https://hair.allwomenstalk.com/7-things-you-should-know-before-getting-hair-extensions/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Ingredients for Your Hair ..."
-description: "Sodium Laurel Sulfate; Sodium Laureate Sulfate; Mineral Oil and Petrolatum; Isopropyl Alcohol; Imidazolidinyl Urea and DMDM Hydantoin"
+title: "7 Worst Ingredients for Your Hair"
+description: "You may think the most difficult decision you’ll have to make when picking your shampoo and conditioner is choosing between Vivacious Vanilla and…"
 url: "https://hair.allwomenstalk.com/worst-ingredients-for-your-hair/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2014-02-27"
 ---
 
-# 7 Worst Ingredients for Your Hair ...
+# 7 Worst Ingredients for Your Hair
 
 You may think the most difficult decision you’ll have to make when picking your shampoo and conditioner is choosing between Vivacious Vanilla and Marvelous Mango scent, but in reality you should be looking for the 7 worst ingredients for your hair. Keeping your locks lustrous and full of body can be as easy as switching the products you use on your hair. Look out for this list of the 7 worst ingredients for your hair and start a healthier routine today!
 
@@ -42,18 +42,18 @@ This can be a lot of scary information to take in, especially since these are ju
 
 ## Related Posts
 
-- [purpose of clarifying shampoo](https://hair.allwomenstalk.com/reasons-to-use-a-clarifying-shampoo/)
-- [infusium spray](https://hair.allwomenstalk.com/great-products-for-naturally-curly-hair-that-work-for-me/)
-- [john frieda frizz ease glossing mist](https://hair.allwomenstalk.com/shine-sprays-to-give-your-hair-enviable-sheen/)
-- [organic hair care lines](https://hair.allwomenstalk.com/organic-hair-care-brands-to-try-now/)
-- [white hair locks](https://hair.allwomenstalk.com/hair-products-every-girl-needs-for-luscious-locks/)
-- [naturally curly hair tools](https://hair.allwomenstalk.com/helpful-tools-for-naturally-curly-hair/)
 - [percy and reed dry shampoo](https://hair.allwomenstalk.com/best-dry-conditioners-for-when-you-need-a-lift-me-up/)
+- [naturally curly hair tools](https://hair.allwomenstalk.com/helpful-tools-for-naturally-curly-hair/)
+- [organic hair care lines](https://hair.allwomenstalk.com/organic-hair-care-brands-to-try-now/)
+- [john frieda frizz ease glossing mist](https://hair.allwomenstalk.com/shine-sprays-to-give-your-hair-enviable-sheen/)
 - [butter milk for hair](https://food.allwomenstalk.com/foods-to-put-on-your-hair-to-make-it-shiny-and-radiant/)
 - [best leave in conditioner for soft hair](https://hair.allwomenstalk.com/best-leave-in-conditioners-for-soft-hair/)
 - [aveda dry remedy mask](https://hair.allwomenstalk.com/deep-moisturising-treatments-for-gorgeous-hair/)
-- [7 Ways to Make Your Hair Look Healthier ...](https://hair.allwomenstalk.com/7-ways-to-make-your-hair-look-healthier/)
-- [8 Things That Damage Hair ...](https://hair.allwomenstalk.com/8-things-that-damage-hair/)
+- [white hair locks](https://hair.allwomenstalk.com/hair-products-every-girl-needs-for-luscious-locks/)
+- [purpose of clarifying shampoo](https://hair.allwomenstalk.com/reasons-to-use-a-clarifying-shampoo/)
+- [infusium spray](https://hair.allwomenstalk.com/great-products-for-naturally-curly-hair-that-work-for-me/)
+- [7 Ways to Make Your Hair Look Healthier](https://hair.allwomenstalk.com/7-ways-to-make-your-hair-look-healthier/)
+- [8 Things That Damage Hair](https://hair.allwomenstalk.com/8-things-that-damage-hair/)
 
 ## Site Information
 

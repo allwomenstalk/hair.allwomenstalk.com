@@ -1,12 +1,12 @@
 ---
-title: "Why You Need to Take the Plunge and Crop Your Cut ..."
-description: "It’s Cooler; Less Product; Low Maintenance; Showcases Your Face; Professional"
+title: "Why You Need to Take the Plunge and Crop Your Cut"
+description: "I have gone in for a short haircut several times, but over the years have decided I like it longer rather than shorter."
 url: "https://hair.allwomenstalk.com/reasons-to-take-the-plunge-and-get-a-short-haircut/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2014-08-25"
 ---
 
-# Why You Need to Take the Plunge and Crop Your Cut ...
+# Why You Need to Take the Plunge and Crop Your Cut
 
 I have gone in for a short haircut several times, but over the years have decided I like it longer rather than shorter. However, I wish I could pull off a short haircut because I love the way they look and feel. I just don’t think they look that great on me. The good news is that even if you hate the cut, it’s just hair and it will grow back eventually. So there’s really no reason not to take the risk and get your locks chopped off. Who knows? You might find out you really love it!
 
@@ -42,18 +42,18 @@ Have you ever gone for a short haircut? What were your reasons? I got mine chopp
 
 ## Related Posts
 
-- [Foolproof Tricks for Getting Silky Smooth Hair ...](https://hair.allwomenstalk.com/ways-to-get-silky-smooth-hair/)
-- [What's Your Hair Color Say about You? ...](https://hair.allwomenstalk.com/whats-your-hair-color-say-about-you/)
-- [7 Reasons to Break up with Your Hairstylist ...](https://hair.allwomenstalk.com/reasons-to-break-up-with-your-hairstylist/)
-- [7 Tips on Getting Rid of Greasy Hair ...](https://hair.allwomenstalk.com/tips-on-getting-rid-of-greasy-hair/)
+- [Foolproof Tricks for Getting Silky Smooth Hair](https://hair.allwomenstalk.com/ways-to-get-silky-smooth-hair/)
+- [What's Your Hair Color Say about You?](https://hair.allwomenstalk.com/whats-your-hair-color-say-about-you/)
+- [7 Reasons to Break up with Your Hairstylist](https://hair.allwomenstalk.com/reasons-to-break-up-with-your-hairstylist/)
+- [7 Tips on Getting Rid of Greasy Hair](https://hair.allwomenstalk.com/tips-on-getting-rid-of-greasy-hair/)
 - [home hairstyle](https://hair.allwomenstalk.com/steps-to-recreating-your-salon-hairstyle-at-home/)
-- [7 Tips for Dyeing Your Hair Blonde ...](https://hair.allwomenstalk.com/tips-for-dyeing-your-hair-blonde/)
+- [7 Tips for Dyeing Your Hair Blonde](https://hair.allwomenstalk.com/tips-for-dyeing-your-hair-blonde/)
 - [faux side braid](https://hair.allwomenstalk.com/easy-ways-to-step-up-your-braid-game/)
-- [How Often Should You Be Washing Your Hair? ...](https://hair.allwomenstalk.com/how-often-should-you-be-washing-your-hair/)
-- [7 Protective Styles and How to Care for Them ...](https://hair.allwomenstalk.com/protective-styles-and-how-to-care-for-them/)
-- [Hair 101: Easy Tips to Help You Have Healthy Hair ...](https://hair.allwomenstalk.com/hair-101-easy-tips-to-help-you-have-healthy-hair/)
-- [Going Green in Your Garden ...](https://gardening.allwomenstalk.com/going-green-in-your-garden/)
-- [5 Tips on Making Your Own Mulch ...](https://gardening.allwomenstalk.com/5-tips-on-making-your-own-mulch/)
+- [7 Protective Styles and How to Care for Them](https://hair.allwomenstalk.com/protective-styles-and-how-to-care-for-them/)
+- [Hair 101: Easy Tips to Help You Have Healthy Hair](https://hair.allwomenstalk.com/hair-101-easy-tips-to-help-you-have-healthy-hair/)
+- [How Often Should You Be Washing Your Hair?](https://hair.allwomenstalk.com/how-often-should-you-be-washing-your-hair/)
+- [Going Green in Your Garden](https://gardening.allwomenstalk.com/going-green-in-your-garden/)
+- [5 Tips on Making Your Own Mulch](https://gardening.allwomenstalk.com/5-tips-on-making-your-own-mulch/)
 
 ## Site Information
 

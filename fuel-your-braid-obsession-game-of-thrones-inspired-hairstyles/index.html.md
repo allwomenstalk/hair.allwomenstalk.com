@@ -1,12 +1,12 @@
 ---
-title: "Fuel Your Braid Obsession - Game of Thrones Inspired Hairstyles ..."
-description: "Simple Crown Braid; Triple Braid; Tiered Braids; 5 Game of Thrones Hairstyles; Inside-out Braided Ponytail"
+title: "Fuel Your Braid Obsession - Game of Thrones Inspired Hairstyles"
+description: "There are probably very few movies or programs that make you pause the TV or DVR to home in on a hairstyle. Game of Thrones is probably the exception."
 url: "https://hair.allwomenstalk.com/fuel-your-braid-obsession-game-of-thrones-inspired-hairstyles/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2024-03-18"
 ---
 
-# Fuel Your Braid Obsession \- Game of Thrones Inspired Hairstyles ...
+# Fuel Your Braid Obsession \- Game of Thrones Inspired Hairstyles
 
 There are probably very few movies or programs that make you pause the TV or DVR to home in on a hairstyle. Game of Thrones is probably the exception. And if you love braids GOT is simply orgasmic. Find out below how to rock your inner Daenerys or Sansa.
 
@@ -171,17 +171,17 @@ Which hairstyle will land you in the Iron Throne?
 ## Related Posts
 
 - [cabello 4c corto](https://hair.allwomenstalk.com/easy-styles-for-short-kinky-hair/)
-- [silver hair outfits](https://hair.allwomenstalk.com/granny-glam-a-foolproof-guide-to-mastering-the-grey-hair-trend/)
-- [clothes for women with short hair](https://hair.allwomenstalk.com/hair-inspiration-super-ways-to-dress-up-short-hair/)
-- [updos for shoulder length hair easy](https://hair.allwomenstalk.com/summer-hair-keep-your-cool-with-these-updos/)
 - [nose hair braids](https://hair.allwomenstalk.com/chic-boho-hair-styles-your-hair-wants-now/)
-- [beach hair updo](https://hair.allwomenstalk.com/beach-beauty-hairstyles-that-are-perfect-for-wearing-in-the-water/)
-- [hair tie with bobby pins](https://hair.allwomenstalk.com/awesome-ways-to-change-up-your-hair-with-just-bobby-pins/)
 - [mid length loose curls](https://hair.allwomenstalk.com/summer-hair-loose-waves-and-curls-are-causing-a-stir/)
-- [rock ponytail hairstyles](https://hair.allwomenstalk.com/summer-hair-how-many-ways-can-you-rock-a-ponytail/)
 - [holiday hair](https://hair.allwomenstalk.com/time-for-a-holiday-these-vacation-hair-inspos-are-all-you-need-to-know/)
-- [7 Tips for a Beautiful Braid ...](https://hair.allwomenstalk.com/tips-for-a-beautiful-braid/)
-- [7 Tips on How to Perfect the Oh-so-Stylish Braids ...](https://allwomenstalk.com/7-tips-on-how-to-perfect-the-oh-so-stylish-braids-look/)
+- [hair tie with bobby pins](https://hair.allwomenstalk.com/awesome-ways-to-change-up-your-hair-with-just-bobby-pins/)
+- [updos for shoulder length hair easy](https://hair.allwomenstalk.com/summer-hair-keep-your-cool-with-these-updos/)
+- [clothes for women with short hair](https://hair.allwomenstalk.com/hair-inspiration-super-ways-to-dress-up-short-hair/)
+- [silver hair outfits](https://hair.allwomenstalk.com/granny-glam-a-foolproof-guide-to-mastering-the-grey-hair-trend/)
+- [beach hair updo](https://hair.allwomenstalk.com/beach-beauty-hairstyles-that-are-perfect-for-wearing-in-the-water/)
+- [rock ponytail hairstyles](https://hair.allwomenstalk.com/summer-hair-how-many-ways-can-you-rock-a-ponytail/)
+- [7 Tips for a Beautiful Braid](https://hair.allwomenstalk.com/tips-for-a-beautiful-braid/)
+- [7 Tips on How to Perfect the Oh-so-Stylish Braids Look](https://allwomenstalk.com/7-tips-on-how-to-perfect-the-oh-so-stylish-braids-look/)
 
 ## Site Information
 

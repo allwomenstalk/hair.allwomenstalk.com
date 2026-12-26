@@ -1,12 +1,12 @@
 ---
-title: "7 Fantastic Celebrity Hairstyles to \"Steal\" in Fall 2012 ..."
-description: "Nicole Richie’s Feminine Bob; Amanda Seyfried Long Bouncy Curls; Michelle Williams's Cute Pixie Cut; Jordin Sparks’s Red Ombre"
+title: "7 Fantastic Celebrity Hairstyles to \"Steal\" in Fall 2012"
+description: "Celebrity hairstyles for fall 2012 are proving to be quite trendy, chic and oh-so-wearable!"
 url: "https://hair.allwomenstalk.com/fantastic-celebrity-hairstyles-to-steal-in-fall/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Fantastic Celebrity Hairstyles to "Steal" in Fall 2012 ...
+# 7 Fantastic Celebrity Hairstyles to "Steal" in Fall 2012
 
 Celebrity hairstyles for fall 2012 are proving to be quite trendy, chic and oh-so-wearable! In fact, if every third famous lady decided to keep her summer do, we’d have one awesomely chic rainy season! But let’s take a look at some of the best celebrity hairstyles in 2012 so far – shall we? And in case some of you ladies are torn between a few celebrity inspired hairstyles, this list of looks magazines adore ought to help you decide:
 
@@ -54,22 +54,20 @@ Celebrity stylist Mark Townsend and Harper’s Bazaar advise extra care when it 
 
 Are there any other great celebrity hairstyles for fall 2012 that I haven’t mentioned or a particularly awesome style you like and consider perfect for the upcoming season? Do share your fave celebrity inspired hairstyles, ladies and tell me which popular do’s do you heart!
 
-Top Image Source: [livejournal.com](https://ohnotheydidnt.livejournal.com/66817193.html)
-
 ## Related Posts
 
-- [head scarves fashion](https://hair.allwomenstalk.com/amazing-head-scarves-to-update-your-style-with/)
-- [beach hairstyles for long hair](https://hair.allwomenstalk.com/beach-ready-hairstyles-to-try-this-summer/)
 - [celebrity haircuts male](https://hair.allwomenstalk.com/best-hollywood-inspired-haircuts-for-men/)
 - [headband hairstyles](https://hair.allwomenstalk.com/headwraps-to-tame-your-summer-beach-hair/)
-- [how to style curly hair for summer](https://hair.allwomenstalk.com/amazing-summer-hairstyles-for-tightly-curly-hair/)
 - [famous women hairstyles](https://hair.allwomenstalk.com/best-celebrity-hairstyles-of/)
-- [best hairstyles for round faces](https://hair.allwomenstalk.com/best-hairstyles-for-round-faces-2/)
-- [protective styles for short natural hair](https://hair.allwomenstalk.com/great-protective-styles-for-short-hair/)
+- [head scarves fashion](https://hair.allwomenstalk.com/amazing-head-scarves-to-update-your-style-with/)
 - [hairstyles to do with thin hair](https://hair.allwomenstalk.com/awesome-hairstyles-for-fine-thin-hair/)
+- [protective styles for short natural hair](https://hair.allwomenstalk.com/great-protective-styles-for-short-hair/)
 - [hair pin straight](https://hair.allwomenstalk.com/cool-hairstyles-for-pin-straight-hair/)
-- [7 Funkiest Celebrity Hairstyles ...](https://celebs.allwomenstalk.com/7-funkiest-celebrity-hairstyles/)
-- [7 Easy Hairstyles for Fall ...](https://hair.allwomenstalk.com/easy-hairstyles-for-fall/)
+- [best hairstyles for round faces](https://hair.allwomenstalk.com/best-hairstyles-for-round-faces-2/)
+- [how to style curly hair for summer](https://hair.allwomenstalk.com/amazing-summer-hairstyles-for-tightly-curly-hair/)
+- [beach hairstyles for long hair](https://hair.allwomenstalk.com/beach-ready-hairstyles-to-try-this-summer/)
+- [7 Funkiest Celebrity Hairstyles](https://celebs.allwomenstalk.com/7-funkiest-celebrity-hairstyles/)
+- [7 Easy Hairstyles for Fall](https://hair.allwomenstalk.com/easy-hairstyles-for-fall/)
 
 ## Site Information
 

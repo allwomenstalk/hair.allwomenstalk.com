@@ -1,12 +1,12 @@
 ---
-title: "How to Handle Unruly Hair in the Summer Heat ..."
-description: "When the Sun's Fried Your Hair, Moisturise It with a Leave-in Conditioner; Take Your Hat off to That … or Better, Leave It on!; Cleaning up Your Hair Act"
+title: "How to Handle Unruly Hair in the Summer Heat"
+description: "Sun, blue skies and the chance to wear shorts, sandals and floaty dresses … what's not to love about summer?"
 url: "https://hair.allwomenstalk.com/how-to-handle-unruly-hair-in-the-summer-heat/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# How to Handle Unruly Hair in the Summer Heat ...
+# How to Handle Unruly Hair in the Summer Heat
 
 Sun, blue skies and the chance to wear shorts, sandals and floaty dresses … what's not to love about summer? The fact that the heat can play havoc with our hair! Heat, humidity and days on the beach or in the pool can leave your hair looking limp and greasy or starved of moisture. So what can you do to perk your hair up when the summer heat leaves it looking rough? Here's what to do to turn your locks from limp to luscious …
 
@@ -42,18 +42,18 @@ How do you like to style your hair in the summer?
 
 ## Related Posts
 
-- [7 Tricks for Making Your Hair Super Shiny ...](https://hair.allwomenstalk.com/tricks-for-making-your-hair-super-shiny/)
-- [7 Awesome Tips for Girls Who Don't Want to Mess up...](https://hair.allwomenstalk.com/ways-to-workout-without-wrecking-your-hair/)
+- [7 Awesome Tips for Girls Who Don't Want to Mess up Their Hair during a Workout ‍](https://hair.allwomenstalk.com/ways-to-workout-without-wrecking-your-hair/)
 - [paris riche stylo sunshine](https://hair.allwomenstalk.com/revive-your-dry-hair-with-these-tips/)
-- [Do These Things for Soft, Manageable Hair ...](https://hair.allwomenstalk.com/do-these-things-for-soft-manageable-hair/)
-- [paris riche primped and previous](https://hair.allwomenstalk.com/the-best-way-to-get-healthy-shiny-winter-hair/)
-- [Here's Why Your 2nd Day Hair is Actually Sexier .....](https://hair.allwomenstalk.com/heres-why-your-2nd-day-hair-is-actually-sexier/)
-- [Prep Your Hair for Fall with These 7 Easy Steps .....](https://hair.allwomenstalk.com/prep-your-hair-for-fall-with-these-easy-steps/)
-- [How to Bring Your Hair Back to Life when the Summe...](https://hair.allwomenstalk.com/how-to-revive-your-hair-after-summer-takes-its-toll/)
+- [Prep Your Hair for Fall with These 7 Easy Steps](https://hair.allwomenstalk.com/prep-your-hair-for-fall-with-these-easy-steps/)
+- [How to Bring Your Hair Back to Life when the Summer Has Destroyed It](https://hair.allwomenstalk.com/how-to-revive-your-hair-after-summer-takes-its-toll/)
 - [fabolous hair](https://hair.allwomenstalk.com/develop-these-habits-for-fabulous-hair-every-day/)
 - [leboutins](https://hair.allwomenstalk.com/the-trick-to-the-best-blowout-ever/)
-- [Summer Hair Care Tips for Dry Hair ...](https://allwomenstalk.com/summer-hair-care-tips-for-dry-hair/)
-- [Natural Hair Problem Solutions ...](https://allwomenstalk.com/natural-hair-problem-solutions/)
+- [7 Tricks for Making Your Hair Super Shiny](https://hair.allwomenstalk.com/tricks-for-making-your-hair-super-shiny/)
+- [Do These Things for Soft, Manageable Hair](https://hair.allwomenstalk.com/do-these-things-for-soft-manageable-hair/)
+- [Here's Why Your 2nd Day Hair is Actually Sexier](https://hair.allwomenstalk.com/heres-why-your-2nd-day-hair-is-actually-sexier/)
+- [paris riche primped and previous](https://hair.allwomenstalk.com/the-best-way-to-get-healthy-shiny-winter-hair/)
+- [Summer Hair Care Tips for Dry Hair](https://allwomenstalk.com/summer-hair-care-tips-for-dry-hair/)
+- [Natural Hair Problem Solutions](https://allwomenstalk.com/natural-hair-problem-solutions/)
 
 ## Site Information
 

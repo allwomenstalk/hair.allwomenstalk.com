@@ -1,12 +1,12 @@
 ---
-title: "Timeless Hairstyles That Have Been around for Centuries ..."
-description: "Classic Blow out; The Go-to Pony Tail; Side-Swept Elegance; A Chic Chignon; A Rebellious Pixie Cut"
+title: "Timeless Hairstyles That Have Been around for Centuries"
+description: "When you think of timeless hairstyles, you probably can’t think of many. It’s very rare that a hairstyle stays in style for centuries."
 url: "https://hair.allwomenstalk.com/timeless-hairstyles-that-have-been-around-for-centuries/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# Timeless Hairstyles That Have Been around for Centuries ...
+# Timeless Hairstyles That Have Been around for Centuries
 
 When you think of timeless hairstyles, you probably can’t think of many. It’s very rare that a hairstyle stays in style for centuries. That being said, you’d be surprised by how many different styles are timeless, especially the few that have always been in style, they’ve just had a few tweaks and adjustments to keep up with the times! Whether it’s a simple bun or something that’s just a little more complicated, it can be difficult to come up with ideas. If you’re looking for timeless or classic hairstyles that will never go out of style a la Taylor Swift (although I can’t confirm if she’s ever worn her hair in any of these styles) than this list is the perfect list for you!
 
@@ -56,18 +56,18 @@ Which of these timeless hairstyles do you love the most? I think I love them all
 
 ## Related Posts
 
-- [retro hair](https://hair.allwomenstalk.com/every-woman-should-have-these-types-of-retro-hair-accessories/)
-- [sweeping bangs long hair](https://hair.allwomenstalk.com/and-this-is-why-bangs-are-so-hot-right-now/)
 - [hairstyles for grade 8 grad](https://hair.allwomenstalk.com/these-are-the-hottest-hair-trends-for-spring-check-them-out-now/)
-- [anne hathaway waterfall bangs](https://hair.allwomenstalk.com/these-long-hair-inspos-will-make-you-love-your-locks/)
-- [sexy hair ideas](https://hair.allwomenstalk.com/look-sexy-during-your-work-out-session-with-these-hairstyles/)
 - [simple easy easter hairstyles](https://hair.allwomenstalk.com/look-hot-during-the-holidays-how-should-you-style-your-hair-this-easter/)
-- [tatie glam shop](https://hair.allwomenstalk.com/hair-trend-beach-waves-inspos-you-must-copy-this-spring/)
 - [hiking hair styles](https://hair.allwomenstalk.com/got-to-have-hairstyles-for-girls-with-long-hair/)
+- [sweeping bangs long hair](https://hair.allwomenstalk.com/and-this-is-why-bangs-are-so-hot-right-now/)
+- [anne hathaway waterfall bangs](https://hair.allwomenstalk.com/these-long-hair-inspos-will-make-you-love-your-locks/)
+- [retro hair](https://hair.allwomenstalk.com/every-woman-should-have-these-types-of-retro-hair-accessories/)
+- [tatie glam shop](https://hair.allwomenstalk.com/hair-trend-beach-waves-inspos-you-must-copy-this-spring/)
 - [how often should i wash my short hair](https://hair.allwomenstalk.com/call-your-stylist-short-hair-is-officially-more-manageable-than-long-hair/)
 - [long bon](https://hair.allwomenstalk.com/sick-of-having-long-hair-check-out-these-long-bob-inspos-now/)
-- [7 Classic Hairstyles to Try ...](https://hair.allwomenstalk.com/7-classic-hairstyles-to-try/)
-- [9 Stunningly Iconic Celebrity Hairstyles to Try .....](https://hair.allwomenstalk.com/stunningly-iconic-celebrity-hairstyles-to-try/)
+- [sexy hair ideas](https://hair.allwomenstalk.com/look-sexy-during-your-work-out-session-with-these-hairstyles/)
+- [7 Classic Hairstyles to Try](https://hair.allwomenstalk.com/7-classic-hairstyles-to-try/)
+- [9 Stunningly Iconic Celebrity Hairstyles to Try](https://hair.allwomenstalk.com/stunningly-iconic-celebrity-hairstyles-to-try/)
 
 ## Site Information
 

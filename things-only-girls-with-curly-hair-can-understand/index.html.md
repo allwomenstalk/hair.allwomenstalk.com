@@ -1,12 +1,12 @@
 ---
-title: "7 Things Only Girls with Curly Hair Can Understand ..."
-description: "You Don’t Need to Own a Brush; You’ve Got to Stock up on Conditioner; You Can’t Just Wake up and Go; It’s Hard to Find the Bobby Pins You Put in This Morning"
+title: "7 Things Only Girls with Curly Hair Can Understand"
+description: "I spent many years fighting my curly hair because I wanted it to be straight. Once I had kids, I gave that up and learned to love my curls."
 url: "https://hair.allwomenstalk.com/things-only-girls-with-curly-hair-can-understand/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things Only Girls with Curly Hair Can Understand ...
+# 7 Things Only Girls with Curly Hair Can Understand
 
 I spent many years fighting my curly hair because I wanted it to be straight. Once I had kids, I gave that up and learned to love my curls. That being said, there are some things you only understand if your hair is curly. Considering a perm so that you can enjoy some great spirals of your own? Think about these things if you want to have curls. If you already have them, this list is sure to make you smile because you will be able to commiserate with everything on it.
 
@@ -42,18 +42,18 @@ Do you have curly hair? What would you add to this list?
 
 ## Related Posts
 
-- [why are girls always tired](https://funny.allwomenstalk.com/things-girls-who-are-always-tired-can-relate-to/)
-- [thankful woman](https://inspiration.allwomenstalk.com/things-every-woman-should-be-thankful-for/)
-- [how to become a feminist](https://lifestyle.allwomenstalk.com/how-to-become-a-better-feminist-in/)
-- [ladies big](https://lifestyle.allwomenstalk.com/problems-women-with-big-butts-have/)
-- [natural college girls](https://funny.allwomenstalk.com/lies-all-college-girls-tell-their-parents/)
-- [college girl new year](https://teen.allwomenstalk.com/new-years-resolutions-for-college-girls/)
-- [what are a man's obligations in life](https://inspiration.allwomenstalk.com/obligations-every-woman-has/)
-- [usopp bandages](https://money.allwomenstalk.com/things-a-woman-should-always-have-at-work/)
 - [what is the cleaning spell in harry potter](https://funny.allwomenstalk.com/modern-harry-potter-spells-that-would-make-a-womans-life-easier/)
+- [what are a man's obligations in life](https://inspiration.allwomenstalk.com/obligations-every-woman-has/)
+- [ladies big](https://lifestyle.allwomenstalk.com/problems-women-with-big-butts-have/)
+- [thankful woman](https://inspiration.allwomenstalk.com/things-every-woman-should-be-thankful-for/)
+- [why are girls always tired](https://funny.allwomenstalk.com/things-girls-who-are-always-tired-can-relate-to/)
 - [how to be a better feminist](https://lifestyle.allwomenstalk.com/want-to-be-a-better-feminist-heres-what-you-need-to-do/)
-- [8 Curly Hairstyles to Try ...](https://hair.allwomenstalk.com/curly-hairstyles-to-try/)
-- [25 Super-Easy Hairstyles Only Girls with Long Hair...](https://hair.allwomenstalk.com/super-easy-everyday-hairstyles-for-extremely-long-hair/)
+- [college girl new year](https://teen.allwomenstalk.com/new-years-resolutions-for-college-girls/)
+- [natural college girls](https://funny.allwomenstalk.com/lies-all-college-girls-tell-their-parents/)
+- [how to become a feminist](https://lifestyle.allwomenstalk.com/how-to-become-a-better-feminist-in/)
+- [usopp bandages](https://money.allwomenstalk.com/things-a-woman-should-always-have-at-work/)
+- [8 Curly Hairstyles to Try](https://hair.allwomenstalk.com/curly-hairstyles-to-try/)
+- [25 Super-Easy Hairstyles Only Girls with Long Hair Will Appreciate](https://hair.allwomenstalk.com/super-easy-everyday-hairstyles-for-extremely-long-hair/)
 
 ## Site Information
 

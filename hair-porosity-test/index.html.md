@@ -1,12 +1,12 @@
 ---
-title: "Hair Porosity Test and All You Need to Knowabout Your Hair Type ..."
-description: "Let's do a Hair Porosity Test First; Types of Hair - Low Porosity 💁🏽; You Have MEDIUM POROSITY Hair 🙆🏽; High POROSITY Hair 🙋🏽"
+title: "Hair Porosity Test and All You Need to Knowabout Your Hair Type"
+description: "Having a hair porosity test and knowing the type of hair you have is extremely important."
 url: "https://hair.allwomenstalk.com/hair-porosity-test/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2024-02-22"
 ---
 
-# Hair Porosity Test and All You Need to Knowabout Your Hair Type ...
+# Hair Porosity Test and All You Need to Knowabout Your Hair Type
 
 Having a hair porosity test and knowing the type of hair you have is extremely important. You need to have this key information about your hair structure before you try different regimes and products.
 
@@ -87,18 +87,18 @@ Remember, there is no "normal hair". There is just hair that god gave you ❤️
 
 ## Related Posts
 
-- [what is 2c hair texture](https://hair.allwomenstalk.com/care-tips-for-type-2c-hair/)
-- [different kinds of perms for short hair](https://hair.allwomenstalk.com/care-tips-for-short-permed-hair/)
-- [how to lighten hair](https://hair.allwomenstalk.com/how-to-lighten-your-hair-at-home/)
-- [black hair personality](https://hair.allwomenstalk.com/what-your-hair-color-says-about-your-personality/)
-- [how do you trim bangs](https://hair.allwomenstalk.com/how-to-trim-your-own-bangs/)
 - [tricks to make your hair grow faster](https://hair.allwomenstalk.com/how-to-make-hair-grow-faster/)
+- [different kinds of perms for short hair](https://hair.allwomenstalk.com/care-tips-for-short-permed-hair/)
+- [what is 2c hair texture](https://hair.allwomenstalk.com/care-tips-for-type-2c-hair/)
+- [black hair personality](https://hair.allwomenstalk.com/what-your-hair-color-says-about-your-personality/)
 - [corte africano](https://hair.allwomenstalk.com/tips-for-how-to-wake-up-with-perfect-hair/)
-- [silky hair meaning](https://hair.allwomenstalk.com/how-to-get-super-soft-silky-hair/)
+- [how do you trim bangs](https://hair.allwomenstalk.com/how-to-trim-your-own-bangs/)
+- [how to lighten hair](https://hair.allwomenstalk.com/how-to-lighten-your-hair-at-home/)
 - [curls queen](https://hair.allwomenstalk.com/ways-for-curly-girls-to-coddle-their-curls/)
+- [silky hair meaning](https://hair.allwomenstalk.com/how-to-get-super-soft-silky-hair/)
 - [give your hair more volume](https://hair.allwomenstalk.com/ways-to-add-more-volume-to-your-hair/)
-- [7 Things You Should Know before Getting Hair Exten...](https://hair.allwomenstalk.com/7-things-you-should-know-before-getting-hair-extensions/)
-- [7 Things You Should Know about Dyeing Your Hair .....](https://hair.allwomenstalk.com/things-you-should-know-about-dyeing-your-hair/)
+- [7 Things You Should Know before Getting Hair Extensions](https://hair.allwomenstalk.com/7-things-you-should-know-before-getting-hair-extensions/)
+- [7 Things You Should Know about Dyeing Your Hair](https://hair.allwomenstalk.com/things-you-should-know-about-dyeing-your-hair/)
 
 ## Site Information
 

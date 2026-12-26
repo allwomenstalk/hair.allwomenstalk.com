@@ -1,12 +1,12 @@
 ---
-title: "80s Hairstyles It's Time to Bring Back ..."
-description: "The Side High Tail; The Whale Spout; Half up; The Wrap up; Feathered"
+title: "80s Hairstyles It's Time to Bring Back"
+description: "80s fashion wasn't as bad as everyone thinks. In fact, they had some pretty awesome ideas, from weave ponytail hairstyles to Rachel Green’s layered cut."
 url: "https://hair.allwomenstalk.com/80s-hairstyles-its-time-to-bring-back/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2024-05-31"
 ---
 
-# 80s Hairstyles It's Time to Bring Back ...
+# 80s Hairstyles It's Time to Bring Back
 
 80s fashion wasn't as bad as everyone thinks. In fact, they had some pretty awesome ideas, from [weave ponytail hairstyles](https://www.juliahair.com/weave-ponytail.html) to Rachel Green’s layered cut. That's why we should bring back these hairstyles that _Allure_ has kindly reminded us existed:
 
@@ -86,18 +86,18 @@ Would you wear your hair in any of these styles, or do you think the past should
 
 ## Related Posts
 
-- [side swept bangs](https://hair.allwomenstalk.com/killer-bangs-that-will-keep-your-updos-looking-adorable/)
-- [100 different hairstyles](https://hair.allwomenstalk.com/years-of-mens-hairstyles/)
-- [katy perry blue bob](https://hair.allwomenstalk.com/katy-perry-hair-styles-to-steal/)
-- [updos that don t damage hair](https://hair.allwomenstalk.com/hairstyles-that-work-well-on-damaged-hair/)
-- [ponytail on side](https://hair.allwomenstalk.com/side-pony-inspiration-from-your-favorite-celebs/)
-- [cute hairstyles for waitresses](https://hair.allwomenstalk.com/hairstyles-to-use-when-youre-going-on-a-run/)
 - [preppy hairstyles curly hair](https://hair.allwomenstalk.com/hairstyles-thatll-bring-out-your-preppy-side/)
+- [updos that don t damage hair](https://hair.allwomenstalk.com/hairstyles-that-work-well-on-damaged-hair/)
+- [100 different hairstyles](https://hair.allwomenstalk.com/years-of-mens-hairstyles/)
+- [side swept bangs](https://hair.allwomenstalk.com/killer-bangs-that-will-keep-your-updos-looking-adorable/)
 - [last minute crazy hair day ideas girl](https://hair.allwomenstalk.com/the-evolution-of-hairstyles-through-history/)
-- [jessie j short blonde hair](https://hair.allwomenstalk.com/the-evolution-of-jessie-js-hair-in-photos/)
 - [candice delong hairstyles](https://hair.allwomenstalk.com/sexy-hairstyles-thatll-show-off-your-neck-and-shoulders/)
-- [9 Stunningly Iconic Celebrity Hairstyles to Try .....](https://hair.allwomenstalk.com/stunningly-iconic-celebrity-hairstyles-to-try/)
-- [8 Celebrity Hairstyles You Should Steal ...](https://allwomenstalk.com/8-celebrity-hairstyles-you-should-steal/)
+- [katy perry blue bob](https://hair.allwomenstalk.com/katy-perry-hair-styles-to-steal/)
+- [ponytail on side](https://hair.allwomenstalk.com/side-pony-inspiration-from-your-favorite-celebs/)
+- [jessie j short blonde hair](https://hair.allwomenstalk.com/the-evolution-of-jessie-js-hair-in-photos/)
+- [cute hairstyles for waitresses](https://hair.allwomenstalk.com/hairstyles-to-use-when-youre-going-on-a-run/)
+- [9 Stunningly Iconic Celebrity Hairstyles to Try](https://hair.allwomenstalk.com/stunningly-iconic-celebrity-hairstyles-to-try/)
+- [8 Celebrity Hairstyles You Should Steal](https://allwomenstalk.com/8-celebrity-hairstyles-you-should-steal/)
 
 ## Site Information
 

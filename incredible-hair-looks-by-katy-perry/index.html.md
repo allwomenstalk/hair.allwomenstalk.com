@@ -1,12 +1,12 @@
 ---
-title: "27 Incredible Hair Looks by Katy Perry ..."
-description: "Purple and Blue Ponytail; Old Hollywood Glam; Punk Updo; Purple Ombre; Long, Dark Waves"
+title: "27 Incredible Hair Looks by Katy Perry"
+description: "It seems like Katy Perry is always changing up her look with different hair color, makeup and of course her unforgettable sense of style."
 url: "https://hair.allwomenstalk.com/incredible-hair-looks-by-katy-perry/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 27 Incredible Hair Looks by Katy Perry ...
+# 27 Incredible Hair Looks by Katy Perry
 
 It seems like Katy Perry is always changing up her look with different hair color, makeup and of course her unforgettable sense of style. I thought it'd be fun to look though some of her hair history and look at all the different hues and hairstyles worn by Katy Perry!
 
@@ -190,18 +190,18 @@ What do you think Katy will do next? I love that she likes to have fun with her 
 
 ## Related Posts
 
-- [fabulous hair styles](https://hair.allwomenstalk.com/fabulous-hairstyles-for-school/)
-- [cameron diaz bob haircut the holiday](https://hair.allwomenstalk.com/hairspiration-the-cutest-bobs-lobs-for-fall/)
-- [green peek a boo braids](https://hair.allwomenstalk.com/hair-how-to-the-peek-a-boo-braid/)
-- [michelle williams hair color](https://hair.allwomenstalk.com/take-some-fall-hair-color-inspiration-from-these-celebs/)
 - [updos for hair](https://hair.allwomenstalk.com/sensational-second-day-hair-ideas/)
-- [disney gemini celebrities](https://celebs.allwomenstalk.com/were-these-celebrity-hairstyles-inspired-by-disney-princesses/)
+- [michelle williams hair color](https://hair.allwomenstalk.com/take-some-fall-hair-color-inspiration-from-these-celebs/)
+- [cameron diaz bob haircut the holiday](https://hair.allwomenstalk.com/hairspiration-the-cutest-bobs-lobs-for-fall/)
+- [fabulous hair styles](https://hair.allwomenstalk.com/fabulous-hairstyles-for-school/)
 - [pinterest hair styles](https://hair.allwomenstalk.com/fancy-braided-hairstyle-ideas-from-pinterest/)
 - [classic updos](https://hair.allwomenstalk.com/ways-to-switch-up-classic-hairstyles-for-school/)
+- [disney gemini celebrities](https://celebs.allwomenstalk.com/were-these-celebrity-hairstyles-inspired-by-disney-princesses/)
+- [green peek a boo braids](https://hair.allwomenstalk.com/hair-how-to-the-peek-a-boo-braid/)
 - [womens fauxhawk](https://hair.allwomenstalk.com/break-out-of-your-hair-rut-with-this-fauxhawk-tutorial/)
 - [ponytail with bobby pins](https://hair.allwomenstalk.com/really-cool-ways-to-use-bobby-pins/)
-- [7 Funkiest Celebrity Hairstyles ...](https://celebs.allwomenstalk.com/7-funkiest-celebrity-hairstyles/)
-- [20 Fabulous Celebrity Hair Cuts ...](https://hair.allwomenstalk.com/fabulous-celebrity-hair-cuts/)
+- [7 Funkiest Celebrity Hairstyles](https://celebs.allwomenstalk.com/7-funkiest-celebrity-hairstyles/)
+- [20 Fabulous Celebrity Hair Cuts](https://hair.allwomenstalk.com/fabulous-celebrity-hair-cuts/)
 
 ## Site Information
 

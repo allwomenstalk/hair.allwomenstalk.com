@@ -1,12 +1,12 @@
 ---
-title: "8 Tips for Being Nice to Your Hair ..."
-description: "Be Careful with Shampoo and Conditioner; Watch the Heat; Pick the Right Products; Use the Best Brush; Know when (Not) to Comb"
+title: "8 Tips for Being Nice to Your Hair"
+description: "I once went through a three month phase where it seemed like every day was a bad hair day, because I simply wasn’t taking good care of my hair."
 url: "https://hair.allwomenstalk.com/tips-for-being-nice-to-your-hair/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2021-06-26"
 ---
 
-# 8 Tips for Being Nice to Your Hair ...
+# 8 Tips for Being Nice to Your Hair
 
 I once went through a three month phase where it seemed like every day was a bad hair day, because I simply wasn’t taking good care of my hair. Your hair can pay you back when you aren’t nice to it, and its revenge can result in disaster. The good news is that it’s actually really easy to treat your hair well, so that you’ll always have a lovely, glorious head of it. To start out, here are some great tips for being nice to your hair than can banish bad hair days for good.
 
@@ -46,18 +46,18 @@ It’s important to care for your hair. You want it to be nice to you when you g
 
 ## Related Posts
 
-- [how to minimise hair breakage](https://hair.allwomenstalk.com/tips-to-minimise-breakage/)
-- [makeover tips](https://hair.allwomenstalk.com/quick-hair-makeover-tips/)
-- [8 Steps to Beautiful Curls ...](https://hair.allwomenstalk.com/steps-to-beautiful-curls/)
-- [7 Things That Prevent Normal Hair Growth ...](https://hair.allwomenstalk.com/things-that-prevent-normal-hair-growth/)
-- [remedy for scaly scalp](https://hair.allwomenstalk.com/ways-to-remedy-a-dry-scalp/)
-- [7 Ways to Naturally Add Color to Your Hair ...](https://hair.allwomenstalk.com/ways-to-naturally-add-color-to-your-hair/)
-- [shiny hair tips](https://hair.allwomenstalk.com/pro-tips-for-super-shiny-hair/)
+- [8 Steps to Beautiful Curls](https://hair.allwomenstalk.com/steps-to-beautiful-curls/)
 - [gold tones in hair](https://hair.allwomenstalk.com/how-to-get-blonde-hair-7-ways-to-fight-yellow-tones/)
-- [7 Ways to Fight Frizzy Hair ...](https://hair.allwomenstalk.com/ways-to-fight-frizzy-hair/)
+- [7 Ways to Naturally Add Color to Your Hair](https://hair.allwomenstalk.com/ways-to-naturally-add-color-to-your-hair/)
+- [how to minimise hair breakage](https://hair.allwomenstalk.com/tips-to-minimise-breakage/)
+- [remedy for scaly scalp](https://hair.allwomenstalk.com/ways-to-remedy-a-dry-scalp/)
+- [7 Ways to Fight Frizzy Hair](https://hair.allwomenstalk.com/ways-to-fight-frizzy-hair/)
 - [how to keep hair from getting staticy](https://hair.allwomenstalk.com/ways-to-keep-your-hair-static-free/)
-- [7 Ways to Make Your Hair Look Healthier ...](https://hair.allwomenstalk.com/7-ways-to-make-your-hair-look-healthier/)
-- [8 Wild Things to do with Your Hair ...](https://hair.allwomenstalk.com/8-wild-things-to-do-with-your-hair/)
+- [makeover tips](https://hair.allwomenstalk.com/quick-hair-makeover-tips/)
+- [7 Things That Prevent Normal Hair Growth](https://hair.allwomenstalk.com/things-that-prevent-normal-hair-growth/)
+- [shiny hair tips](https://hair.allwomenstalk.com/pro-tips-for-super-shiny-hair/)
+- [7 Ways to Make Your Hair Look Healthier](https://hair.allwomenstalk.com/7-ways-to-make-your-hair-look-healthier/)
+- [8 Wild Things to do with Your Hair](https://hair.allwomenstalk.com/8-wild-things-to-do-with-your-hair/)
 
 ## Site Information
 

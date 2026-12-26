@@ -1,12 +1,12 @@
 ---
-title: "How Often Should You Be Washing Your Hair? ..."
-description: "After chains like Blo and Drybar started popping up years ago, the number of new dry shampoos on the market has dramatically increased. \"What started as a…"
+title: "How Often Should You Be Washing Your Hair?"
+description: "After chains like Blo and Drybar started popping up years ago, the number of new dry shampoos on the market has dramatically increased."
 url: "https://hair.allwomenstalk.com/how-often-should-you-be-washing-your-hair/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2018-10-23"
 ---
 
-# How Often Should You Be Washing Your Hair? ...
+# How Often Should You Be Washing Your Hair?
 
 After chains like Blo  and Drybar started popping up years ago, the number of new dry shampoos on the market has dramatically increased. "What started as a smart way to stretch your blowout has turned into a major time  and money saver... and made dirty hair socially permissible," says Nunzio Saviano, an NYC hair salon owner. The oil absorbers in dry shampoo make unwashed hair look fresh and create texture and volume... but how often should you go between washes?
 
@@ -18,17 +18,17 @@ How do you know what's going to work best for you? Listen to your scalp! If you 
 
 ## Related Posts
 
-- [7 Tips for Hydrating Hair during Fall ...](https://hair.allwomenstalk.com/tips-for-hydrating-hair-during-fall/)
-- [7 Myths about Hair You Shouldn't Believe ...](https://hair.allwomenstalk.com/myths-about-hair-you-shouldnt-believe/)
-- [7 Hair Commandments to Live by ...](https://hair.allwomenstalk.com/hair-commandments-to-live-by/)
-- [7 Ways to Have Better Hair Every Day ...](https://hair.allwomenstalk.com/ways-to-have-better-hair-every-day/)
-- [7 Tips for Coloring Your Hair at Home ...](https://hair.allwomenstalk.com/tips-for-coloring-your-hair-at-home/)
-- [7 Splendid Tips for Brushing Your Hair ...](https://hair.allwomenstalk.com/splendid-tips-for-brushing-your-hair/)
-- [loreal paris color stylo smoky shadow conquest](https://hair.allwomenstalk.com/times-not-to-cut-your-hair-short/)
-- [7 Easy Ways to Treat Split Ends ...](https://hair.allwomenstalk.com/easy-ways-to-treat-split-ends/)
+- [7 Ways to Treat Thinning Hair](https://hair.allwomenstalk.com/ways-to-treat-thinning-hair/)
 - [hair brushing routine](https://hair.allwomenstalk.com/ways-to-get-the-most-out-of-your-hair-brushing-routine/)
-- [7 Ways to Treat Thinning Hair ...](https://hair.allwomenstalk.com/ways-to-treat-thinning-hair/)
-- [7 Reasons to Use a Clarifying Shampoo ...](https://hair.allwomenstalk.com/reasons-to-use-a-clarifying-shampoo/)
+- [loreal paris color stylo smoky shadow conquest](https://hair.allwomenstalk.com/times-not-to-cut-your-hair-short/)
+- [7 Ways to Have Better Hair Every Day](https://hair.allwomenstalk.com/ways-to-have-better-hair-every-day/)
+- [7 Myths about Hair You Shouldn't Believe](https://hair.allwomenstalk.com/myths-about-hair-you-shouldnt-believe/)
+- [7 Tips for Coloring Your Hair at Home](https://hair.allwomenstalk.com/tips-for-coloring-your-hair-at-home/)
+- [7 Tips for Hydrating Hair during Fall](https://hair.allwomenstalk.com/tips-for-hydrating-hair-during-fall/)
+- [7 Hair Commandments to Live by](https://hair.allwomenstalk.com/hair-commandments-to-live-by/)
+- [7 Splendid Tips for Brushing Your Hair](https://hair.allwomenstalk.com/splendid-tips-for-brushing-your-hair/)
+- [7 Easy Ways to Treat Split Ends](https://hair.allwomenstalk.com/easy-ways-to-treat-split-ends/)
+- [7 Reasons to Use a Clarifying Shampoo](https://hair.allwomenstalk.com/reasons-to-use-a-clarifying-shampoo/)
 - [Are You Washing Your Hair Right?](https://hair.allwomenstalk.com/are-you-washing-your-hair-right/)
 
 ## Site Information

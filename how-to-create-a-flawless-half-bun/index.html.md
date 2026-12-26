@@ -1,12 +1,12 @@
 ---
-title: "How to Create a Flawless Half Bun ..."
-description: "Start by Separating Your Hair in Half from the Top; Secure the Top Half of Your Hair with an Elastic"
+title: "How to Create a Flawless Half Bun"
+description: "As if a bun wasn’t cute enough, now the half bun is trending in a big way."
 url: "https://hair.allwomenstalk.com/how-to-create-a-flawless-half-bun/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# How to Create a Flawless Half Bun ...
+# How to Create a Flawless Half Bun
 
 As if a bun wasn’t cute enough, now the half bun is trending in a big way. The half bun allows you to do a half up and half down look while also having your hair out of your face. If you’ve never worn a half bun, now is the time to give it a try. It’s a super sophisticated look that you can wear to work or anywhere you go on your days off. Here’s how to get a flawless half bun without committing very much time or effort.
 
@@ -42,18 +42,18 @@ Have you ever done a half bun? What other tips for getting it just right can you
 
 ## Related Posts
 
+- [paris la maximalist eyeshadow blinged and brilliant](https://hair.allwomenstalk.com/rules-of-hair-salon-etiquette-every-girl-must-know/)
+- [heater for hair](https://hair.allwomenstalk.com/how-to-keep-your-hair-healthy-with-the-furnace-on/)
+- [how to make curly hair dry faster](https://hair.allwomenstalk.com/how-to-make-your-hair-air-dry-faster/)
+- [cross country hairstyles](https://hair.allwomenstalk.com/hair-tips-that-runners-should-swear-by/)
 - [why does my hair look better after sweating](https://hair.allwomenstalk.com/how-to-refresh-your-hair-after-a-sweaty-workout/)
 - [listerine for dandruff](https://hair.allwomenstalk.com/how-to-protect-your-hair-from-dandruff-in-the-winter/)
-- [twisting hair for curls overnight](https://hair.allwomenstalk.com/heatless-tricks-for-curling-your-hair/)
-- [velcro rollers how to use](https://hair.allwomenstalk.com/tips-and-tricks-for-using-hair-rollers/)
-- [cross country hairstyles](https://hair.allwomenstalk.com/hair-tips-that-runners-should-swear-by/)
-- [paris la maximalist eyeshadow blinged and brillian...](https://hair.allwomenstalk.com/rules-of-hair-salon-etiquette-every-girl-must-know/)
-- [how to make curly hair dry faster](https://hair.allwomenstalk.com/how-to-make-your-hair-air-dry-faster/)
-- [heater for hair](https://hair.allwomenstalk.com/how-to-keep-your-hair-healthy-with-the-furnace-on/)
 - [embrace frizzy hair](https://hair.allwomenstalk.com/how-to-embrace-your-cute-curly-hair/)
+- [velcro rollers how to use](https://hair.allwomenstalk.com/tips-and-tricks-for-using-hair-rollers/)
+- [twisting hair for curls overnight](https://hair.allwomenstalk.com/heatless-tricks-for-curling-your-hair/)
 - [how to make long curls](https://hair.allwomenstalk.com/how-to-make-your-curls-last-all-day-long/)
-- [8 Steps to Beautiful Bed Head Hair ...](https://hair.allwomenstalk.com/8-steps-to-beautiful-bed-head-hair/)
-- [8 Steps to Beautiful Curls ...](https://hair.allwomenstalk.com/steps-to-beautiful-curls/)
+- [8 Steps to Beautiful Bed Head Hair](https://hair.allwomenstalk.com/8-steps-to-beautiful-bed-head-hair/)
+- [8 Steps to Beautiful Curls](https://hair.allwomenstalk.com/steps-to-beautiful-curls/)
 
 ## Site Information
 

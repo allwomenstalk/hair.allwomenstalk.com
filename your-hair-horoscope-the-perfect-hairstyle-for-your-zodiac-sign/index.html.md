@@ -1,12 +1,12 @@
 ---
-title: "Your 2019 Hair Horoscope ..."
-description: "Aries; Taurus; Gemini; Cancer; Leo"
+title: "Your 2019 Hair Horoscope"
+description: "Early in a new year it is always tempting to want to make a big change or a fresh start in some area of your life."
 url: "https://hair.allwomenstalk.com/your-hair-horoscope-the-perfect-hairstyle-for-your-zodiac-sign/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# Your 2019 Hair Horoscope ...
+# Your 2019 Hair Horoscope
 
 Early in a new year it is always tempting to want to make a big change or a fresh start in some area of your life. For many people, it could be a job or a relationship, but if you’re looking for something a little smaller scale, then what about your hair!? It might not seem like a big deal, but your hair and the way that you choose to wear it can have a big impact on your personality. Here is **the perfect hairstyle for your zodiac sign** this year.
 
@@ -84,18 +84,18 @@ Long mermaid waves are the perfect look for a Pisces. They are stunning and can 
 
 ## Related Posts
 
-- [aries is the best sign](https://lifestyle.allwomenstalk.com/why-an-aries-is-probably-the-best-zodiac-sign-to-befriend/)
-- [Taurus Monthly Horoscope ...](https://allwomenstalk.com/taurus-monthly-horoscope/)
-- [Leo Monthly Horoscope ...](https://allwomenstalk.com/leo-monthly-horoscope/)
-- [Scorpio Monthly Horoscope ...](https://allwomenstalk.com/scorpio-monthly-horoscope/)
 - [astrology 101](https://lifestyle.allwomenstalk.com/astrology-101-how-to-interpret-your-horoscope/)
-- [Pisces Monthly Horoscope ...](https://allwomenstalk.com/pisces-monthly-horoscope/)
 - [psychic online readings](https://lifestyle.allwomenstalk.com/pros-and-cons-of-an-online-psychic-reading/)
+- [aries is the best sign](https://lifestyle.allwomenstalk.com/why-an-aries-is-probably-the-best-zodiac-sign-to-befriend/)
+- [Taurus Monthly Horoscope](https://allwomenstalk.com/taurus-monthly-horoscope/)
+- [Scorpio Monthly Horoscope](https://allwomenstalk.com/scorpio-monthly-horoscope/)
 - [virgo monthly horoscope](https://allwomenstalk.com/virgo-montly-horoscope/)
-- [Cancer Monthly Horoscope ...](https://allwomenstalk.com/cancer-monthly-horoscope/)
-- [Gemini Monthly Horoscope ...](https://allwomenstalk.com/gemini-weekly-horoscope/)
-- [Hair It is (Part One) ...](https://allwomenstalk.com/hair-it-is-part-one/)
-- [20 Best Celebrity Hairstyles of 2012 ...](https://hair.allwomenstalk.com/best-celebrity-hairstyles-of/)
+- [Gemini Monthly Horoscope](https://allwomenstalk.com/gemini-weekly-horoscope/)
+- [Leo Monthly Horoscope](https://allwomenstalk.com/leo-monthly-horoscope/)
+- [Pisces Monthly Horoscope](https://allwomenstalk.com/pisces-monthly-horoscope/)
+- [Cancer Monthly Horoscope](https://allwomenstalk.com/cancer-monthly-horoscope/)
+- [Hair It is (Part One)](https://allwomenstalk.com/hair-it-is-part-one/)
+- [20 Best Celebrity Hairstyles of 2012](https://hair.allwomenstalk.com/best-celebrity-hairstyles-of/)
 
 ## Site Information
 

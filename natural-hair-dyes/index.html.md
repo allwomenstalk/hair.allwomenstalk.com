@@ -1,12 +1,12 @@
 ---
-title: "4 Natural Hair Dyes That Won't Damage Your Hair ..."
-description: "Henna; Lemon Juice; Chamomile Tea; Coffee"
+title: "4 Natural Hair Dyes That Won't Damage Your Hair"
+description: "From adding chunky highlights to your hair when you were a teen to dying your hair purple in college to touching up those gray roots in our forties, we…"
 url: "https://hair.allwomenstalk.com/natural-hair-dyes/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2017-11-14"
 ---
 
-# 4 Natural Hair Dyes That Won't Damage Your Hair ...
+# 4 Natural Hair Dyes That Won't Damage Your Hair
 
 From adding chunky highlights to your hair when you were a teen to dying your hair purple in college to touching up those gray roots in our forties, we all love dyeing our hair. But did you know there are some **natural hair dyes** and that's important for several reasons.
 
@@ -34,18 +34,18 @@ You can use coffee to darken your hair. Mix two cups of conditioner with 4 table
 
 ## Related Posts
 
-- [oats good for hair growth](https://hair.allwomenstalk.com/diy-natural-nourishing-milk-oats-olive-oil-mask-for-healthy-hair-growth-for-all-types-of-hair/)
-- [Women's Hair Loss - New Information & Technology. ...](https://allwomenstalk.com/womens-hair-loss-dr-puig/)
-- [does hair stop growing?](https://hair.allwomenstalk.com/just-wash-your-hair-will-never-stop-growing/)
-- [diy hair mask for shiny hair](https://hair.allwomenstalk.com/diy-mask-for-shiny-hair/)
-- [KeraHealth - Hair Supplements That Actually Work ....](https://hair.allwomenstalk.com/kerahealth-hair-supplements/)
-- [different red hair dye](https://hair.allwomenstalk.com/best-red-hair-dyes-you-can-find/)
-- [turmeric facial wax](https://beauty.allwomenstalk.com/diy-permanent-hair-removal-with-baking-soda-turmeric/)
-- [biotin-rich foods](https://diet.allwomenstalk.com/biotin-rich-foods/)
-- [diy scalp treatment for hair growth](https://hair.allwomenstalk.com/diy-recipes-for-hair-growth/)
 - [biotin-rich foods vegetarian](https://beauty.allwomenstalk.com/biotin-rich-foods-to-keep-you-beautiful/)
-- [7 Things You Should Know about Dyeing Your Hair .....](https://hair.allwomenstalk.com/things-you-should-know-about-dyeing-your-hair/)
-- [7 Ways to Naturally Add Color to Your Hair ...](https://hair.allwomenstalk.com/ways-to-naturally-add-color-to-your-hair/)
+- [diy scalp treatment for hair growth](https://hair.allwomenstalk.com/diy-recipes-for-hair-growth/)
+- [biotin-rich foods](https://diet.allwomenstalk.com/biotin-rich-foods/)
+- [diy hair mask for shiny hair](https://hair.allwomenstalk.com/diy-mask-for-shiny-hair/)
+- [oats good for hair growth](https://hair.allwomenstalk.com/diy-natural-nourishing-milk-oats-olive-oil-mask-for-healthy-hair-growth-for-all-types-of-hair/)
+- [turmeric facial wax](https://beauty.allwomenstalk.com/diy-permanent-hair-removal-with-baking-soda-turmeric/)
+- [does hair stop growing?](https://hair.allwomenstalk.com/just-wash-your-hair-will-never-stop-growing/)
+- [different red hair dye](https://hair.allwomenstalk.com/best-red-hair-dyes-you-can-find/)
+- [KeraHealth - Hair Supplements That Actually Work](https://hair.allwomenstalk.com/kerahealth-hair-supplements/)
+- [Women's Hair Loss - New Information & Technology.  Nationally Renowned, Dr. Puig Discusses Causes and Treatments](https://allwomenstalk.com/womens-hair-loss-dr-puig/)
+- [7 Things You Should Know about Dyeing Your Hair](https://hair.allwomenstalk.com/things-you-should-know-about-dyeing-your-hair/)
+- [7 Ways to Naturally Add Color to Your Hair](https://hair.allwomenstalk.com/ways-to-naturally-add-color-to-your-hair/)
 
 ## Site Information
 

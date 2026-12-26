@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for Making Your Thick Hair Hold Its Curls ..."
-description: "Keep It Clean (or Dirty); Go for Moisture and Protein; Try an Old Fashioned Method; Pull out Your Socks; The Product Project"
+title: "7 Tips for Making Your Thick Hair Hold Its Curls"
+description: "Having thick hair is kind of awesome and also kind of not awesome; if you've ever asked everyone and their stylist for the best tips for making thick…"
 url: "https://hair.allwomenstalk.com/tips-for-making-your-thick-hair-hold-its-curls/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2022-09-26"
 ---
 
-# 7 Tips for Making Your Thick Hair Hold Its Curls ...
+# 7 Tips for Making Your Thick Hair Hold Its Curls
 
 Having thick hair is kind of awesome and also kind of not awesome; if you've ever asked everyone and their stylist for the best tips for making thick hair hold its curls, you understand why. My hair is thick and pin straight, and as so often happens, I am covetous of curls. The problem is that they never last long – we're talking maybe four hours tops, and those curls start falling. The result isn't pretty. Have you ever been in that predicament? Short of getting a perm, what can you do? Since I myself am not eager to revisit the perm-solution-soaked mistakes of my teens, I've instead come up with some foolproof tips for making thick hair hold its curls, which I selflessly offer up to my thick-tressed sisters in a show of stylistic solidarity.
 
@@ -58,18 +58,18 @@ Hopefully you'll have as much like with these as I have so far, at least with th
 
 ## Related Posts
 
-- [back comb hair](https://hair.allwomenstalk.com/steps-to-achieve-the-perfect-backcomb/)
-- [simple curls](https://hair.allwomenstalk.com/ultra-easy-things-to-do-for-curly-hair/)
-- [haircut for women long hair](https://hair.allwomenstalk.com/reasons-why-you-shouldnt-get-layers-in-your-hair/)
-- [hair lightening process](https://hair.allwomenstalk.com/rules-to-follow-if-you-want-to-lighten-your-hair/)
-- [things to do with your hair when bored](https://hair.allwomenstalk.com/things-to-do-when-you-are-bored-with-your-hair/)
 - [washing hair after perm myth](https://hair.allwomenstalk.com/common-hair-myths-debunked/)
+- [things to do with your hair when bored](https://hair.allwomenstalk.com/things-to-do-when-you-are-bored-with-your-hair/)
+- [hair lightening process](https://hair.allwomenstalk.com/rules-to-follow-if-you-want-to-lighten-your-hair/)
+- [back comb hair](https://hair.allwomenstalk.com/steps-to-achieve-the-perfect-backcomb/)
+- [haircut for women long hair](https://hair.allwomenstalk.com/reasons-why-you-shouldnt-get-layers-in-your-hair/)
 - [natural ways to detangle hair](https://hair.allwomenstalk.com/ways-to-detangle-your-hair-easily/)
-- [what color should i dye my hair personality quiz](https://hair.allwomenstalk.com/reasons-to-dye-your-hair-a-crazy-color-at-least-once/)
 - [can you freeze diced onion](https://hair.allwomenstalk.com/ways-a-vitamin-deficiency-affects-your-hair/)
+- [simple curls](https://hair.allwomenstalk.com/ultra-easy-things-to-do-for-curly-hair/)
+- [what color should i dye my hair personality quiz](https://hair.allwomenstalk.com/reasons-to-dye-your-hair-a-crazy-color-at-least-once/)
 - [my hair extensions are dry and frizzy](https://hair.allwomenstalk.com/ways-to-fight-frizzy-hair-so-you-always-look-your-best/)
-- [8 Tips for Curling Your Hair ...](https://hair.allwomenstalk.com/8-tips-for-curling-your-hair/)
-- [7 Tips on Creating Romantic Curls ...](https://hair.allwomenstalk.com/tips-on-creating-romantic-curls/)
+- [8 Tips for Curling Your Hair](https://hair.allwomenstalk.com/8-tips-for-curling-your-hair/)
+- [7 Tips on Creating Romantic Curls](https://hair.allwomenstalk.com/tips-on-creating-romantic-curls/)
 
 ## Site Information
 

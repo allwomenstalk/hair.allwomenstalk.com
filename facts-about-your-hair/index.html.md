@@ -1,12 +1,12 @@
 ---
-title: "20 Facts about Your Hair ..."
-description: "The Biology of Hair; Chains and Bonds; Breaking Bonds; How It Grows; Growth Rate"
+title: "20 Facts about Your Hair"
+description: "Want to know some facts about your hair?"
 url: "https://hair.allwomenstalk.com/facts-about-your-hair/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2013-05-24"
 ---
 
-# 20 Facts about Your Hair ...
+# 20 Facts about Your Hair
 
 Want to know some facts about your hair? I can’t claim to tell you everything you need to know about hair, but you’ll be better informed than before you read this article... and I’m sure you’ll find these facts about your hair interesting.
 
@@ -106,18 +106,18 @@ I do hope you’ve enjoyed our little foray into the world of hair, and that it 
 
 ## Related Posts
 
-- [curling iron tricks](https://hair.allwomenstalk.com/curling-iron-tricks-to-try-to-keep-your-curls-perfect/)
-- [emitaz ex boyfriend](https://hair.allwomenstalk.com/ways-to-fight-frizzy-hair-2/)
-- [what to do with your hair while growing it out](https://hair.allwomenstalk.com/tips-for-growing-out-your-hair-2/)
-- [how to curl hair with paper towels](https://hair.allwomenstalk.com/must-know-tips-for-women-with-curly-hair/)
-- [hairstyles to prevent scalp sunburn](https://hair.allwomenstalk.com/ways-to-protect-your-hair-from-the-sun/)
-- [how to increase hair volume instantly](https://hair.allwomenstalk.com/ways-to-increase-hair-volume/)
 - [how to remove hard water from hair naturally](https://hair.allwomenstalk.com/ways-to-deal-with-hard-water-on-your-hair/)
 - [how to avoid nicks shaving](https://skincare.allwomenstalk.com/top-tips-to-avoid-shaving-nicks/)
+- [what to do with your hair while growing it out](https://hair.allwomenstalk.com/tips-for-growing-out-your-hair-2/)
+- [emitaz ex boyfriend](https://hair.allwomenstalk.com/ways-to-fight-frizzy-hair-2/)
 - [broken hair brush](https://hair.allwomenstalk.com/tips-for-damaged-hair/)
+- [how to curl hair with paper towels](https://hair.allwomenstalk.com/must-know-tips-for-women-with-curly-hair/)
 - [how to keep color in hair longer](https://hair.allwomenstalk.com/ways-to-make-your-hair-color-last-longer/)
-- [8 Reasons Your Own Hair is Best ...](https://hair.allwomenstalk.com/8-reasons-your-own-hair-is-best/)
-- [8 Things That Damage Hair ...](https://hair.allwomenstalk.com/8-things-that-damage-hair/)
+- [hairstyles to prevent scalp sunburn](https://hair.allwomenstalk.com/ways-to-protect-your-hair-from-the-sun/)
+- [how to increase hair volume instantly](https://hair.allwomenstalk.com/ways-to-increase-hair-volume/)
+- [curling iron tricks](https://hair.allwomenstalk.com/curling-iron-tricks-to-try-to-keep-your-curls-perfect/)
+- [8 Reasons Your Own Hair is Best](https://hair.allwomenstalk.com/8-reasons-your-own-hair-is-best/)
+- [8 Things That Damage Hair](https://hair.allwomenstalk.com/8-things-that-damage-hair/)
 
 ## Site Information
 

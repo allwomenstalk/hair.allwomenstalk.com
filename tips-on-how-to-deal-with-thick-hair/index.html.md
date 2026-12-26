@@ -1,12 +1,12 @@
 ---
-title: "17 Tips on How to Deal with Thick Hair ..."
-description: "Be Patient; Find the Right Accessories; Find the Right Tools; Layer It!; Thin It"
+title: "17 Tips on How to Deal with Thick Hair"
+description: "My sister has the most gorgeous thick, wavy hair… I’m so jealous! But for years, she hated it."
 url: "https://hair.allwomenstalk.com/tips-on-how-to-deal-with-thick-hair/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 17 Tips on How to Deal with Thick Hair ...
+# 17 Tips on How to Deal with Thick Hair
 
 My sister has the most gorgeous thick, wavy hair… I’m so jealous! But for years, she hated it. While I was envious, she was having all kinds of hassle trying to deal with thick hair. While I was rocking cute clips, she was struggling to find a hair elastic tough enough to handle her hair. If you’re suffering from an excess of tresses, read on. I’ve chatted up my sister and my stylist and they’ve both provided me with an insight into the secret world of thick hair. Here are 10 tips on how to deal with thick hair.
 
@@ -80,24 +80,22 @@ If you're struggling with thick hair, don't underestimate the power of a ponytai
 
 After years of dealing with thick hair, my sister’s finally happy, using the right tools and products and accessories, and finally finding a stylist who knows how to use thinning shears and long layers. Now I’m back to being jealous of her hair! If you have thick, unruly hair, I hope these tips help you, too… and maybe you’ll have more tips and ideas to share! Let me know down below…
 
-Top Image Source: _indonesiatatler.com_
-
 This article written in collaboration with editor, Eliza Martinez
 
 ## Related Posts
 
-- [how to clean hair tools](https://hair.allwomenstalk.com/tricks-on-properly-cleaning-your-hair-tools/)
+- [light perm](https://hair.allwomenstalk.com/tips-for-maintaining-a-curly-perm/)
+- [tips for growing out fringe](https://hair.allwomenstalk.com/tips-for-growing-out-your-bangs/)
 - [bad hair day tips](https://hair.allwomenstalk.com/simple-tricks-to-avoid-bad-hair-days/)
 - [best haircut for boys](https://hair.allwomenstalk.com/neat-tricks-for-dealing-with-a-bad-haircut/)
-- [tips for growing out fringe](https://hair.allwomenstalk.com/tips-for-growing-out-your-bangs/)
-- [- how to choose the right brush](https://hair.allwomenstalk.com/tips-for-choosing-the-right-hair-brush/)
-- [warm compress for ingrown hair](https://beauty.allwomenstalk.com/useful-tips-for-ingrown-hairs/)
-- [light perm](https://hair.allwomenstalk.com/tips-for-maintaining-a-curly-perm/)
-- [fall hair tips](https://hair.allwomenstalk.com/fabulous-hair-care-tips-for-autumn/)
 - [can you make fine hair thicker](https://hair.allwomenstalk.com/tips-to-make-thin-hair-thicker/)
+- [fall hair tips](https://hair.allwomenstalk.com/fabulous-hair-care-tips-for-autumn/)
+- [how to clean hair tools](https://hair.allwomenstalk.com/tricks-on-properly-cleaning-your-hair-tools/)
+- [- how to choose the right brush](https://hair.allwomenstalk.com/tips-for-choosing-the-right-hair-brush/)
 - [does being short make you look younger](https://hair.allwomenstalk.com/hair-tweaks-to-make-you-look-younger/)
-- [10 Tips on How to Grow Long Hair ...](https://allwomenstalk.com/10-tips-on-how-to-grow-long-hair/)
-- [10 Tips for Growing out Your Hair ...](https://hair.allwomenstalk.com/tips-for-growing-out-your-hair/)
+- [warm compress for ingrown hair](https://beauty.allwomenstalk.com/useful-tips-for-ingrown-hairs/)
+- [10 Tips on How to Grow Long Hair](https://allwomenstalk.com/10-tips-on-how-to-grow-long-hair/)
+- [10 Tips for Growing out Your Hair](https://hair.allwomenstalk.com/tips-for-growing-out-your-hair/)
 
 ## Site Information
 

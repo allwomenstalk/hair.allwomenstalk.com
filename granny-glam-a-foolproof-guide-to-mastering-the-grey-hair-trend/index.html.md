@@ -1,12 +1,12 @@
 ---
-title: "Granny Glam! a Foolproof Guide to Mastering the Grey Hair Trend ..."
-description: "Always Wear Makeup, so You Look Your Best; Condition, Condition, Condition!; Experiment with Color; Take Your Time; Bleach Your Hair First"
+title: "Granny Glam! a Foolproof Guide to Mastering the Grey Hair Trend"
+description: "Do you dread going grey? Some young women don't - they've even chosen to go grey decades early."
 url: "https://hair.allwomenstalk.com/granny-glam-a-foolproof-guide-to-mastering-the-grey-hair-trend/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2015-05-28"
 ---
 
-# Granny Glam! a Foolproof Guide to Mastering the Grey Hair Trend ...
+# Granny Glam! a Foolproof Guide to Mastering the Grey Hair Trend
 
 Do you dread going grey? Some young women don't - they've even chosen to go grey decades early. We've also seen celebrities like Rihanna and Nicole Richie sport the trend. It can look surprisingly striking on young women because it's so unexpected. So if you fancy being bold and rocking the grey hair look, here's how to ensure you look more glam than grim …
 
@@ -42,18 +42,18 @@ Going grey deliberately is certainly a bold style choice! What's the most eye-ca
 
 ## Related Posts
 
+- [beach hair updo](https://hair.allwomenstalk.com/beach-beauty-hairstyles-that-are-perfect-for-wearing-in-the-water/)
 - [rock ponytail hairstyles](https://hair.allwomenstalk.com/summer-hair-how-many-ways-can-you-rock-a-ponytail/)
+- [all shades of blonde](https://hair.allwomenstalk.com/the-best-shades-of-blonde-to-dye-your-hair/)
+- [real red hair](https://hair.allwomenstalk.com/natural-beauties-that-will-inspire-you-to-color-your-hair-red/)
+- [haircuts with a fringe](https://hair.allwomenstalk.com/join-the-fringe-festival-with-these-styles-for-girls-with-bangs/)
+- [hair half up half down ponytail](https://hair.allwomenstalk.com/so-sweet-for-summer-try-these-half-up-half-down-hair-styles/)
 - [top knot short hair](https://hair.allwomenstalk.com/effortless-hairstyles-for-the-beach-and-beyond/)
 - [pin up hairstyles](https://hair.allwomenstalk.com/pinup-girl-hairstyles-youll-look-hot-wearing/)
-- [deep side part](https://hair.allwomenstalk.com/change-your-look-just-by-parting-your-hair/)
-- [hair half up half down ponytail](https://hair.allwomenstalk.com/so-sweet-for-summer-try-these-half-up-half-down-hair-styles/)
 - [nose hair braids](https://hair.allwomenstalk.com/tame-your-tresses-with-these-gorgeous-hairstyles-for-thick-hair/)
-- [beach hair updo](https://hair.allwomenstalk.com/beach-beauty-hairstyles-that-are-perfect-for-wearing-in-the-water/)
-- [real red hair](https://hair.allwomenstalk.com/natural-beauties-that-will-inspire-you-to-color-your-hair-red/)
-- [all shades of blonde](https://hair.allwomenstalk.com/the-best-shades-of-blonde-to-dye-your-hair/)
-- [haircuts with a fringe](https://hair.allwomenstalk.com/join-the-fringe-festival-with-these-styles-for-girls-with-bangs/)
-- [The Street Style Guide to Fall's Preppy Chic Trend...](https://streetstyle.allwomenstalk.com/street-style-ways-to-look-preppy-chic-this-fall/)
-- [Get Ready to Add Some Serious Glamour to Your Hair...](https://hair.allwomenstalk.com/ways-to-add-some-glamour-to-your-hair/)
+- [deep side part](https://hair.allwomenstalk.com/change-your-look-just-by-parting-your-hair/)
+- [The Street Style Guide to Fall's Preppy Chic Trend](https://streetstyle.allwomenstalk.com/street-style-ways-to-look-preppy-chic-this-fall/)
+- [Get Ready to Add Some Serious Glamour to Your Hair](https://hair.allwomenstalk.com/ways-to-add-some-glamour-to-your-hair/)
 
 ## Site Information
 

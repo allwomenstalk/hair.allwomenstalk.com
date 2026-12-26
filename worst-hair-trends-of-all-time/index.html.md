@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Hair Trends of All Time ..."
-description: "The Bowl Cut; The Ear Cover; The Hare Krishna; The Rat Tail; The Comb over"
+title: "7 Worst Hair Trends of All Time"
+description: "Now that 2013 is coming to a close, you might have looked through some family albums and noticed that you had some of the worst hair trends."
 url: "https://hair.allwomenstalk.com/worst-hair-trends-of-all-time/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2022-07-22"
 ---
 
-# 7 Worst Hair Trends of All Time ...
+# 7 Worst Hair Trends of All Time
 
 Now that 2013 is coming to a close, you might have looked through some family albums and noticed that you had some of the worst hair trends. Or maybe you were looking through your high school yearbook with some old friends that were home for the holidays and you were ashamed of your senior portrait. 2014 is a time to bring in a new, refreshing year full of awesome new styles and haircuts. But for now, it’s time to laugh at yourself and read about the 7 worst hair trends of all time!
 
@@ -56,18 +56,18 @@ I’m sure that I've went over a few of the worst hair trends that you didn't ev
 
 ## Related Posts
 
+- [bad celebrity hair extensions](https://celebs.allwomenstalk.com/of-the-worst-celebrity-hairstyles-of-all-time/)
 - [different ways to wear short hair](https://hair.allwomenstalk.com/ways-to-rock-short-hair-like-a-fierce-diva/)
 - [hairstyles for college](https://hair.allwomenstalk.com/easy-hairstyles-for-college-when-youre-in-a-hurry/)
 - [chopsticks design haircut](https://hair.allwomenstalk.com/temporary-hair-accessories-to-glam-up-your-look/)
-- [hairstyles for a festival](https://hair.allwomenstalk.com/adorable-hairstyles-for-music-festivals-that-anyone-can-rock/)
-- [how to make long hair appear short](https://hair.allwomenstalk.com/hairstyles-that-make-long-hair-look-short/)
-- [bad celebrity hair extensions](https://celebs.allwomenstalk.com/of-the-worst-celebrity-hairstyles-of-all-time/)
-- [librarian hairstyles](https://hair.allwomenstalk.com/beautiful-and-stylish-hair-dos-to-give-you-a-whole-new-look/)
-- [hairstyles for bad hair day](https://hair.allwomenstalk.com/simple-hairstyles-for-bad-hair-days/)
 - [rockstar hairstyle men](https://hair.allwomenstalk.com/awesome-mens-hairstyles-that-we-adore/)
+- [hairstyles for a festival](https://hair.allwomenstalk.com/adorable-hairstyles-for-music-festivals-that-anyone-can-rock/)
+- [hairstyles for bad hair day](https://hair.allwomenstalk.com/simple-hairstyles-for-bad-hair-days/)
+- [librarian hairstyles](https://hair.allwomenstalk.com/beautiful-and-stylish-hair-dos-to-give-you-a-whole-new-look/)
 - [male ombre long hair](https://hair.allwomenstalk.com/celebrity-hairstyles-we-love/)
-- [7 Funkiest Celebrity Hairstyles ...](https://celebs.allwomenstalk.com/7-funkiest-celebrity-hairstyles/)
-- [7 Classic Hairstyles to Try ...](https://hair.allwomenstalk.com/7-classic-hairstyles-to-try/)
+- [how to make long hair appear short](https://hair.allwomenstalk.com/hairstyles-that-make-long-hair-look-short/)
+- [7 Funkiest Celebrity Hairstyles](https://celebs.allwomenstalk.com/7-funkiest-celebrity-hairstyles/)
+- [7 Classic Hairstyles to Try](https://hair.allwomenstalk.com/7-classic-hairstyles-to-try/)
 
 ## Site Information
 

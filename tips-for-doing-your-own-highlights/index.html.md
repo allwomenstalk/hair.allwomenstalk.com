@@ -1,12 +1,12 @@
 ---
-title: "9 Tips for Doing Your Own Highlights ..."
-description: "Test It out; Do It Dirty; Subtle or Bold?; Brush Well; Apply Generously"
+title: "9 Tips for Doing Your Own Highlights"
+description: "Last week, I went to my stylist for a trim, and she complimented my highlights, then asked (in a rather hurt tone) who did them."
 url: "https://hair.allwomenstalk.com/tips-for-doing-your-own-highlights/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 9 Tips for Doing Your Own Highlights ...
+# 9 Tips for Doing Your Own Highlights
 
 Last week, I went to my stylist for a trim, and she complimented my highlights, then asked (in a rather hurt tone) who did them. When I told her I did my own highlights, she was surprised, and I was flattered - I’ve been doing them myself for years, mostly because I was budget-conscious, not because I thought I’d get salon results. I got some more advice from my stylist, and I can’t wait to do them myself again next month. Here are 9 tips for doing your own highlights. Can you do them yourself, and shock your own stylist? Let’s see…
 
@@ -48,22 +48,20 @@ Once you’ve got these glorious at-home highlights, it’s time to take care of
 
 Now that you’ve read these tips for doing your own highlights, are you feeling confident… and colorful? When will you do your own highlights, and will you add another dash of color over the blonde? Do you have any other tips to share?
 
-Top Image Source:[tumblr.com](https://web.archive.org/web/https://walnutwax.tumblr.com/post/20920741898/emma-summer-by-walnutwax)
-
 ## Related Posts
 
-- [change your hair colour](https://hair.allwomenstalk.com/tips-for-changing-your-hair-color-safely/)
-- [uses of hair dryer](https://lifestyle.allwomenstalk.com/surprising-uses-for-a-hair-dryer/)
-- [easy ways to change your hair](https://hair.allwomenstalk.com/tips-for-dramatically-changing-your-hair-color/)
 - [tips on hair straightening](https://hair.allwomenstalk.com/foolproof-tips-for-straightening-your-hair/)
 - [epilate vs shave](https://skincare.allwomenstalk.com/hair-removal-dos-and-donts/)
-- [indian girls pic](https://hair.allwomenstalk.com/fabulous-hair-care-tips-for-indian-girls/)
 - [hair sock](https://hair.allwomenstalk.com/extra-tips-for-a-perfect-sock-bun/)
-- [i do my own hair](https://hair.allwomenstalk.com/situations-in-which-you-should-do-your-own-hair/)
-- [a picture of a perm](https://hair.allwomenstalk.com/things-you-need-to-know-about-perms/)
+- [easy ways to change your hair](https://hair.allwomenstalk.com/tips-for-dramatically-changing-your-hair-color/)
 - [tight overnight curls](https://hair.allwomenstalk.com/tutorials-on-how-to-stretch-tight-curls/)
-- [7 Reasons I Heart Highlights ...](https://hair.allwomenstalk.com/7-reasons-i-heart-highlights/)
-- [7 Things You Should Know about Dyeing Your Hair .....](https://hair.allwomenstalk.com/things-you-should-know-about-dyeing-your-hair/)
+- [indian girls pic](https://hair.allwomenstalk.com/fabulous-hair-care-tips-for-indian-girls/)
+- [uses of hair dryer](https://lifestyle.allwomenstalk.com/surprising-uses-for-a-hair-dryer/)
+- [change your hair colour](https://hair.allwomenstalk.com/tips-for-changing-your-hair-color-safely/)
+- [a picture of a perm](https://hair.allwomenstalk.com/things-you-need-to-know-about-perms/)
+- [i do my own hair](https://hair.allwomenstalk.com/situations-in-which-you-should-do-your-own-hair/)
+- [7 Reasons I Heart Highlights](https://hair.allwomenstalk.com/7-reasons-i-heart-highlights/)
+- [7 Things You Should Know about Dyeing Your Hair](https://hair.allwomenstalk.com/things-you-should-know-about-dyeing-your-hair/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Cons of Short Hair ..."
-description: "It’s Easy to Get Messed up; Requires Constant Maintenance; It Limits Your Hairstyle Choices; Higher Risk of a Bad Cut; Exposed Face"
+title: "7 Cons of Short Hair"
+description: "Cons of short hair, all of those things that will make you think twice before chopping your hair off – have you ever thought about listing them in hopes…"
 url: "https://hair.allwomenstalk.com/cons-of-short-hair/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Cons of Short Hair ...
+# 7 Cons of Short Hair
 
 Cons of short hair, all of those things that will make you think twice before chopping your hair off – have you ever thought about listing them in hopes of determining how important they are? Well, I have! I’ve been talking about the new year, hairstyle changes, important decisions, maybe even talked some of you into giving a short cut a chance, yet couldn’t just let it go before sharing a few pros and cons about most the popular lengths. The cons of short hair have to follow, of course, because as great as it is, this cut does have a habit of showing its ugly face from time to time. And these are the things you need to prepare yourself for, should you decide to go for a short cut.
 
@@ -42,18 +42,18 @@ I know you love your short tresses, ladies, and I’m giving you both of my thum
 
 ## Related Posts
 
-- [how to reduce oily hair naturally](https://hair.allwomenstalk.com/fabulous-tips-for-how-to-treat-oily-hair/)
-- [things to do before dyeing hair](https://hair.allwomenstalk.com/things-to-do-before-you-dye-your-hair/)
-- [historical hair care](https://hair.allwomenstalk.com/interesting-facts-about-hair-care-through-history/)
-- [makeup stylist](https://wedding.allwomenstalk.com/tips-for-working-with-a-professional-bridal-hair-and-makeup-stylist/)
-- [best way to protect hair](https://beauty.allwomenstalk.com/tips-on-how-to-protect-your-hair-at-the-beach/)
-- [how often should i wash my locs](https://hair.allwomenstalk.com/tips-for-caring-for-dreadlocks/)
-- [girls gone styled](https://hair.allwomenstalk.com/reasons-to-go-to-a-salon-to-get-your-hair-styled/)
 - [styling tips for short hair](https://hair.allwomenstalk.com/tips-for-managing-short-hair/)
-- [best hairdresser sutherland shire](https://hair.allwomenstalk.com/keys-to-finding-a-good-hairdresser/)
+- [girls gone styled](https://hair.allwomenstalk.com/reasons-to-go-to-a-salon-to-get-your-hair-styled/)
+- [how often should i wash my locs](https://hair.allwomenstalk.com/tips-for-caring-for-dreadlocks/)
+- [historical hair care](https://hair.allwomenstalk.com/interesting-facts-about-hair-care-through-history/)
+- [things to do before dyeing hair](https://hair.allwomenstalk.com/things-to-do-before-you-dye-your-hair/)
 - [facts about grey hair](https://hair.allwomenstalk.com/facts-about-gray-hairs-and-how-to-deal-with-them/)
-- [7 Pros and Cons of Long Hair ...](https://allwomenstalk.com/7-pros-and-cons-of-long-hair/)
-- [7 Pros and Cons of Short Hair ...](https://allwomenstalk.com/7-pros-and-cons-of-short-hair/)
+- [how to reduce oily hair naturally](https://hair.allwomenstalk.com/fabulous-tips-for-how-to-treat-oily-hair/)
+- [best way to protect hair](https://beauty.allwomenstalk.com/tips-on-how-to-protect-your-hair-at-the-beach/)
+- [best hairdresser sutherland shire](https://hair.allwomenstalk.com/keys-to-finding-a-good-hairdresser/)
+- [makeup stylist](https://wedding.allwomenstalk.com/tips-for-working-with-a-professional-bridal-hair-and-makeup-stylist/)
+- [7 Pros and Cons of Long Hair](https://allwomenstalk.com/7-pros-and-cons-of-long-hair/)
+- [7 Pros and Cons of Short Hair](https://allwomenstalk.com/7-pros-and-cons-of-short-hair/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Consider before Coloring Your Hair ..."
-description: "Hair Stylist; Hair Health; Hair Texture; Color; Extra Maintenance"
+title: "7 Things to Consider before Coloring Your Hair"
+description: "Before coloring your hair, I strongly encourage you to give it some thought."
 url: "https://hair.allwomenstalk.com/things-to-consider-before-coloring-your-hair/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things to Consider before Coloring Your Hair ...
+# 7 Things to Consider before Coloring Your Hair
 
 Before coloring your hair, I strongly encourage you to give it some thought. I’ve had my fair share of bad dye jobs because I jumped into it without thought to the finished product. Think purple hair when it was supposed to be red. Lesson learned, right? Well, there are some things to consider before coloring your hair. Giving them some thought can prevent a disaster and give you the look you’re craving.
 
@@ -42,18 +42,18 @@ Do you color your hair? I haven’t done it in awhile, but I prefer a few highli
 
 ## Related Posts
 
-- [how to sleep on styled hair](https://hair.allwomenstalk.com/tips-to-sleep-your-way-to-gorgeously-styled-hair/)
-- [why you shouldn't wash your hair](https://hair.allwomenstalk.com/convincing-reasons-why-you-shouldnt-wash-your-hair-every-day/)
-- [natural hair vs straight hair](https://hair.allwomenstalk.com/style-tips-for-naturally-straight-hair/)
-- [is backcombing bad for your hair](https://hair.allwomenstalk.com/worst-things-to-do-to-your-hair-and-how-to-avoid-them/)
-- [curly hair boy kids](https://parenting.allwomenstalk.com/tips-for-caring-for-curly-haired-kids/)
-- [my scalp is really itchy](https://hair.allwomenstalk.com/reasons-for-an-itchy-scalp-to-consider/)
-- [lush curly hair](https://hair.allwomenstalk.com/curling-iron-tricks-and-tips-for-lush-curls-and-waves/)
 - [how to get rid of unwanted hair for good](https://beauty.allwomenstalk.com/awesome-ways-to-get-rid-of-unwanted-hair/)
-- [hair that ages you](https://hair.allwomenstalk.com/hair-mistakes-that-age-you/)
+- [my scalp is really itchy](https://hair.allwomenstalk.com/reasons-for-an-itchy-scalp-to-consider/)
+- [is backcombing bad for your hair](https://hair.allwomenstalk.com/worst-things-to-do-to-your-hair-and-how-to-avoid-them/)
+- [natural hair vs straight hair](https://hair.allwomenstalk.com/style-tips-for-naturally-straight-hair/)
+- [why you shouldn't wash your hair](https://hair.allwomenstalk.com/convincing-reasons-why-you-shouldnt-wash-your-hair-every-day/)
+- [how to sleep on styled hair](https://hair.allwomenstalk.com/tips-to-sleep-your-way-to-gorgeously-styled-hair/)
 - [best ways to curl your hair](https://hair.allwomenstalk.com/awesome-ways-to-curl-your-hair/)
-- [7 Things You Should Know before Getting Hair Exten...](https://hair.allwomenstalk.com/7-things-you-should-know-before-getting-hair-extensions/)
-- [7 Things You Should Know about Dyeing Your Hair .....](https://hair.allwomenstalk.com/things-you-should-know-about-dyeing-your-hair/)
+- [curly hair boy kids](https://parenting.allwomenstalk.com/tips-for-caring-for-curly-haired-kids/)
+- [lush curly hair](https://hair.allwomenstalk.com/curling-iron-tricks-and-tips-for-lush-curls-and-waves/)
+- [hair that ages you](https://hair.allwomenstalk.com/hair-mistakes-that-age-you/)
+- [7 Things You Should Know before Getting Hair Extensions](https://hair.allwomenstalk.com/7-things-you-should-know-before-getting-hair-extensions/)
+- [7 Things You Should Know about Dyeing Your Hair](https://hair.allwomenstalk.com/things-you-should-know-about-dyeing-your-hair/)
 
 ## Site Information
 

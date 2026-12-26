@@ -1,12 +1,12 @@
 ---
-title: "A Few Interesting Facts about Redheads ..."
-description: "Most Redheads Are Located in Scotland; People with Red Hair Are Likely More Sensitive to Pain; Redheads Tend to Be Left Handed"
+title: "A Few Interesting Facts about Redheads"
+description: "Redheads are beautiful. However, there's a lot you don't know about them."
 url: "https://hair.allwomenstalk.com/a-few-interesting-facts-about-redheads/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# A Few Interesting Facts about Redheads ...
+# A Few Interesting Facts about Redheads
 
 Redheads are beautiful. However, there's a lot you don't know about them. It doesn't matter if you have red hair or your crush has red hair, because you're going to love these interesting tidbits. According to [King 5](https://www.king5.com/story/news/2015/11/05/thursday-redhead-day-9-fun-facts-red-hair/75255498/) here are a few facts about redheads
 
@@ -66,18 +66,18 @@ Do you have naturally red hair?
 
 ## Related Posts
 
+- [blazing saddles paddle ball gif](https://health.allwomenstalk.com/who-knew-these-awesome-facts-about-breasts/)
+- [Disgusting Things You Didn't Know about Your Booty](https://health.allwomenstalk.com/disgusting-things-you-didnt-know-about-your-booty/)
 - [cosas que pasan en el mundo y no sabemos](https://lifestyle.allwomenstalk.com/huge-things-you-didnt-know-were-happening-in-the-world/)
 - [infographics about environment](https://lifestyle.allwomenstalk.com/infographics-to-help-you-understand-environmental-issues/)
-- [starbucks tips and tricks](https://food.allwomenstalk.com/secrets-starbucks-employees-will-never-tell-you/)
-- [who eats salmon](https://food.allwomenstalk.com/awesome-facts-everyone-who-eats-salmon-needs-to-know/)
-- [fun facts about proteins](https://diet.allwomenstalk.com/did-you-know-this-about-protein/)
-- [Disgusting Things You Didn't Know about Your Booty...](https://health.allwomenstalk.com/disgusting-things-you-didnt-know-about-your-booty/)
 - [site:allwomenstalk.com](https://lifestyle.allwomenstalk.com/cool-things-that-you-definitely-didnt-learn-in-school/)
-- [blazing saddles paddle ball gif](https://health.allwomenstalk.com/who-knew-these-awesome-facts-about-breasts/)
+- [fun facts about proteins](https://diet.allwomenstalk.com/did-you-know-this-about-protein/)
+- [who eats salmon](https://food.allwomenstalk.com/awesome-facts-everyone-who-eats-salmon-needs-to-know/)
+- [starbucks tips and tricks](https://food.allwomenstalk.com/secrets-starbucks-employees-will-never-tell-you/)
 - [blonde hair facts](https://hair.allwomenstalk.com/mindblowing-hair-facts-you-never-knew-until-now/)
 - [interesting superstitions facts](https://lifestyle.allwomenstalk.com/superstitions-that-have-pasts-deep-in-history-for-girls-who-like-cool-facts/)
-- [5 Facts on DNA ...](https://twilight.allwomenstalk.com/5-facts-on-dna/)
-- [5 Interesting Facts on Squids ...](https://twilight.allwomenstalk.com/5-interesting-facts-on-squids/)
+- [5 Facts on DNA](https://twilight.allwomenstalk.com/5-facts-on-dna/)
+- [5 Interesting Facts on Squids](https://twilight.allwomenstalk.com/5-interesting-facts-on-squids/)
 
 ## Site Information
 

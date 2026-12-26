@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Styles for Short Curly Hair ..."
-description: "Fabulous 'Fro; Sleek Twist out; Finger Coil; Faux Hawk; Bantu Knot out"
+title: "7 Awesome Styles for Short Curly Hair"
+description: "People may think that the styles for short curly hair are limited. Quite the contrary, my dears!"
 url: "https://hair.allwomenstalk.com/awesome-styles-for-short-curly-hair/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Awesome Styles for Short Curly Hair ...
+# 7 Awesome Styles for Short Curly Hair
 
 People may think that the styles for short curly hair are limited. Quite the contrary, my dears! Unless your hair is shorn, there are loads of ways to style your short curly perfection. We present you with seven optional styles for short curly hair. Give them a gander (or a try) and let us know what you think.
 
@@ -42,18 +42,18 @@ Short curly hair is fantastic but it requires no less a attention than longer ha
 
 ## Related Posts
 
-- [best ombre](https://hair.allwomenstalk.com/best-ombre-hair-ideas-to-try-this-season/)
-- [paris stylo primped and previous](https://hair.allwomenstalk.com/celebrity-hairstyles-to-try-this-summer/)
 - [front braid hairstyles for long hair](https://wedding.allwomenstalk.com/bridal-hairstyles-with-braids-that-are-fabulous/)
-- [updo for mid length hair](https://hair.allwomenstalk.com/cute-updos-for-shoulder-length-curly-hair/)
-- [bad celebrity hair extensions](https://celebs.allwomenstalk.com/of-the-worst-celebrity-hairstyles-of-all-time/)
-- [keith gordon ham](https://hair.allwomenstalk.com/worst-hair-trends-of-all-time/)
-- [radiant orchid hair color](https://hair.allwomenstalk.com/amazing-hair-colors-to-try-in-without-thinking-twice/)
-- [protective sleep hairstyles for curly hair](https://hair.allwomenstalk.com/protective-hairstyles-for-curly-hair-that-work/)
 - [short haircuts for new moms](https://hair.allwomenstalk.com/fabulous-and-quick-hairstyles-for-new-moms/)
 - [zip hairstyle](https://hair.allwomenstalk.com/awesome-braided-hairstyles-that-youll-love/)
-- [7 Bridal Hairstyles for Short Hair ...](https://wedding.allwomenstalk.com/7-bridal-hairstyles-for-short-hair/)
-- [7 Classic Hairstyles to Try ...](https://hair.allwomenstalk.com/7-classic-hairstyles-to-try/)
+- [updo for mid length hair](https://hair.allwomenstalk.com/cute-updos-for-shoulder-length-curly-hair/)
+- [protective sleep hairstyles for curly hair](https://hair.allwomenstalk.com/protective-hairstyles-for-curly-hair-that-work/)
+- [radiant orchid hair color](https://hair.allwomenstalk.com/amazing-hair-colors-to-try-in-without-thinking-twice/)
+- [best ombre](https://hair.allwomenstalk.com/best-ombre-hair-ideas-to-try-this-season/)
+- [paris stylo primped and previous](https://hair.allwomenstalk.com/celebrity-hairstyles-to-try-this-summer/)
+- [keith gordon ham](https://hair.allwomenstalk.com/worst-hair-trends-of-all-time/)
+- [bad celebrity hair extensions](https://celebs.allwomenstalk.com/of-the-worst-celebrity-hairstyles-of-all-time/)
+- [7 Bridal Hairstyles for Short Hair](https://wedding.allwomenstalk.com/7-bridal-hairstyles-for-short-hair/)
+- [7 Classic Hairstyles to Try](https://hair.allwomenstalk.com/7-classic-hairstyles-to-try/)
 
 ## Site Information
 

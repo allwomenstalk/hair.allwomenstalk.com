@@ -1,12 +1,12 @@
 ---
-title: "Check out These 25 Gorg Celebs Who've Rocked Rainbow Hair ..."
-description: "Cara Delevingne; Katy Perry; Gigi Hadid; Lena Dunham; Nicole Richie"
+title: "Check out These 25 Gorg Celebs Who've Rocked Rainbow Hair"
+description: "Celebs are often the best people to get hair inspo from, and to see how a new hair trend will look before we get the nerve to try it ourselves."
 url: "https://hair.allwomenstalk.com/check-out-these-gorg-celebs-whove-rocked-rainbow-hair/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2021-07-25"
 ---
 
-# Check out These 25 Gorg Celebs Who've Rocked Rainbow Hair ...
+# Check out These 25 Gorg Celebs Who've Rocked Rainbow Hair
 
 Celebs are often the best people to get hair inspo from, and to see how a new hair trend will look before we get the nerve to try it ourselves. The [rainbow hair](https://hair.allwomenstalk.com/are-you-really-ready-for-rainbow-hair/) trend is so exception! Let's get a little inspo from these gorgeous celebs who've tried the trend and absolutely rocked it.
 
@@ -27,6 +27,8 @@ Celebs are often the best people to get hair inspo from, and to see how a new ha
 ![Lena Dunham](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/es/nh/s5vplgsv55ca3dfa8ff54464418373_600x845.jpg)
 
 ## 5. Nicole Richie
+
+[View on Instagram](https://www.instagram.com/p/CHrHnHDHmlj/)
 
 ## 6. Iggy Azalea
 
@@ -98,18 +100,18 @@ She rocked the entire rainbow!
 
 ## Related Posts
 
-- [heidi gum](https://celebs.allwomenstalk.com/celebrity-bubble-gum-girls/)
-- [gardening celebrities](https://gardening.allwomenstalk.com/celebrity-gardens-you-have-to-see-to-believe/)
-- [biggest names](https://parenting.allwomenstalk.com/the-biggest-baby-names-of/)
-- [how old is gabby union](https://movies.allwomenstalk.com/adult-actors-who-have-played-teenagers/)
 - [david beckham swag](https://celebs.allwomenstalk.com/times-david-beckham-proved-hes-hot-hot-hot/)
+- [how old is gabby union](https://movies.allwomenstalk.com/adult-actors-who-have-played-teenagers/)
+- [gardening celebrities](https://gardening.allwomenstalk.com/celebrity-gardens-you-have-to-see-to-believe/)
+- [heidi gum](https://celebs.allwomenstalk.com/celebrity-bubble-gum-girls/)
 - [harrison ford tom hanks](https://lifestyle.allwomenstalk.com/celebs-that-would-make-a-better-president-than-kanye/)
-- [sam heughan sexiest man alive](https://celebs.allwomenstalk.com/the-sexiest-men-of/)
-- [ex disney singers](https://music.allwomenstalk.com/former-disney-stars-that-are-dominating-the-radio/)
 - [worlds sexiest sportsmen](https://fitness.allwomenstalk.com/sizzling-sportsmen-of-the-hottest-male-athletes/)
+- [biggest names](https://parenting.allwomenstalk.com/the-biggest-baby-names-of/)
+- [ex disney singers](https://music.allwomenstalk.com/former-disney-stars-that-are-dominating-the-radio/)
+- [sam heughan sexiest man alive](https://celebs.allwomenstalk.com/the-sexiest-men-of/)
 - [ian mcshane charlie and the chocolate factory](https://movies.allwomenstalk.com/brits-that-are-hits-in-us-tv-shows/)
-- [25 Awesome Celebrity Halloween Costumes ...](https://celebs.allwomenstalk.com/25-awesome-celebrity-halloween-costumes/)
-- [8 Celebs That Rock Red Hair ...](https://celebs.allwomenstalk.com/celebs-that-rock-red-hair/)
+- [25 Awesome Celebrity Halloween Costumes](https://celebs.allwomenstalk.com/25-awesome-celebrity-halloween-costumes/)
+- [8 Celebs That Rock Red Hair](https://celebs.allwomenstalk.com/celebs-that-rock-red-hair/)
 
 ## Site Information
 

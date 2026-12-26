@@ -1,12 +1,12 @@
 ---
-title: "Sephora is Launching a New Hair Care Line ..."
-description: "Makeup isn't the only thing worth buying at Sephora. Soon, the popular store is going to start carrying the Madam C.J. Walker Beauty Culture hair collection…"
+title: "Sephora is Launching a New Hair Care Line"
+description: "Makeup isn't the only thing worth buying at Sephora. J."
 url: "https://hair.allwomenstalk.com/sephora-is-launching-a-new-hair-care-line/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# Sephora is Launching a New Hair Care Line ...
+# Sephora is Launching a New Hair Care Line
 
 ![](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/zu/in/nv5zkktv56d44d3516a52614370900_600x285.jpg)
 
@@ -17,17 +17,17 @@ The new hair care line was created by [Sundial Brands](https://www.sheamoisture.
 ## Related Posts
 
 - [so gorgeous hair spray](https://hair.allwomenstalk.com/get-gorgeous-hair-with-these-products-under-7/)
-- [eliki premium olive oil](https://hair.allwomenstalk.com/household-items-that-work-great-on-natural-hair/)
-- [tips for thinning hair female](https://hair.allwomenstalk.com/haircare-tips-for-girls-with-super-thin-hair/)
-- [greasy hair hairstyles](https://hair.allwomenstalk.com/fixes-that-are-a-godsend-for-girls-with-greasy-hair/)
-- [bad hair day tlc](https://hair.allwomenstalk.com/give-your-hair-tlc-with-these-shampoo-and-conditioner-duos/)
 - [velvet hammer drybar](https://hair.allwomenstalk.com/products-thatll-make-your-curls-come-out-perfectly/)
 - [biolage original scent](https://hair.allwomenstalk.com/shampoo-and-conditioner-duos-thatll-make-you-smell-delicious/)
-- [fave4 curls and kisses](https://hair.allwomenstalk.com/these-underrated-hair-products-will-always-get-the-job-done/)
+- [eliki premium olive oil](https://hair.allwomenstalk.com/household-items-that-work-great-on-natural-hair/)
+- [bad hair day tlc](https://hair.allwomenstalk.com/give-your-hair-tlc-with-these-shampoo-and-conditioner-duos/)
 - [how to get rid of brassy hair home remedies](https://hair.allwomenstalk.com/try-these-diy-remedies-for-dandruff/)
+- [fave4 curls and kisses](https://hair.allwomenstalk.com/these-underrated-hair-products-will-always-get-the-job-done/)
 - [best products for extremely damaged hair](https://hair.allwomenstalk.com/great-products-for-super-dry-and-damaged-hair/)
-- [Review: ABBA Shampoo ...](https://allwomenstalk.com/review-abba-shampoo/)
-- [ELF Cosmetics . Special Offer ...](https://allwomenstalk.com/elf-cosmetics-special-offer/)
+- [tips for thinning hair female](https://hair.allwomenstalk.com/haircare-tips-for-girls-with-super-thin-hair/)
+- [greasy hair hairstyles](https://hair.allwomenstalk.com/fixes-that-are-a-godsend-for-girls-with-greasy-hair/)
+- [Review: ABBA Shampoo](https://allwomenstalk.com/review-abba-shampoo/)
+- [ELF Cosmetics . Special Offer](https://allwomenstalk.com/elf-cosmetics-special-offer/)
 
 ## Site Information
 

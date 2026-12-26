@@ -1,12 +1,12 @@
 ---
-title: "What We Should All Know about Female Body Hair ..."
-description: "Eyelashes; Eyebrows; Hairy Armpits; Hair on Our Arms; Hairy Legs"
+title: "What We Should All Know about Female Body Hair"
+description: "What possessed Mother Nature to furnish us with body hair? What's it for?"
 url: "https://hair.allwomenstalk.com/what-we-should-all-know-about-female-body-hair/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# What We Should All Know about Female Body Hair ...
+# What We Should All Know about Female Body Hair
 
 What possessed Mother Nature to furnish us with body hair? What's it for? Why saddle us with hairy arm pits, furry toes, pelts on our legs and stubble on our middle-aged chins? No matter how much women grumble, there's a reason for that exuberant growth. Blame evolution! So here's why you can't retire your razor just yet:
 
@@ -46,18 +46,18 @@ So let’s talk hair. Do you shave it all off or just your legs and armpits? Do 
 
 ## Related Posts
 
-- [how to stop comparing yourself to other women](https://inspiration.allwomenstalk.com/how-to-stop-comparing-yourself-to-other-women/)
-- [first time tampon user tips](https://health.allwomenstalk.com/tips-for-first-time-tampon-users/)
-- [Every Girl Needs to Know These Shocking Secrets ab...](https://health.allwomenstalk.com/facts-about-sperm-every-girl-should-know/)
 - [circle of friends example](https://lifestyle.allwomenstalk.com/types-of-friends-every-girl-needs-in-her-social-circle/)
-- [how to get your parents to listen to you](https://teen.allwomenstalk.com/how-to-get-your-parents-to-listen-to-your-reasoning/)
-- [girl jobs that make a lot of money](https://money.allwomenstalk.com/career-goals-every-girl-should-set-for-herself/)
-- [college phase](https://lifestyle.allwomenstalk.com/phases-every-girl-goes-through-throughout-college/)
-- [bucket list of a girl](https://lifestyle.allwomenstalk.com/a-bucket-list-of-simple-life-experiences/)
-- [rainbow cracked iphone](https://apps.allwomenstalk.com/iphone-hacks-every-girl-must-know-in/)
 - [50s tiki party](https://lifestyle.allwomenstalk.com/tiki-party-ideas-every-girl-should-take-notice-of/)
-- [7 Things You Need to Know before a Brazilian Wax ....](https://skincare.allwomenstalk.com/7-things-you-need-to-know-before-a-brazilian-wax/)
-- [9 Amazing Hair Facts You Should Know ...](https://hair.allwomenstalk.com/amazing-hair-facts-you-should-know/)
+- [how to stop comparing yourself to other women](https://inspiration.allwomenstalk.com/how-to-stop-comparing-yourself-to-other-women/)
+- [college phase](https://lifestyle.allwomenstalk.com/phases-every-girl-goes-through-throughout-college/)
+- [girl jobs that make a lot of money](https://money.allwomenstalk.com/career-goals-every-girl-should-set-for-herself/)
+- [bucket list of a girl](https://lifestyle.allwomenstalk.com/a-bucket-list-of-simple-life-experiences/)
+- [first time tampon user tips](https://health.allwomenstalk.com/tips-for-first-time-tampon-users/)
+- [how to get your parents to listen to you](https://teen.allwomenstalk.com/how-to-get-your-parents-to-listen-to-your-reasoning/)
+- [rainbow cracked iphone](https://apps.allwomenstalk.com/iphone-hacks-every-girl-must-know-in/)
+- [Every Girl Needs to Know These Shocking Secrets about Sperm](https://health.allwomenstalk.com/facts-about-sperm-every-girl-should-know/)
+- [7 Things You Need to Know before a Brazilian Wax](https://skincare.allwomenstalk.com/7-things-you-need-to-know-before-a-brazilian-wax/)
+- [9 Amazing Hair Facts You Should Know](https://hair.allwomenstalk.com/amazing-hair-facts-you-should-know/)
 
 ## Site Information
 

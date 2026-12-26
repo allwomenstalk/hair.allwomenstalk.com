@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Things You do to Your Hair Every Day ..."
-description: "Constant Brushing; Brushing While It’s Wet; Using the Wrong Hairbands; Not Conditioning; Not Scrubbing Your Scalp"
+title: "7 Worst Things You do to Your Hair Every Day"
+description: "Some of the worst things you do to your hair every day might be things you believe are helping your hair."
 url: "https://hair.allwomenstalk.com/worst-things-you-do-to-your-hair-every-day/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Worst Things You do to Your Hair Every Day ...
+# 7 Worst Things You do to Your Hair Every Day
 
 Some of the worst things you do to your hair every day might be things you believe are helping your hair. We women are so hard on ourselves, especially when it comes to our appearance. In an effort to maintain perfect hair all the time, we often end up doing more damage than good. Our hair really doesn’t need as much attention as we think it does. Consider stopping some of the worst things you do to your hair and start giving it some much needed TLC instead!
 
@@ -42,18 +42,18 @@ These tips are all easy to incorporate and can give you healthier hair in no tim
 
 ## Related Posts
 
-- [7 Helpful Tips for Healthy Hair That Shines ...](https://hair.allwomenstalk.com/helpful-tips-for-healthy-hair-that-shines/)
-- [7 Ways to Reduce Frizz & Have Drama Free Hair ...](https://hair.allwomenstalk.com/ways-to-reduce-frizz-have-drama-free-hair/)
+- [7 Ways to Conceal Hair Loss](https://hair.allwomenstalk.com/ways-to-conceal-hair-loss/)
+- [7 Helpful Tips for Healthy Hair That Shines](https://hair.allwomenstalk.com/helpful-tips-for-healthy-hair-that-shines/)
+- [7 Ways to Repair Damaged Hair Caused by Bleaching](https://hair.allwomenstalk.com/ways-to-repair-damaged-hair-caused-by-bleaching/)
+- [7 Hair Dyeing Video Tutorials to Help You Master It](https://hair.allwomenstalk.com/hair-dyeing-video-tutorials-to-help-you-master-it/)
+- [7 Summer Hair Problems and What to do about Them](https://hair.allwomenstalk.com/summer-hair-problems-and-what-to-do-about-them/)
+- [7 Ways to Keep Your Hair Healthy when You're Pregnant](https://hair.allwomenstalk.com/ways-to-keep-your-hair-healthy-when-youre-pregnant/)
+- [7 Ways to Reduce Frizz & Have Drama Free Hair](https://hair.allwomenstalk.com/ways-to-reduce-frizz-have-drama-free-hair/)
 - [loreal color riche le smoky pearly pink](https://hair.allwomenstalk.com/things-to-note-when-dyeing-your-hair-for-the-first-time/)
-- [7 Summer Hair Problems and What to do about Them ....](https://hair.allwomenstalk.com/summer-hair-problems-and-what-to-do-about-them/)
-- [7 Ways to Conceal Hair Loss ...](https://hair.allwomenstalk.com/ways-to-conceal-hair-loss/)
-- [7 Ways to Repair Damaged Hair Caused by Bleaching ...](https://hair.allwomenstalk.com/ways-to-repair-damaged-hair-caused-by-bleaching/)
-- [7 Hair Dyeing Video Tutorials to Help You Master I...](https://hair.allwomenstalk.com/hair-dyeing-video-tutorials-to-help-you-master-it/)
-- [7 Ways to Keep Your Hair Healthy when You're Pregn...](https://hair.allwomenstalk.com/ways-to-keep-your-hair-healthy-when-youre-pregnant/)
-- [crop chop haircut](https://hair.allwomenstalk.com/reasons-to-take-the-plunge-and-get-a-short-haircut/)
 - [dreadful hair](https://hair.allwomenstalk.com/dreadful-hair-mistakes-you-need-to-avoid/)
-- [8 Things That Damage Hair ...](https://hair.allwomenstalk.com/8-things-that-damage-hair/)
-- [9 Ways to Avoid a Bad Hair Day ...](https://hair.allwomenstalk.com/9-ways-to-avoid-a-bad-hair-day/)
+- [crop chop haircut](https://hair.allwomenstalk.com/reasons-to-take-the-plunge-and-get-a-short-haircut/)
+- [8 Things That Damage Hair](https://hair.allwomenstalk.com/8-things-that-damage-hair/)
+- [9 Ways to Avoid a Bad Hair Day](https://hair.allwomenstalk.com/9-ways-to-avoid-a-bad-hair-day/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Things to do to Your Hair ..."
-description: "Bad Brushing; Dirty Brushes; Bleaching; Too Much Heat; Product Overload"
+title: "7 Worst Things to do to Your Hair"
+description: "We’re all much aware that our hair needs to be treated with care, so I’ve compiled a list of some of the worst things to do to your hair that you might…"
 url: "https://hair.allwomenstalk.com/worst-things-to-do-to-your-hair/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Worst Things to do to Your Hair ...
+# 7 Worst Things to do to Your Hair
 
 We’re all much aware that our hair needs to be treated with care, so I’ve compiled a list of some of the worst things to do to your hair that you might not be aware of. Yep, we might mean well but sometimes we get busy or we unknowingly commit one of these hair crimes, which ends up being one of the worst things to do to your hair! Our hair is delicate and we put it through a lot. Let’s take a look at this list below and learn how we can avoid mistreating our hair!
 
@@ -56,18 +56,18 @@ Have you ever committed any of these hair offenses? I know I have! Even if we’
 
 ## Related Posts
 
-- [how to keep color in hair longer](https://hair.allwomenstalk.com/ways-to-make-your-hair-color-last-longer/)
-- [what to do with your hair while growing it out](https://hair.allwomenstalk.com/tips-for-growing-out-your-hair-2/)
-- [how to avoid nicks shaving](https://skincare.allwomenstalk.com/top-tips-to-avoid-shaving-nicks/)
-- [how to increase hair volume instantly](https://hair.allwomenstalk.com/ways-to-increase-hair-volume/)
-- [how to remove hard water from hair naturally](https://hair.allwomenstalk.com/ways-to-deal-with-hard-water-on-your-hair/)
-- [emitaz ex boyfriend](https://hair.allwomenstalk.com/ways-to-fight-frizzy-hair-2/)
 - [hair facts](https://hair.allwomenstalk.com/facts-about-your-hair/)
+- [how to remove hard water from hair naturally](https://hair.allwomenstalk.com/ways-to-deal-with-hard-water-on-your-hair/)
+- [how to avoid nicks shaving](https://skincare.allwomenstalk.com/top-tips-to-avoid-shaving-nicks/)
+- [what to do with your hair while growing it out](https://hair.allwomenstalk.com/tips-for-growing-out-your-hair-2/)
+- [emitaz ex boyfriend](https://hair.allwomenstalk.com/ways-to-fight-frizzy-hair-2/)
 - [broken hair brush](https://hair.allwomenstalk.com/tips-for-damaged-hair/)
-- [hairstyles to prevent scalp sunburn](https://hair.allwomenstalk.com/ways-to-protect-your-hair-from-the-sun/)
 - [how to curl hair with paper towels](https://hair.allwomenstalk.com/must-know-tips-for-women-with-curly-hair/)
-- [8 Things That Damage Hair ...](https://hair.allwomenstalk.com/8-things-that-damage-hair/)
-- [7 Ways to Deal with Damaged Hair ...](https://hair.allwomenstalk.com/7-ways-to-deal-with-damaged-hair/)
+- [how to keep color in hair longer](https://hair.allwomenstalk.com/ways-to-make-your-hair-color-last-longer/)
+- [hairstyles to prevent scalp sunburn](https://hair.allwomenstalk.com/ways-to-protect-your-hair-from-the-sun/)
+- [how to increase hair volume instantly](https://hair.allwomenstalk.com/ways-to-increase-hair-volume/)
+- [8 Things That Damage Hair](https://hair.allwomenstalk.com/8-things-that-damage-hair/)
+- [7 Ways to Deal with Damaged Hair](https://hair.allwomenstalk.com/7-ways-to-deal-with-damaged-hair/)
 
 ## Site Information
 

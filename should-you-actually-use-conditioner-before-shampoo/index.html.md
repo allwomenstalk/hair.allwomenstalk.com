@@ -1,12 +1,12 @@
 ---
-title: "What Comes First, Shampoo or Conditioner? ..."
-description: "The Conditioner Acts as Primer for the Shampoo; Conditioner before Shampoo is Perfect for Girls with Thin Hair"
+title: "What Comes First, Shampoo or Conditioner?"
+description: "The short answer is: yes! This is a new trend and it sounds weird, but there’s science behind it."
 url: "https://hair.allwomenstalk.com/should-you-actually-use-conditioner-before-shampoo/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2021-04-08"
 ---
 
-# What Comes First, Shampoo or Conditioner? ...
+# What Comes First, Shampoo or Conditioner?
 
 The short answer is: yes! This is a new trend and it sounds weird, but there’s science behind it. I have never in my life done conditioner before shampoo so I was intrigued when I heard about this. Apparently it’s a thing. And it’s a thing that has merits so you should definitely give it a try before you decide if it’s for you or not. To help you decide, I went to the experts and learned everything I could about shampoo before conditioner. Here’s all the facts.
 
@@ -57,17 +57,17 @@ Have you ever tried conditioner before shampoo? Did it work wonders on your hair
 ## Related Posts
 
 - [dove leave in conditioner](https://hair.allwomenstalk.com/cheap-drugstore-shampoos-and-conditioners/)
-- [so gorgeous hair spray](https://hair.allwomenstalk.com/get-gorgeous-hair-with-these-products-under-7/)
-- [redken color extend shampoo amazon](https://hair.allwomenstalk.com/these-products-will-extend-the-life-of-your-hair-color/)
-- [velvet hammer drybar](https://hair.allwomenstalk.com/products-thatll-make-your-curls-come-out-perfectly/)
-- [how to grow your hair faster at home](https://hair.allwomenstalk.com/home-remedies-thatll-help-your-hair-grow-fast/)
-- [vidal sassoon hairspray](https://hair.allwomenstalk.com/you-should-own-every-one-of-these-hair-products/)
 - [loreal paris color stylo primped previous](https://hair.allwomenstalk.com/skip-the-salon-and-use-these-hair-dye-products/)
 - [alter ego hair growth drops reviews](https://hair.allwomenstalk.com/professional-spa-treatments-you-can-do-on-your-hair-at-home/)
+- [redken color extend shampoo amazon](https://hair.allwomenstalk.com/these-products-will-extend-the-life-of-your-hair-color/)
+- [how to grow your hair faster at home](https://hair.allwomenstalk.com/home-remedies-thatll-help-your-hair-grow-fast/)
 - [shampoo for curly hair women's](https://hair.allwomenstalk.com/these-shampoos-are-perfect-for-curly-girls/)
+- [vidal sassoon hairspray](https://hair.allwomenstalk.com/you-should-own-every-one-of-these-hair-products/)
 - [loreal stylo smoky timeless blue spark](https://hair.allwomenstalk.com/sephora-is-launching-a-new-hair-care-line/)
+- [so gorgeous hair spray](https://hair.allwomenstalk.com/get-gorgeous-hair-with-these-products-under-7/)
+- [velvet hammer drybar](https://hair.allwomenstalk.com/products-thatll-make-your-curls-come-out-perfectly/)
 - [What's in Your Shower?](https://allwomenstalk.com/whats-in-your-shower/)
-- [7 Tips on Picking the Right Shampoo for You ...](https://allwomenstalk.com/7-tips-on-picking-the-right-shampoo-for-you/)
+- [7 Tips on Picking the Right Shampoo for You](https://allwomenstalk.com/7-tips-on-picking-the-right-shampoo-for-you/)
 
 ## Site Information
 

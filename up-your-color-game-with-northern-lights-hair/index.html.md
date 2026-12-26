@@ -1,12 +1,12 @@
 ---
-title: "Up Your Color Game with Northern Lights Hair ..."
-description: "Peacock Shades; Northern Lights Inspired Ombré; Northern Lights Pixie; More Ocean than Aurora Borealis?; Northern Lights Hair by Ursula Goff"
+title: "Up Your Color Game with Northern Lights Hair"
+description: "We've seen some very colorful hair trends in the most recent years."
 url: "https://hair.allwomenstalk.com/up-your-color-game-with-northern-lights-hair/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2022-05-15"
 ---
 
-# Up Your Color Game with Northern Lights Hair ...
+# Up Your Color Game with Northern Lights Hair
 
 We've seen some very colorful hair trends in the most recent years. Social media in 2015 was lit up by hair in amazing hues and shades from the palest grays to the darkest blacks. One of my most favorites is Northern Lights hair. I'd never be brave enough to be so bold but I'm happy to admire it. Let's see if you're as taken with Northern Lights hair as I am.
 
@@ -138,18 +138,18 @@ The Northern Lights meets a deep space galaxy.
 
 ## Related Posts
 
-- [hair inspos](https://hair.allwomenstalk.com/sexy-hair-inspos-you-must-see-and-try-yourself/)
+- [hair goal](https://hair.allwomenstalk.com/long-hair-goals-for/)
+- [low pigtail buns](https://hair.allwomenstalk.com/hairstyles-men-love-to-see-us-wear/)
 - [lazy updos for long hair](https://hair.allwomenstalk.com/super-easy-hairstyles-for-lazy-girls/)
+- [short hairstyles for over 70 with glasses straight hair](https://hair.allwomenstalk.com/the-hottest-hairstyles-to-wear-with-glasses/)
+- [braided flower](https://hair.allwomenstalk.com/try-these-amazing-flower-braids/)
+- [hair inspos](https://hair.allwomenstalk.com/sexy-hair-inspos-you-must-see-and-try-yourself/)
 - [diy ombre short hair](https://hair.allwomenstalk.com/proof-that-short-haired-ladies-can-rock-ombre-hair-too/)
 - [new years hairstyles](https://hair.allwomenstalk.com/selfie-ready-party-hairstyles-for-new-years-eve/)
-- [low pigtail buns](https://hair.allwomenstalk.com/hairstyles-men-love-to-see-us-wear/)
 - [slik back hair](https://hair.allwomenstalk.com/slick-hairstyles-thatll-make-your-hair-look-wet-and-wild/)
-- [short hairstyles for over 70 with glasses straight...](https://hair.allwomenstalk.com/the-hottest-hairstyles-to-wear-with-glasses/)
 - [paris color le stylo blinged and brilliant](https://hair.allwomenstalk.com/stylists-say-these-will-be-the-biggest-hair-trends-of/)
-- [braided flower](https://hair.allwomenstalk.com/try-these-amazing-flower-braids/)
-- [hair goal](https://hair.allwomenstalk.com/long-hair-goals-for/)
-- [Ochre Hair and Other Ideas to Jazz Your Locks up ....](https://hair.allwomenstalk.com/7-ways-to-jazz-up-your-hair-color/)
-- [9 Creative Ways to Color Your Hair for Girls Looki...](https://hair.allwomenstalk.com/temporary-ways-to-color-your-hair/)
+- [Ochre Hair and Other Ideas to Jazz Your Locks up](https://hair.allwomenstalk.com/7-ways-to-jazz-up-your-hair-color/)
+- [9 Creative Ways to Color Your Hair for Girls Looking to Mix It up](https://hair.allwomenstalk.com/temporary-ways-to-color-your-hair/)
 
 ## Site Information
 

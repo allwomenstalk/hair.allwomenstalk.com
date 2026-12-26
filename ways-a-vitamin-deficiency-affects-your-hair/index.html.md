@@ -1,12 +1,12 @@
 ---
-title: "7 Ways a Vitamin Deficiency Affects Your Hair ..."
-description: "Zinc; Vitamin B; Protein; Biotin; Omega 3 Fats"
+title: "7 Ways a Vitamin Deficiency Affects Your Hair"
+description: "Those split ends, frizzy days, and dull dry hair spells you might be suffering from can all be due to a simple vitamin deficiency, which is luckily an…"
 url: "https://hair.allwomenstalk.com/ways-a-vitamin-deficiency-affects-your-hair/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2014-03-11"
 ---
 
-# 7 Ways a Vitamin Deficiency Affects Your Hair ...
+# 7 Ways a Vitamin Deficiency Affects Your Hair
 
 Those split ends, frizzy days, and dull dry hair spells you might be suffering from can all be due to a simple vitamin deficiency, which is luckily an easy fix! Your hair’s health depends on what nutrients you feed it. It doesn’t just take care of itself! Plus, with all the products most of us put on our hair, we’re asking our poor strands to work overtime to look great around the clock. Your hair health might just be a sign of a common vitamin deficiency and within a few weeks of changing your diet and perhaps taking a few safe supplements, those difficult strands can become a complete thing of the past.
 
@@ -42,18 +42,18 @@ There are many causes of hair issues, and it might be hard to pinpoint exactly w
 
 ## Related Posts
 
-- [why you shouldn't wash your hair](https://hair.allwomenstalk.com/convincing-reasons-why-you-shouldnt-wash-your-hair-every-day/)
-- [what color should i dye my hair personality quiz](https://hair.allwomenstalk.com/reasons-to-dye-your-hair-a-crazy-color-at-least-once/)
 - [simple curls](https://hair.allwomenstalk.com/ultra-easy-things-to-do-for-curly-hair/)
-- [is backcombing bad for your hair](https://hair.allwomenstalk.com/worst-things-to-do-to-your-hair-and-how-to-avoid-them/)
-- [how to get rid of unwanted hair for good](https://beauty.allwomenstalk.com/awesome-ways-to-get-rid-of-unwanted-hair/)
-- [natural hair vs straight hair](https://hair.allwomenstalk.com/style-tips-for-naturally-straight-hair/)
+- [what color should i dye my hair personality quiz](https://hair.allwomenstalk.com/reasons-to-dye-your-hair-a-crazy-color-at-least-once/)
 - [my hair extensions are dry and frizzy](https://hair.allwomenstalk.com/ways-to-fight-frizzy-hair-so-you-always-look-your-best/)
 - [should i dry my hair in the sun](https://hair.allwomenstalk.com/fabulous-tricks-to-keep-your-hair-from-drying-out-in-the-sun/)
 - [color hair 7](https://hair.allwomenstalk.com/things-to-consider-before-coloring-your-hair/)
+- [how to get rid of unwanted hair for good](https://beauty.allwomenstalk.com/awesome-ways-to-get-rid-of-unwanted-hair/)
 - [my scalp is really itchy](https://hair.allwomenstalk.com/reasons-for-an-itchy-scalp-to-consider/)
-- [7 Ways to Make Your Hair Look Healthier ...](https://hair.allwomenstalk.com/7-ways-to-make-your-hair-look-healthier/)
-- [7 Possible Reasons for Hair Loss ...](https://hair.allwomenstalk.com/7-possible-reasons-for-hair-loss/)
+- [is backcombing bad for your hair](https://hair.allwomenstalk.com/worst-things-to-do-to-your-hair-and-how-to-avoid-them/)
+- [natural hair vs straight hair](https://hair.allwomenstalk.com/style-tips-for-naturally-straight-hair/)
+- [why you shouldn't wash your hair](https://hair.allwomenstalk.com/convincing-reasons-why-you-shouldnt-wash-your-hair-every-day/)
+- [7 Ways to Make Your Hair Look Healthier](https://hair.allwomenstalk.com/7-ways-to-make-your-hair-look-healthier/)
+- [7 Possible Reasons for Hair Loss](https://hair.allwomenstalk.com/7-possible-reasons-for-hair-loss/)
 
 ## Site Information
 

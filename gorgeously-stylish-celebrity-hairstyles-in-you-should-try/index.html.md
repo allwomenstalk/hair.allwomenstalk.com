@@ -1,12 +1,12 @@
 ---
-title: "7 Gorgeously Stylish Celebrity Hairstyles in 2011 You Should Try ..."
-description: "Carey Mulligan; Dianna Agron; Blake Lively; Lea Michele; Jennifer Aniston"
+title: "7 Gorgeously Stylish Celebrity Hairstyles in 2011 You Should Try"
+description: "Celebrity Hairstyles for 2011 are by turns edgy, adorable, and glamorous, but they're always trendy! Want to change up your look?"
 url: "https://hair.allwomenstalk.com/gorgeously-stylish-celebrity-hairstyles-in-you-should-try/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Gorgeously Stylish Celebrity Hairstyles in 2011 You Should Try ...
+# 7 Gorgeously Stylish Celebrity Hairstyles in 2011 You Should Try
 
 **Celebrity Hairstyles for 2011** are by turns edgy, adorable, and glamorous, but they're always trendy! Want to change up your look? Need a little celebrity inspiration? Want to try one of the gorgeous **celebrity hairstyles for 2011** but don't know which one to choose? No worries! I’ve put together a list of 7 **celebrity hairstyles for 2011** you should try this week. If these styles are good enough for these Hollywood vixens, they are sure to make you and I look fabulous too.
 
@@ -54,22 +54,20 @@ Katherine Heigl has one of the most elegant celebrity hairstyles for 2011 on our
 
 There are plenty of hot **celebrity hairstyles for 2011**, and the year isn't even over yet! If you want to try a new look, think about taking a page from the book of the stars; try one of the gorgeous **celebrity hairstyles for 2011**! Let me know what you think of of my list of 7 **celebrity hairstyles for 2011** you should try. Did you try any out, how did it work for you?
 
-Top image source: [weheartit.com](https://weheartit.com/entry/11273291)
-
 ## Related Posts
 
 - [hairstyles for my face](https://hair.allwomenstalk.com/best-hairstyles-for-7-face-shapes/)
-- [concave bob curly hair](https://hair.allwomenstalk.com/updated-bob-cuts-that-are-hot-right-now/)
-- [riche stylo glistening](https://hair.allwomenstalk.com/easy-hairstyles-for-fall/)
+- [7 Classic Hairstyles to Try](https://hair.allwomenstalk.com/7-classic-hairstyles-to-try/)
+- [7 Sassy Summer Hairstyles](https://hair.allwomenstalk.com/sassy-summer-hairstyles/)
 - [how to wear your hair up](https://hair.allwomenstalk.com/gorgeous-ways-to-wear-your-hair-up/)
-- [curly hairstyles to try](https://hair.allwomenstalk.com/curly-hairstyles-to-try/)
-- [7 Sweet Hairclips under $10 ...](https://hair.allwomenstalk.com/7-sweet-hairclips-under-10/)
-- [7 Classic Hairstyles to Try ...](https://hair.allwomenstalk.com/7-classic-hairstyles-to-try/)
+- [concave bob curly hair](https://hair.allwomenstalk.com/updated-bob-cuts-that-are-hot-right-now/)
 - [hair salon blog](https://hair.allwomenstalk.com/brilliant-hairstyle-blogs/)
+- [7 Sweet Hairclips under $10](https://hair.allwomenstalk.com/7-sweet-hairclips-under-10/)
 - [ponytail wind](https://hair.allwomenstalk.com/7-ways-to-liven-up-a-ponytail/)
-- [7 Sassy Summer Hairstyles ...](https://hair.allwomenstalk.com/sassy-summer-hairstyles/)
-- [7 Funkiest Celebrity Hairstyles ...](https://celebs.allwomenstalk.com/7-funkiest-celebrity-hairstyles/)
-- [10 Hottest Celebrity Hairstyles ...](https://hair.allwomenstalk.com/hottest-celebrity-hairstyles/)
+- [curly hairstyles to try](https://hair.allwomenstalk.com/curly-hairstyles-to-try/)
+- [riche stylo glistening](https://hair.allwomenstalk.com/easy-hairstyles-for-fall/)
+- [7 Funkiest Celebrity Hairstyles](https://celebs.allwomenstalk.com/7-funkiest-celebrity-hairstyles/)
+- [10 Hottest Celebrity Hairstyles](https://hair.allwomenstalk.com/hottest-celebrity-hairstyles/)
 
 ## Site Information
 

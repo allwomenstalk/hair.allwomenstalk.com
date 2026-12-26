@@ -1,12 +1,12 @@
 ---
-title: "This is What to do with Your Hair if You Only Have 5 Minutes ..."
-description: "Go for Beachy Waves; Tuck It into a Side Braid; Add a Headband for Tons of Volume; A French Twist is Quick and Elegant; Go for a Half up-do"
+title: "This is What to do with Your Hair if You Only Have 5 Minutes"
+description: "Of course you have crazy busy days! You’ve got school, maybe work, plans with friends and dates with super hot guys ."
 url: "https://hair.allwomenstalk.com/this-is-what-to-do-with-your-hair-if-you-only-have-minutes/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# This is What to do with Your Hair if You Only Have 5 Minutes ...
+# This is What to do with Your Hair if You Only Have 5 Minutes
 
 Of course you have crazy busy days! You’ve got school, maybe work, plans with friends and dates with [super hot guys](https://love.allwomenstalk.com/hot-guys-which-one-is-your-type/). There’re days when you can invest a lot of time into your hair and days that you can’t. When you’ve only got 5 minutes for your hair, try one of these quick and easy options.
 
@@ -56,18 +56,18 @@ These’re 7 hairstyles you can wear when you only have 5 minutes. What hairstyl
 
 ## Related Posts
 
+- [9 Ways to Deal with Uncontrollable Hair Every Girl Should Know](https://hair.allwomenstalk.com/ways-to-deal-with-uncontrollable-hair-every-girl-should-know/)
+- [Do These Things to Wake up with Great Hair](https://hair.allwomenstalk.com/do-these-things-to-wake-up-with-great-hair/)
 - [paris riche stylo eternal sunshine](https://hair.allwomenstalk.com/heres-what-causes-your-dry-hair/)
-- [Here's Howto Find the Right Flat Iron for Your Hai...](https://hair.allwomenstalk.com/what-type-of-flat-iron-fits-your-hair-type/)
-- [holly madison natural hair color](https://hair.allwomenstalk.com/want-to-go-blond-read-this-first/)
-- [Do These Things to Wake up with Great Hair ...](https://hair.allwomenstalk.com/do-these-things-to-wake-up-with-great-hair/)
-- [7 Awesome Tips for Girls Who Don't Want to Mess up...](https://hair.allwomenstalk.com/ways-to-workout-without-wrecking-your-hair/)
 - [Are You Blow Drying Your Hair Wrong?](https://hair.allwomenstalk.com/are-you-blow-drying-your-hair-wrong/)
-- [Everything You Need to Know about Putting on and C...](https://hair.allwomenstalk.com/how-to-put-on-and-care-for-your-hair-extensions/)
 - [2nd day hair ideas](https://hair.allwomenstalk.com/pretty-polished-styles-for-second-or-third-day-hair/)
-- [9 Ways to Deal with Uncontrollable Hair Every Girl...](https://hair.allwomenstalk.com/ways-to-deal-with-uncontrollable-hair-every-girl-should-know/)
-- [How to Handle Unruly Hair in the Summer Heat ...](https://hair.allwomenstalk.com/how-to-handle-unruly-hair-in-the-summer-heat/)
-- [7 Quick Fixes for Your Hair ...](https://hair.allwomenstalk.com/quick-fixes-for-your-hair/)
-- [7 Quick Hair Makeover Tips ...](https://hair.allwomenstalk.com/quick-hair-makeover-tips/)
+- [holly madison natural hair color](https://hair.allwomenstalk.com/want-to-go-blond-read-this-first/)
+- [Everything You Need to Know about Putting on and Caring for Hair Extensions](https://hair.allwomenstalk.com/how-to-put-on-and-care-for-your-hair-extensions/)
+- [Here's Howto Find the Right Flat Iron for Your Hair](https://hair.allwomenstalk.com/what-type-of-flat-iron-fits-your-hair-type/)
+- [How to Handle Unruly Hair in the Summer Heat](https://hair.allwomenstalk.com/how-to-handle-unruly-hair-in-the-summer-heat/)
+- [7 Awesome Tips for Girls Who Don't Want to Mess up Their Hair during a Workout ‍](https://hair.allwomenstalk.com/ways-to-workout-without-wrecking-your-hair/)
+- [7 Quick Fixes for Your Hair](https://hair.allwomenstalk.com/quick-fixes-for-your-hair/)
+- [7 Quick Hair Makeover Tips](https://hair.allwomenstalk.com/quick-hair-makeover-tips/)
 
 ## Site Information
 

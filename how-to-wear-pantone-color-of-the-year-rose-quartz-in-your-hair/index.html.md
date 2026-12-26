@@ -1,12 +1,12 @@
 ---
-title: "How to Wear Pantone Color of the Year Rose Quartz in Your Hair ..."
-description: "Pale Pastel; Beachy Pink Waves; More than a Hint of Rose; The Bubblegum Treatment; Rose Gold"
+title: "How to Wear Pantone Color of the Year Rose Quartz in Your Hair"
+description: "There are, unusually, two pantone colors of the year. Both are pastels."
 url: "https://hair.allwomenstalk.com/how-to-wear-pantone-color-of-the-year-rose-quartz-in-your-hair/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2024-03-03"
 ---
 
-# How to Wear Pantone Color of the Year Rose Quartz in Your Hair ...
+# How to Wear Pantone Color of the Year Rose Quartz in Your Hair
 
 There are, unusually, two pantone colors of the year. Both are pastels. One is serenity blue and the other is rose quartz. Both are beautiful. And both lend themselves to gorgeous hair. Our passion for colored hair is not yet waning so let’s see how stunning rose quartz hair is.
 
@@ -263,18 +263,18 @@ I mentioned at the beginning that there were two pantone colors that trending. H
 
 ## Related Posts
 
-- [how to fix dry hair after dying](https://hair.allwomenstalk.com/heres-how-to-keep-your-dyed-hair-hydrated/)
-- [how to add string to hair](https://hair.allwomenstalk.com/non-dye-ways-to-add-color-to-your-hair/)
-- [intitle:how to "thinning hair"](https://hair.allwomenstalk.com/heres-how-to-avoid-hat-hair/)
-- [money tips hair](https://hair.allwomenstalk.com/spend-less-money-and-have-amazing-hair-with-these-tips/)
-- [post](https://hair.allwomenstalk.com/how-to-fix-your-post-sex-hair-to-look-your-best/)
-- [wet cut hair](https://hair.allwomenstalk.com/should-you-ask-for-a-dry-cut-at-the-salon/)
 - [serenity blue pantone](https://hair.allwomenstalk.com/how-to-wear-pantone-color-of-the-year-serenity-blue-in-your-hair/)
-- [big forehead light skin](https://hair.allwomenstalk.com/how-to-get-rid-of-your-bangs-if-you-have-a-big-forehead/)
 - [loreal paris color stylo eye eternal sunshine](https://hair.allwomenstalk.com/how-unnaturally-colored-hair-improves-your-life/)
+- [big forehead light skin](https://hair.allwomenstalk.com/how-to-get-rid-of-your-bangs-if-you-have-a-big-forehead/)
+- [post](https://hair.allwomenstalk.com/how-to-fix-your-post-sex-hair-to-look-your-best/)
+- [money tips hair](https://hair.allwomenstalk.com/spend-less-money-and-have-amazing-hair-with-these-tips/)
+- [wet cut hair](https://hair.allwomenstalk.com/should-you-ask-for-a-dry-cut-at-the-salon/)
+- [intitle:how to "thinning hair"](https://hair.allwomenstalk.com/heres-how-to-avoid-hat-hair/)
+- [how to add string to hair](https://hair.allwomenstalk.com/non-dye-ways-to-add-color-to-your-hair/)
+- [how to fix dry hair after dying](https://hair.allwomenstalk.com/heres-how-to-keep-your-dyed-hair-hydrated/)
 - [easy hair hacks](https://hair.allwomenstalk.com/are-you-a-lazy-girl-here-are-some-easy-hair-hacks-that-you-will-love/)
-- [How to Transform Your Hair to Keep up with the Tre...](https://allwomenstalk.com/how-to-transform-your-hair-to-keep-up-with-the-trends/)
-- [9 Creative Ways to Color Your Hair for Girls Looki...](https://hair.allwomenstalk.com/temporary-ways-to-color-your-hair/)
+- [How to Transform Your Hair to Keep up with the Trends](https://allwomenstalk.com/how-to-transform-your-hair-to-keep-up-with-the-trends/)
+- [9 Creative Ways to Color Your Hair for Girls Looking to Mix It up](https://hair.allwomenstalk.com/temporary-ways-to-color-your-hair/)
 
 ## Site Information
 

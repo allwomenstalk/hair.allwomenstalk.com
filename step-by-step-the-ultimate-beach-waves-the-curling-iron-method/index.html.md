@@ -1,12 +1,12 @@
 ---
-title: "Step by Step: the Ultimate Beach Waves (the Curling Iron Method) ..."
-description: "Prep Your Hair; Divide the Hair; Start Closest to the Ear; Work towards the Middle Sections; Curl the Upper Sections in the opposite Direction"
+title: "Step by Step: the Ultimate Beach Waves (the Curling Iron Method)"
+description: "No matter where you look online and in magazines in the summer, you’ll see a mass of inspiration for beachy waves featuring girls with sun-kissed hair…"
 url: "https://hair.allwomenstalk.com/step-by-step-the-ultimate-beach-waves-the-curling-iron-method/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Step by Step: the Ultimate Beach Waves \(the Curling Iron Method\) ...
+# Step by Step: the Ultimate Beach Waves \(the Curling Iron Method\)
 
 No matter where you look online and in magazines in the summer, you’ll see a mass of inspiration for beachy waves featuring girls with sun-kissed hair glowing because they know their hair has achieved the look we all crave. But how do you get that perfect summer look?
 
@@ -42,18 +42,18 @@ Good luck with creating the perfect summer style! Have you tried the curling iro
 
 ## Related Posts
 
-- [tips for curling eyelashes](https://beauty.allwomenstalk.com/timeless-tips-for-curling-your-lashes/)
-- [how to keep hair from getting greasy](https://hair.allwomenstalk.com/ways-to-prevent-your-hair-from-getting-greasy/)
-- [horrible split ends](https://hair.allwomenstalk.com/what-kind-of-shampoo-should-you-be-using-on-your-hair-type/)
 - [face shape ways to part your hair](https://hair.allwomenstalk.com/how-to-part-your-hair-to-flatter-your-face-shape/)
 - [loose waves](https://hair.allwomenstalk.com/how-to-get-effortless-loose-waves/)
+- [how to keep hair from getting greasy](https://hair.allwomenstalk.com/ways-to-prevent-your-hair-from-getting-greasy/)
+- [prom hair for thin hair](https://hair.allwomenstalk.com/heres-how-to-have-a-good-hair-day-every-day/)
 - [bad ombre hair](https://hair.allwomenstalk.com/tips-for-creating-ombre-hair-at-home/)
+- [what is the best way to remove eyebrow hair](https://beauty.allwomenstalk.com/hair-removal-methods-for-your-eyebrows/)
+- [tips for curling eyelashes](https://beauty.allwomenstalk.com/timeless-tips-for-curling-your-lashes/)
+- [horrible split ends](https://hair.allwomenstalk.com/what-kind-of-shampoo-should-you-be-using-on-your-hair-type/)
 - [hairstyle ombre vs balayage](https://hair.allwomenstalk.com/can-you-pull-off-ombre-or-balayage-hair-heres-how-to-know/)
 - [how to prevent thinning](https://hair.allwomenstalk.com/how-to-prevent-your-hair-from-thinning-over-time/)
-- [prom hair for thin hair](https://hair.allwomenstalk.com/heres-how-to-have-a-good-hair-day-every-day/)
-- [what is the best way to remove eyebrow hair](https://beauty.allwomenstalk.com/hair-removal-methods-for-your-eyebrows/)
-- [2 Techniques to Create the Long and Wavy Hair Styl...](https://allwomenstalk.com/2-ways-to-create-the-long-and-wavy-hair-style/)
-- [7 Cute Beach Hair Looks ...](https://allwomenstalk.com/7-cute-beach-hair-looks/)
+- [2 Techniques to Create the Long and Wavy Hair Style](https://allwomenstalk.com/2-ways-to-create-the-long-and-wavy-hair-style/)
+- [7 Cute Beach Hair Looks](https://allwomenstalk.com/7-cute-beach-hair-looks/)
 
 ## Site Information
 

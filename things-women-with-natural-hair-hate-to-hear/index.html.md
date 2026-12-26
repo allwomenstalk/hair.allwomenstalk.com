@@ -1,12 +1,12 @@
 ---
-title: "12 Things Women with Natural Hair Hate to Hear ..."
-description: "How Often do You Wash Your Hair?; Can You Even Comb or Brush Your Hair?; You Would Look so Good with Your Hair Straightened!; Is All of It Real?"
+title: "12 Things Women with Natural Hair Hate to Hear"
+description: "When I was in college, I made the decision to go natural."
 url: "https://hair.allwomenstalk.com/things-women-with-natural-hair-hate-to-hear/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2022-03-07"
 ---
 
-# 12 Things Women with Natural Hair Hate to Hear ...
+# 12 Things Women with Natural Hair Hate to Hear
 
 When I was in college, I made the decision to go natural. Although I'd only had a perm for about five years by then, I missed being able to do little things like go out in the rain and work out without having a major freak-out about my hair getting messed up. Naturally, this invited a lot of skepticism from my friends and strangers. I know they aren't always said with the purpose of being rude but these are just a few of the things that us women with natural hair are tired of hearing. Naturalistas, check off the ones that you encounter the most!
 
@@ -86,18 +86,18 @@ Ladies, what are some other things that you're tired of hearing?
 
 ## Related Posts
 
+- [straight hair with volume](https://hair.allwomenstalk.com/the-best-ways-to-add-body-to-stick-straight-hair/)
+- [hair highlights disadvantages](https://hair.allwomenstalk.com/the-advantages-and-disadvantages-of-being-a-natural-blonde/)
+- [how to thicken black hair](https://hair.allwomenstalk.com/mind-blowing-expert-ways-to-thicken-your-hair/)
 - [tame hair meaning](https://hair.allwomenstalk.com/how-to-tame-your-curly-hair-best-youtube-tutorials-ever/)
 - [ash blonde highlights on curly hair](https://hair.allwomenstalk.com/this-is-how-curly-haired-girls-can-survive-summer/)
-- [greasy hair pictures](https://hair.allwomenstalk.com/causes-and-ways-to-deal-for-girls-suffering-from-greasy-hair/)
-- [girls w black hair](https://hair.allwomenstalk.com/haircare-tips-for-girls-with-black-tresses/)
-- [hair highlights disadvantages](https://hair.allwomenstalk.com/the-advantages-and-disadvantages-of-being-a-natural-blonde/)
-- [straight hair with volume](https://hair.allwomenstalk.com/the-best-ways-to-add-body-to-stick-straight-hair/)
-- [haircut 7](https://hair.allwomenstalk.com/things-to-consider-before-you-get-a-haircut/)
-- [are split ends bad](https://hair.allwomenstalk.com/girls-with-split-ends-need-to-stop-doing-this/)
-- [how to thicken black hair](https://hair.allwomenstalk.com/mind-blowing-expert-ways-to-thicken-your-hair/)
 - [best sunscreen for redheads](https://skincare.allwomenstalk.com/sun-protection-tips-for-redheaded-beauties/)
-- [9 Embarrassing Things Women do for Beauty ...](https://beauty.allwomenstalk.com/embarrassing-things-women-do-for-beauty/)
-- [8 Things Guys Find Annoying about Girls ...](https://allwomenstalk.com/8-things-guys-find-annoying-about-girls/)
+- [are split ends bad](https://hair.allwomenstalk.com/girls-with-split-ends-need-to-stop-doing-this/)
+- [haircut 7](https://hair.allwomenstalk.com/things-to-consider-before-you-get-a-haircut/)
+- [girls w black hair](https://hair.allwomenstalk.com/haircare-tips-for-girls-with-black-tresses/)
+- [greasy hair pictures](https://hair.allwomenstalk.com/causes-and-ways-to-deal-for-girls-suffering-from-greasy-hair/)
+- [9 Embarrassing Things Women do for Beauty](https://beauty.allwomenstalk.com/embarrassing-things-women-do-for-beauty/)
+- [8 Things Guys Find Annoying about Girls](https://allwomenstalk.com/8-things-guys-find-annoying-about-girls/)
 
 ## Site Information
 

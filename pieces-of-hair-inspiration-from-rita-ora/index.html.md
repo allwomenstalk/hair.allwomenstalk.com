@@ -1,12 +1,12 @@
 ---
-title: "21 Pieces of Hair Inspiration from Rita Ora ..."
-description: "Old Hollywood Glam; Asymmetrical Bob; Sassy Lob; Blunt Bob + Pastel Pink; Sleek Blonde Bob with Side Swept Fringe"
+title: "21 Pieces of Hair Inspiration from Rita Ora"
+description: "If you're looking for a bit of hair inspo, take a tip or two from my own guru, Rita Ora, who always seems to have a little style to spare."
 url: "https://hair.allwomenstalk.com/pieces-of-hair-inspiration-from-rita-ora/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 21 Pieces of Hair Inspiration from Rita Ora ...
+# 21 Pieces of Hair Inspiration from Rita Ora
 
 If you're looking for a bit of hair inspo, take a tip or two from my own guru, Rita Ora, who always seems to have a little style to spare. Whether she's wearing it short or long, she's got it going on. See?
 
@@ -132,18 +132,18 @@ Source: [The VMAs Beauty Looks You've](https://www.refinery29.com/en-us/2014/08/
 
 ## Related Posts
 
-- [long hair edgy](https://hair.allwomenstalk.com/badass-hairstyles-thatll-make-you-feel-unstoppable/)
 - [braided mohawk](https://hair.allwomenstalk.com/day-braid-challenge-for-girls-who-do-know-how-to-braid/)
 - [how to wear a flannel girl](https://hair.allwomenstalk.com/the-best-hairstyles-to-wear-with-flannel/)
-- [hair up styles casual](https://hair.allwomenstalk.com/casual-yet-classy-updos-to-wear-to-thanksgiving-dinner/)
-- [holiday updo](https://hair.allwomenstalk.com/these-easy-holiday-hairstyles-are-everything-youve-ever-wanted/)
 - [hair tattoo art](https://hair.allwomenstalk.com/you-havent-lived-until-youve-tried-these-hair-tattoos/)
-- [twist rope braid](https://hair.allwomenstalk.com/a-step-by-step-guide-to-creating-a-gorgeous-rope-braid/)
 - [cute hairstyles for picture day](https://hair.allwomenstalk.com/hair-hacks-for-5-minute-styles/)
 - [cheekbones woman](https://hair.allwomenstalk.com/sexy-hairstyles-that-will-bring-out-your-cheekbones/)
+- [hair up styles casual](https://hair.allwomenstalk.com/casual-yet-classy-updos-to-wear-to-thanksgiving-dinner/)
 - [how to do glitter roots](https://hair.allwomenstalk.com/youll-want-to-rock-these-gorgeous-glitter-roots/)
-- [27 Incredible Hair Looks by Katy Perry ...](https://hair.allwomenstalk.com/incredible-hair-looks-by-katy-perry/)
-- [Let's Get All Kinds of Inspo from Rihanna's Hair o...](https://hair.allwomenstalk.com/lets-get-all-kinds-of-inspo-from-rihannas-hair-over-the-years/)
+- [long hair edgy](https://hair.allwomenstalk.com/badass-hairstyles-thatll-make-you-feel-unstoppable/)
+- [holiday updo](https://hair.allwomenstalk.com/these-easy-holiday-hairstyles-are-everything-youve-ever-wanted/)
+- [twist rope braid](https://hair.allwomenstalk.com/a-step-by-step-guide-to-creating-a-gorgeous-rope-braid/)
+- [27 Incredible Hair Looks by Katy Perry](https://hair.allwomenstalk.com/incredible-hair-looks-by-katy-perry/)
+- [Let's Get All Kinds of Inspo from Rihanna's Hair over the Years](https://hair.allwomenstalk.com/lets-get-all-kinds-of-inspo-from-rihannas-hair-over-the-years/)
 
 ## Site Information
 

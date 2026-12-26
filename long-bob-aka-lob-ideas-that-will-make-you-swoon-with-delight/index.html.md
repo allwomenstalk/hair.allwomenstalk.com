@@ -1,9 +1,9 @@
 ---
 title: "20 Long Bob Aka \"Lob\" Ideas That Will Make You Swoon with Delight!"
-description: "A-line Lob; Pink Lob; SOMBRÉ + BEACH WAVES; Straight Lob with Highlights in the Front; Bouncy Lob with Caramel Highlights"
+description: "Lobs are going to be the \"it\" haircut of 2016! They are low maintenance, versatile, and so easy to style."
 url: "https://hair.allwomenstalk.com/long-bob-aka-lob-ideas-that-will-make-you-swoon-with-delight/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2024-05-27"
 ---
 
 # 20 Long Bob Aka "Lob" Ideas That Will Make You Swoon with Delight!
@@ -18,6 +18,8 @@ An A-line bob is longer in the front and shorter at the back and looks great on 
 
 ## 2. Pink Lob
 
+[View on Instagram](https://www.instagram.com/p/BA1S0tWMaF9/)
+
 Pastel pinks and purples will continue to rule the roost in 2016.
 
 ## 3. SOMBRÉ + BEACH WAVES
@@ -27,6 +29,8 @@ Pastel pinks and purples will continue to rule the roost in 2016.
 Simply put sombre = subtle ombre. It's much more natural looking than the ombre style and we absolutely love it, especially on a lob!
 
 ## 4. Straight Lob with Highlights in the Front
+
+[View on Instagram](https://www.instagram.com/p/BAzo0zjIhB5/)
 
 This longer lob is perfect if you're not quite ready to bid adieu to your hair.
 
@@ -68,9 +72,13 @@ The balayage effect is beautiful, especially on a wavy lob.
 
 ## 11. Super Straight Red Hair Lob
 
+[View on Instagram](https://www.instagram.com/p/BA50EDhH44K/)
+
 This one is sure to make heads turn!
 
 ## 12. Blunt Bangs
+
+[View on Instagram](https://www.instagram.com/p/BA51ramisVJ/)
 
 Get blunt bags to add some character to your lob.
 
@@ -82,9 +90,13 @@ To add volume to your lob, count on volumizing shampoos and conditioners and roo
 
 ## 14. Black and Shiny
 
+[View on Instagram](https://www.instagram.com/p/BA6Hh6Ak6iK/)
+
 Lobs look fabulous on all hair colors!
 
 ## 15. Copper Highlights
+
+[View on Instagram](https://www.instagram.com/p/BA59xZJAgC-/)
 
 Here's another highlight color that looks stunning on brunettes!
 
@@ -114,24 +126,26 @@ I do NOT have the courage to try this but I do have great respect for anyone who
 
 ## 20. Sleek and Sexy
 
+[View on Instagram](https://www.instagram.com/p/BA5vFFUJw4W/)
+
 Isn't she gorgeous?
 
 What do you think about the lob trend? Will you be trying it this year?
 
 ## Related Posts
 
-- [swirl hair style](https://hair.allwomenstalk.com/cinnamon-swirl-hair-is-a-sexy-new-style/)
-- [ready made hair buns](https://hair.allwomenstalk.com/messy-bun-inspiration-from-instagram-queens/)
-- [gossip girl hairstyles](https://hair.allwomenstalk.com/you-can-still-get-hair-inspiration-from-gossip-girl-in/)
-- [relaxer hairstyles](https://hair.allwomenstalk.com/everyone-needs-to-try-these-relaxed-hairstyles/)
 - [long hair lob](https://hair.allwomenstalk.com/how-women-with-long-hair-can-fake-a-lob/)
-- [bedhead hairstyles](https://hair.allwomenstalk.com/rejoice-because-bed-head-is-the-hottest-new-hair-trend/)
+- [gossip girl hairstyles](https://hair.allwomenstalk.com/you-can-still-get-hair-inspiration-from-gossip-girl-in/)
 - [headbands kohls](https://hair.allwomenstalk.com/headbands-to-keep-your-hair-in-place-all-day-long/)
-- [younger looking hairstyles](https://hair.allwomenstalk.com/hairstyles-that-make-everyone-look-10-years-younger/)
-- [valentines hair color](https://hair.allwomenstalk.com/sexy-hair-inspos-for-valentines-day/)
 - [is a loose bun bad for hair](https://hair.allwomenstalk.com/having-a-bad-hair-day-try-this-high-messy-bun/)
-- [10 Things You Can do with Bobby Pins ...](https://hair.allwomenstalk.com/things-you-can-do-with-bobby-pins/)
-- [10 More Crafty Mirror Makeovers ...](https://lifestyle.allwomenstalk.com/more-crafty-mirror-makeovers/)
+- [younger looking hairstyles](https://hair.allwomenstalk.com/hairstyles-that-make-everyone-look-10-years-younger/)
+- [bedhead hairstyles](https://hair.allwomenstalk.com/rejoice-because-bed-head-is-the-hottest-new-hair-trend/)
+- [ready made hair buns](https://hair.allwomenstalk.com/messy-bun-inspiration-from-instagram-queens/)
+- [relaxer hairstyles](https://hair.allwomenstalk.com/everyone-needs-to-try-these-relaxed-hairstyles/)
+- [swirl hair style](https://hair.allwomenstalk.com/cinnamon-swirl-hair-is-a-sexy-new-style/)
+- [valentines hair color](https://hair.allwomenstalk.com/sexy-hair-inspos-for-valentines-day/)
+- [10 Things You Can do with Bobby Pins](https://hair.allwomenstalk.com/things-you-can-do-with-bobby-pins/)
+- [10 More Crafty Mirror Makeovers](https://lifestyle.allwomenstalk.com/more-crafty-mirror-makeovers/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "How to Repair Sun Damaged Hair ..."
-description: "Hydration; Regime Rethink; Swap Your Salt Spray; Colour Correction; Split End Sealer"
+title: "How to Repair Sun Damaged Hair"
+description: "There is a heatwave pretty much going across the entire northern hemisphere right now, so it’s pretty likely that more than a few of you reading this are…"
 url: "https://hair.allwomenstalk.com/how-to-repair-sun-damaged-hair/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# How to Repair Sun Damaged Hair ...
+# How to Repair Sun Damaged Hair
 
 There is a heatwave pretty much going across the entire northern hemisphere right now, so it’s pretty likely that more than a few of you reading this are going to be looking for **ways to repair sun damaged hair** in the near future! Hair is a strange thing when it comes to protecting yourself from the sun because we are really good at slathering on sunscreen for our skin, but nearly always leave our hair defenceless to the rays of the glaring sun. No worries though, there are definitely some things you can do to rectify the situation. Here are some suggestions for **how to repair sun damaged hair**!
 
@@ -36,14 +36,14 @@ Split ends can be an issue all year round but they are particularly pesky in the
 - [how to make hair straight without heat](https://hair.allwomenstalk.com/pro-tips-on-how-to-get-straight-hair-without-heat/)
 - [homemade hair thickener](https://hair.allwomenstalk.com/natural-ways-to-thicken-your-hair/)
 - [how to make second day hair look good](https://hair.allwomenstalk.com/ways-to-style-second-day-hair/)
-- [hair buyers](https://hair.allwomenstalk.com/the-hair-extension-guide-for-first-time-buyers/)
 - [does colgate remove hair permanently](https://beauty.allwomenstalk.com/minutes-permanent-hair-removal/)
 - [hair straightener evolution](https://hair.allwomenstalk.com/signs-you-need-a-new-hair-straightener/)
-- [Why Does Hair Turn Gray?](https://allwomenstalk.com/why-does-hair-turn-gray/)
 - [thick hair female](https://hair.allwomenstalk.com/how-to-fake-your-way-to-the-thick-hair-look/)
+- [hair buyers](https://hair.allwomenstalk.com/the-hair-extension-guide-for-first-time-buyers/)
 - [hair thinning root cause](https://hair.allwomenstalk.com/the-root-causes-of-hair-thinning/)
-- [Summer Hair Care Tips for Dry Hair ...](https://allwomenstalk.com/summer-hair-care-tips-for-dry-hair/)
-- [Natural Hair Problem Solutions ...](https://allwomenstalk.com/natural-hair-problem-solutions/)
+- [Why Does Hair Turn Gray?](https://allwomenstalk.com/why-does-hair-turn-gray/)
+- [Summer Hair Care Tips for Dry Hair](https://allwomenstalk.com/summer-hair-care-tips-for-dry-hair/)
+- [Natural Hair Problem Solutions](https://allwomenstalk.com/natural-hair-problem-solutions/)
 
 ## Site Information
 

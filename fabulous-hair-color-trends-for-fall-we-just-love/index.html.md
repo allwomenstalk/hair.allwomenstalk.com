@@ -1,12 +1,12 @@
 ---
-title: "9 Fabulous Hair Color Trends for Fall We Just Love ..."
-description: "Cool Auburn Brown; Ombre Auburn; Fiery Red; White Blonde; Black Cherry"
+title: "9 Fabulous Hair Color Trends for Fall We Just Love"
+description: "I love finding out what new hairstyles are each year, and the hair colors for Fall 2020 have especially got me excited, ladies!"
 url: "https://hair.allwomenstalk.com/fabulous-hair-color-trends-for-fall-we-just-love/"
 category: "hair"
-last_updated: "2026-12-21"
+last_updated: "2021-10-25"
 ---
 
-# 9 Fabulous Hair Color Trends for Fall We Just Love ...
+# 9 Fabulous Hair Color Trends for Fall We Just Love
 
 I love finding out what new hairstyles are each year, and the hair colors for Fall 2020 have especially got me excited, ladies! This fall, new versions of classic color trends are popping up everywhere in fashion magazines, and they actually aren’t all crazy colors either, like fashion trends can seem to be sometimes. In fact, many hair colors for Fall 2020 are actually quite alluring, feminine and really pretty. If you’re on board with trying a new hue this year, be sure to check out these new colors for this year’s fall season. Everyone you know just might be asking you to dye their hair too!
 
@@ -52,16 +52,16 @@ Hair trends are always interesting to look at each and every season. This fall, 
 
 - [strange hair styles](https://hair.allwomenstalk.com/strange-hair-trends-that-are-only-for-the-brave/)
 - [first date hairstyles](https://hair.allwomenstalk.com/time-saving-heatless-hairstyles-you-can-pull-off-with-a-single-wash/)
-- [katy perry bangs](https://hair.allwomenstalk.com/greatest-katy-perry-hairstyles-of-all-time/)
-- [side braid wavy hair](https://hair.allwomenstalk.com/gorgeous-braids-for-curly-hair-perfect-for-the-sweltering-summer/)
 - [cool back to school hairstyles](https://hair.allwomenstalk.com/fabulous-back-to-school-hairstyles-to-rock-this-fall/)
 - [7th birthday hairstyle](https://hair.allwomenstalk.com/wonderful-reasons-to-change-your-hairstyle-thatll-make-you-visit-your-stylist-right-away/)
-- [festival hairstyle](https://hair.allwomenstalk.com/adorable-hairstyles-for-a-music-festival-thatll-make-you-stand-out/)
+- [updo for hair](https://hair.allwomenstalk.com/easy-updos-that-you-can-do-in-under-5-minutes/)
+- [side braid wavy hair](https://hair.allwomenstalk.com/gorgeous-braids-for-curly-hair-perfect-for-the-sweltering-summer/)
 - [side swept ponytail hairstyles](https://hair.allwomenstalk.com/gorgeous-sideswept-styles-that-you-should-try-this-season/)
 - [signs it's time for a haircut](https://hair.allwomenstalk.com/signs-its-time-for-a-hair-makeover/)
-- [updo for hair](https://hair.allwomenstalk.com/easy-updos-that-you-can-do-in-under-5-minutes/)
-- [9 Wedding Hairdos That Look Spectacular ...](https://wedding.allwomenstalk.com/9-wedding-hairdos-that-look-spectacular/)
-- [8 Hair Trends for the Fall 2011 ...](https://hair.allwomenstalk.com/hair-trends-for-the-fall/)
+- [festival hairstyle](https://hair.allwomenstalk.com/adorable-hairstyles-for-a-music-festival-thatll-make-you-stand-out/)
+- [katy perry bangs](https://hair.allwomenstalk.com/greatest-katy-perry-hairstyles-of-all-time/)
+- [9 Wedding Hairdos That Look Spectacular](https://wedding.allwomenstalk.com/9-wedding-hairdos-that-look-spectacular/)
+- [8 Hair Trends for the Fall 2011](https://hair.allwomenstalk.com/hair-trends-for-the-fall/)
 
 ## Site Information
 
