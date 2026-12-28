@@ -3,7 +3,7 @@ title: "How to Fix Your Post-Sex Hair to Look Your Best"
 description: "You'll spend hours doing your hair to make it look good for your boyfriend."
 url: "https://hair.allwomenstalk.com/how-to-fix-your-post-sex-hair-to-look-your-best/"
 category: "hair"
-last_updated: "2024-08-02"
+last_updated: "2026-12-28"
 ---
 
 # How to Fix Your Post\-Sex Hair to Look Your Best
@@ -18,7 +18,8 @@ Make sure you always have a brush and some bobby pins somewhere inside of your p
 
 ## 2. Put Your Hair into a Braid
 
-[https://media.giphy.com/media/itUUwVy9jNjBS/giphy.gif](https://media.giphy.com/media/itUUwVy9jNjBS/giphy.gif)
+![Put Your Hair into a Braid](https://media.giphy.com/media/itUUwVy9jNjBS/giphy.gif)
+
 If your hair looks like a mess after sex, then all you need to do is create a new hairstyle. No, you don't have to spend hours in front of the mirror trying to create an elaborate updo. All you have to do is twist your hair into a basic braid. That way, no one will be able to see how unruly it looks.
 
 ## 3. Get on Top of Him
