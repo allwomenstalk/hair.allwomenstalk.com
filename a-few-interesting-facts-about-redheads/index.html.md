@@ -3,7 +3,7 @@ title: "A Few Interesting Facts about Redheads"
 description: "Redheads are beautiful. However, there's a lot you don't know about them."
 url: "https://hair.allwomenstalk.com/a-few-interesting-facts-about-redheads/"
 category: "hair"
-last_updated: "2022-07-30"
+last_updated: "2026-12-28"
 ---
 
 # A Few Interesting Facts about Redheads
@@ -12,12 +12,14 @@ Redheads are beautiful. However, there's a lot you don't know about them. It doe
 
 ## 1. Most Redheads Are Located in Scotland
 
-[https://media.giphy.com/media/pWuJIlZO91NOo/giphy.gif](https://media.giphy.com/media/pWuJIlZO91NOo/giphy.gif)
+![Most Redheads Are Located in Scotland](https://media.giphy.com/media/pWuJIlZO91NOo/giphy.gif)
+
 Did you know that 13% of redheads are located in Scotland? Of course, the second largest group of redheads are located in Ireland, which is probably not all that surprising to you. However, it might surprise you that only 2% of the entire population has red hair.
 
 ## 2. People with Red Hair Are Likely More Sensitive to Pain
 
-[https://media.giphy.com/media/d4v4h5yeknGY8/giphy.gif](https://media.giphy.com/media/d4v4h5yeknGY8/giphy.gif)
+![People with Red Hair Are Likely More Sensitive to Pain](https://media.giphy.com/media/d4v4h5yeknGY8/giphy.gif)
+
 This gene that creates red hair is the same gene that is linked to pain receptors. That's why redheads "usually need more anesthesia for dental and medical procedures."
 
 ## 3. Redheads Tend to Be Left Handed
